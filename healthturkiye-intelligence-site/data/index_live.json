@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-17T07:00:00Z",
+  "source": "Dec 2026 Institutional Baseline (Awaiting first GitHub Actions live run)",
+  "liveSynced": false,
+  "fx": {
+    "base": "USD",
+    "rates": {
+      "USD": 1.0,
+      "TRY": null,
+      "EUR": null,
+      "GBP": null
+    },
+    "updatedAt": null
+  },
+  "indicatorsByIso3": {}
+}

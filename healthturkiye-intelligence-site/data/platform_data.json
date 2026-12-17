@@ -1,0 +1,3643 @@
+{
+  "schemaVersion": "1.0.0",
+  "platformIdentity": {
+    "title": "Türkiye Global Health Tourism Intelligence Platform",
+    "institutions": [
+      "Republic of Türkiye Ministry of Health",
+      "USHAŞ (Uluslararası Sağlık Hizmetleri A.Ş.)",
+      "HealthTürkiye"
+    ],
+    "baselineDate": "2026-12-15",
+    "pilotScope": "15 priority corridors across 5 strategic clusters + 5-language open-source reputation radar (EN, DE, AR, RU, FA)",
+    "dualAudience": [
+      "Foreign patients, insurers, and state referral boards evaluating Türkiye for clinical care",
+      "Turkish hospitals, clinics, HealthTech exporters, and public analysts evaluating target markets and outbound expansion"
+    ]
+  },
+  "apiConfig": {
+    "backendSyncPaths": {
+      "indexLive": "./data/index_live.json",
+      "radarLive": "./data/radar_live.json"
+    },
+    "worldBankWdi": {
+      "baseUrl": "https://api.worldbank.org/v2/country/{iso3List}/indicator/{indicator}?format=json&mrv=1&per_page=100",
+      "indicators": {
+        "che": "SH.XPD.CHEX.PC.CD",
+        "oop": "SH.XPD.OOPC.CH.ZS",
+        "pop65": "SP.POP.65UP.TO.ZS",
+        "diab": "SH.STA.DIAB.ZS"
+      }
+    },
+    "liveFxTry": {
+      "url": "https://open.er-api.com/v6/latest/TRY",
+      "note": "Public open exchange-rate parity endpoint for USD/TRY equivalents inside the Cost Calculator"
+    },
+    "gdeltDoc2": {
+      "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "mode": "ArtList",
+      "format": "json",
+      "maxRecords": 250,
+      "defaultFetchRecords": 25,
+      "rollingWindow": "3 months (ArtList); TimelineVol/TimelineTone back to 2017-01-01",
+      "rateLimitNote": "No API key required; ~1 request per 5 seconds; returns HTTP 429 under load without Retry-After header; run strictly one language per user click."
+    }
+  },
+  "executiveContext": {
+    "valuePivot": {
+      "headline": "Structural Pivot from Raw Volume to High-Acuity Clinical Yield (2024–H1 2026)",
+      "metrics": [
+        {
+          "period": "2024",
+          "visitors": 1506442,
+          "revenueUsdBillions": 3.022,
+          "revenuePerPatientUsd": 2007,
+          "note": "Official TÜİK / USHAŞ baseline (reported via Anadolu Agency, domestic press, and sector trackers)"
+        },
+        {
+          "period": "2025",
+          "visitors": 1398580,
+          "visitorYoYChangePct": -7.2,
+          "revenueUsdBillions": 3.022,
+          "revenuePerPatientUsd": 2161,
+          "reportedApproxPerPatientUsd": 2200,
+          "note": "Visitors declined 7.2% while total revenue held steady at $3.022B, lifting implied revenue per patient from ~$2,007 to ~$2,161 (reported as ~$2,200)"
+        },
+        {
+          "period": "H1 2026",
+          "visitors": 563327,
+          "revenueUsdBillions": null,
+          "revenuePerPatientUsd": 2600,
+          "note": "Average revenue per patient rose further to $2,600 across 563,327 health-motivated visitors"
+        }
+      ]
+    },
+    "regulatoryMilestones": [
+      {
+        "id": "reg_32882",
+        "date": "2025-04-26",
+        "title": "International Health Tourism Regulation (Official Gazette No. 32882)",
+        "summary": "Mandated HealthTürkiye integration for all authorized health facilities and intermediaries, operating-room complication insurance, and compulsory accreditation/certification."
+      },
+      {
+        "id": "decree_10962",
+        "date": "2026-02-27",
+        "effectiveDate": "2026-01-01",
+        "title": "Presidential Decree No. 10962 (Service Export Incentives)",
+        "summary": "Repealed Decree No. 5448 and introduced a 70% subsidy tier for 20 health tourism target countries in Annex EK-53 (covering 8 of the 15 pilot countries), versus 50% base tier."
+      },
+      {
+        "id": "danistay_iddk",
+        "date": "2026-05-21",
+        "publishedDate": "2026-09",
+        "title": "Danıştay İDDK Complication Insurance Reinstatement (YD İtiraz No. 2026/329)",
+        "summary": "Council of State Plenary lifted the March 2026 temporary stay on Art. 6/1-c, reinstating mandatory operating-room complication insurance nationwide while merits review continues (stay on Art. 6/3 strict-liability wording retained)."
+      },
+      {
+        "id": "jci_live_audit",
+        "date": "2026-12-08",
+        "title": "Verified Live JCI Accreditation Audit",
+        "summary": "Independent review of JCI's live global directory confirmed 43 accredited Turkish organizations: 38 hospitals (33 Hospital Program + 5 Academic Medical Center Hospital Program), 3 ambulatory centers, 1 laboratory, and 1 telehealth certification."
+      },
+      {
+        "id": "tuska_cutoff",
+        "date": "2026-12-31",
+        "title": "Compulsory TÜSKA Accreditation / MoH Certification Cutoff",
+        "summary": "All authorized hospitals, medical centers, laboratories, and dialysis centers must obtain TÜSKA accreditation (ISQua-accredited SAS standards), while outpatient/dental clinics must pass a 32-criterion Ministry certification (≥80% pass mark) or halt international intake."
+      }
+    ],
+    "evidenceConstraints": [
+      {
+        "id": "constraint_1",
+        "title": "No Open Country-by-Procedure Patient Matrix",
+        "detail": "TÜİK and USHAŞ do not publish an open, machine-readable country-by-procedure patient matrix; triangulation relies on Great Britain ONS outbound medical-visit counts and World Bank/WHO proxies."
+      },
+      {
+        "id": "constraint_2",
+        "title": "Asymmetric Waiting-Time Open Data",
+        "detail": "Standardized waiting-time datasets exist for England (NHS RTT) and partially for Europe (Eurostat EU-SILC), whereas Gulf, CIS, Iraq, and Iran require hospital bed-density, out-of-pocket (OOP) financing, and chronic-disease proxies."
+      },
+      {
+        "id": "constraint_3",
+        "title": "Marketplace vs. Statutory Procedure Pricing",
+        "detail": "Cross-country clinical procedure prices outside direct hospital tariff pages (e.g., CHUV, UK fixed-price private pages) largely come from medical-tourism marketplaces and clinic calculators rather than statutory DRG schedules, requiring transparent range framing and disclaimers."
+      }
+    ]
+  },
+  "scoringFramework": {
+    "formulaLatex": "S_i = 0.40 * A_i + 0.35 * B_i + 0.25 * C_i",
+    "weights": {
+      "pillarA": 0.4,
+      "pillarB": 0.35,
+      "pillarC": 0.25,
+      "subA": {
+        "a1": 0.3,
+        "a2": 0.45,
+        "a3": 0.25
+      },
+      "subB": {
+        "b1": 0.45,
+        "b2": 0.35,
+        "b3": 0.2
+      },
+      "subC": {
+        "c1": 0.4,
+        "c2": 0.25,
+        "c3": 0.35
+      }
+    },
+    "equations": {
+      "a1": "clip((log10(CHE) - log10(150)) / (log10(12000) - log10(150)) * 100, 0, 100)",
+      "a3": "max(clip(Pop65/24.0*100,0,100), clip(OOP/65.0*100,0,100), clip(Diab/25.6*100,0,100))",
+      "b2FlightTime": "clip(100 - 12 * (Hours - 1.0), 35, 100)",
+      "b2Total": "clip(0.40 * FlightTimeScore + 0.45 * Freq + 15 * DirectESB, 0, 100)",
+      "b3VisaRules": {
+        "100": "National ID + 90-day visa-free",
+        "90": "90-day visa-free passport",
+        "75": "60-day visa-free",
+        "45": "Age-restricted exemption (<15/>50) + visa/conditional e-Visa (15–50)"
+      },
+      "c2SubsidyRules": {
+        "100": "Decree No. 10962 Annex EK-53 Target Country (70% subsidy tier)",
+        "60": "Non-EK-53 Standard Country (50% base subsidy tier)"
+      }
+    },
+    "subPillarCatalog": [
+      {
+        "id": "A1",
+        "pillar": "A",
+        "name": "Health Spending & Ability to Pay",
+        "totalWeightPct": 12.0,
+        "pillarWeightPct": 30,
+        "method": "Formulaic (Open API)",
+        "source": "World Bank SH.XPD.CHEX.PC.CD (WHO GHED 2023)"
+      },
+      {
+        "id": "A2",
+        "pillar": "A",
+        "name": "System Strain & Acuity Deficit",
+        "totalWeightPct": 18.0,
+        "pillarWeightPct": 45,
+        "method": "Rubric-calibrated (Locked Baseline)",
+        "source": "NHS England RTT, Eurostat hlth_silc_08b, WHO/ILO & Kapita capacity briefs"
+      },
+      {
+        "id": "A3",
+        "pillar": "A",
+        "name": "Dominant Structural Push",
+        "totalWeightPct": 10.0,
+        "pillarWeightPct": 25,
+        "method": "Formulaic (Open API)",
+        "source": "World Bank SP.POP.65UP.TO.ZS, SH.XPD.OOPC.CH.ZS, SH.STA.DIAB.ZS (11th Ed. IDF Atlas)"
+      },
+      {
+        "id": "B1",
+        "pillar": "B",
+        "name": "Treatment Price Advantage vs. Türkiye",
+        "totalWeightPct": 15.75,
+        "pillarWeightPct": 45,
+        "method": "Rubric-calibrated (Locked inside Pillar B)",
+        "source": "5-procedure benchmark model (Section 1.2) + CHE/capita parity"
+      },
+      {
+        "id": "B2",
+        "pillar": "B",
+        "name": "Air & Border Connectivity",
+        "totalWeightPct": 12.25,
+        "pillarWeightPct": 35,
+        "method": "Hybrid (Flight time & ESB formulaic; route freq rubric)",
+        "source": "DHMİ, Eurostat avia_paoc, published airport/airline schedules"
+      },
+      {
+        "id": "B3",
+        "pillar": "B",
+        "name": "Visa & Border Entry Ease",
+        "totalWeightPct": 7.0,
+        "pillarWeightPct": 20,
+        "method": "Formulaic (MFA Regime)",
+        "source": "Republic of Türkiye MFA Visa Regime"
+      },
+      {
+        "id": "C1",
+        "pillar": "C",
+        "name": "Bilateral Health & Payment Architecture",
+        "totalWeightPct": 10.0,
+        "pillarWeightPct": 40,
+        "method": "Rubric-calibrated (Locked inside Pillar C)",
+        "source": "MoH DİSAB, GCC referral portals, OFAC/card advisories"
+      },
+      {
+        "id": "C2",
+        "pillar": "C",
+        "name": "Türkiye Export Incentive Tier",
+        "totalWeightPct": 6.25,
+        "pillarWeightPct": 25,
+        "method": "Formulaic (Decree 10962)",
+        "source": "Ticaret Bakanlığı Presidential Decree No. 10962 (2026) Annex EK-53"
+      },
+      {
+        "id": "C3",
+        "pillar": "C",
+        "name": "Proven Corridor Maturity",
+        "totalWeightPct": 8.75,
+        "pillarWeightPct": 35,
+        "method": "Rubric-calibrated (Locked inside Pillar C)",
+        "source": "USHAŞ/TÜİK/HİB summaries, ONS IPS"
+      }
+    ],
+    "tiers": [
+      {
+        "tier": 1,
+        "label": "Tier 1: Immediate Priority Anchor",
+        "shortLabel": "Tier 1 · Priority Anchor",
+        "minScore": 78.0,
+        "maxScore": 100.0,
+        "colorHex": "#1B6B53",
+        "mandate": "Deploy full-funnel multilingual campaigns (leveraging 70% EK-53 subsidy where eligible), establish local pre-diagnosis/triage offices, prioritize high-acuity orthopedics, cardiac, oncology, and full-arch dental pathways."
+      },
+      {
+        "tier": 2,
+        "label": "Tier 2: High-Growth Strategic Corridor",
+        "shortLabel": "Tier 2 · Strategic Corridor",
+        "minScore": 70.0,
+        "maxScore": 77.9,
+        "colorHex": "#24598A",
+        "mandate": "Expand B2B/G2G referral partnerships (state boards, EU-border clinics, corporate insurers), deploy telehealth second-opinion desks, and utilize direct IST/ESB routes."
+      },
+      {
+        "tier": 3,
+        "label": "Tier 3: Targeted Clinical Niche",
+        "shortLabel": "Tier 3 · Clinical Niche",
+        "minScore": 62.0,
+        "maxScore": 69.9,
+        "colorHex": "#A6631B",
+        "mandate": "Focus strictly on complex tertiary specialties where Türkiye holds clear clinical-capability advantages (oncology, neurosurgery, transplants, pediatrics); actively manage visa, payment-rail, or compliance bottlenecks."
+      },
+      {
+        "tier": 4,
+        "label": "Tier 4: Selective / Friction-Managed",
+        "shortLabel": "Tier 4 · Friction-Managed",
+        "minScore": 0.0,
+        "maxScore": 61.9,
+        "colorHex": "#5B6774",
+        "mandate": "Avoid broad price-led consumer marketing; monitor competitor pricing and international sanctions compliance; serve selective self-pay tertiary oncology/diagnostic cases only."
+      }
+    ]
+  },
+  "turkiyeReference": {
+    "macroHealthBaseline": {
+      "chePerCapitaUsd2023": 548,
+      "chePerCapitaPpp2023_2024": "$2,103–$2,309 PPP",
+      "oopSharePct2023": 19.0,
+      "pop65Pct2025": 10.6,
+      "hospitalBedsPer1000": 3.05,
+      "note": "Reference benchmark from WHO GHED / UN WPP via World Bank WDI"
+    },
+    "aviationHubStats2025": {
+      "totalPassengersMillions": 247.18,
+      "internationalPassengersMillions": 145.2,
+      "istEurocontrolRank": "2nd busiest in Europe",
+      "sawEurocontrolRank": "10th busiest in Europe",
+      "esbPassengersMillions": 14.0,
+      "esbYoYGrowthPct": 9.0,
+      "esbNonstopDestinations": "91–98",
+      "thyHealthTurkiyeDiscountPct": 10,
+      "thyDiscountEligibility": "International patients registered by contracted foreign official institutions via HealthTürkiye Portal receive an official Health Visa Code and a THY 10% round-trip promotional code.",
+      "source": "DHMİ 2025 Annual Report & EUROCONTROL"
+    },
+    "centralVerificationChannels": [
+      {
+        "id": "healthturkiye",
+        "function": "Official Umbrella Portal & Authorized Agencies Registry",
+        "authority": "HealthTürkiye (Republic of Türkiye Ministry of Health / USHAŞ)",
+        "operationalUse": "Mandatory registration portal for all health facilities and intermediaries; contracted foreign official-institution intake, THY 10% promo code, and Health Visa Code generation.",
+        "hotline": "+90 850 288 38 38 (24/7 · 6 Languages: EN, DE, AR, RU, FA, FR)",
+        "email": "info@healthturkiye.com",
+        "links": [
+          {
+            "label": "HealthTürkiye Global Portal",
+            "url": "https://www.healthturkiye.com"
+          },
+          {
+            "label": "HealthTürkiye Gov Portal",
+            "url": "https://healthturkiye.gov.tr"
+          },
+          {
+            "label": "Authorized Agencies Registry",
+            "url": "https://healthturkiye.gov.tr/tr/agency"
+          },
+          {
+            "label": "Doctors Directory",
+            "url": "https://healthturkiye.gov.tr/doctors"
+          }
+        ]
+      },
+      {
+        "id": "ushas",
+        "function": "State Health Tourism Implementing Company",
+        "authority": "USHAŞ (Uluslararası Sağlık Hizmetleri A.Ş.)",
+        "operationalUse": "Intermediary agency authorization/inspection, annual performance evaluations, USHAŞ Academy training, and G2G/B2B health diplomacy.",
+        "email": "academy@ushas.com.tr",
+        "links": [
+          {
+            "label": "USHAŞ Official Gov Portal",
+            "url": "https://www.ushas.gov.tr"
+          },
+          {
+            "label": "USHAŞ Corporate Portal",
+            "url": "https://www.ushas.com.tr"
+          }
+        ]
+      },
+      {
+        "id": "shgm_yetki",
+        "function": "Authorized Health Facilities Lists & Regulation (Yetki Belgesi)",
+        "authority": "T.C. Sağlık Bakanlığı — SHGM Sağlık Turizmi Daire Başkanlığı",
+        "operationalUse": "Primary legal verification of International Health Tourism Authorization Certificates (Yetki Belgesi) across hospitals, medical centers, dental centers, and practices.",
+        "links": [
+          {
+            "label": "SHGM Health Tourism Department Hub",
+            "url": "https://shgm.saglik.gov.tr/TR-9952/saglik-turizmi-daire-baskanligi.html"
+          },
+          {
+            "label": "Authorized Facilities List (EN)",
+            "url": "https://shgmturizmdb.saglik.gov.tr/EN-69289/healthcare-providers-with-international-health-tourism-authorization-certificates.html"
+          },
+          {
+            "label": "Authorized Facilities List (TR)",
+            "url": "https://shgmturizmdb.saglik.gov.tr/TR-68016/uluslararasi-saglik-turizmi-yetki-belgesi-alan-saglik-tesisleri.html"
+          }
+        ]
+      },
+      {
+        "id": "accreditation",
+        "function": "Mandatory National (TÜSKA) & Voluntary Global (JCI) Accreditation Registries",
+        "authority": "TÜSKA (Türkiye Sağlık Hizmetleri Kalite ve Akreditasyon Enstitüsü) & JCI",
+        "operationalUse": "Verifying compulsory Dec 31, 2026 TÜSKA accreditation (ISQua-accredited SAS standards) and validating live JCI accreditation claims (43 Turkish organizations verified Dec 8, 2026).",
+        "links": [
+          {
+            "label": "TÜSKA Accredited Organizations (EN)",
+            "url": "https://tuska.tuseb.gov.tr/en/accredited-organizations"
+          },
+          {
+            "label": "TÜSKA Accredited Organizations (TR)",
+            "url": "https://tuska.tuseb.gov.tr/akredite-kuruluslar"
+          },
+          {
+            "label": "JCI Live Global Directory",
+            "url": "https://www.jointcommissioninternational.org/who-we-are/accredited-organizations/"
+          }
+        ]
+      },
+      {
+        "id": "disab",
+        "function": "Bilateral Health Diplomacy & MoU Directorate",
+        "authority": "T.C. Sağlık Bakanlığı — AB ve Dış İlişkiler Genel Müdürlüğü (DİSAB)",
+        "operationalUse": "Tracking intergovernmental Health MoUs, Joint Health Committees, and international health-business forums.",
+        "links": [
+          {
+            "label": "DİSAB Official Portal",
+            "url": "https://disab.saglik.gov.tr/"
+          },
+          {
+            "label": "Bilateral Health Agreements Index",
+            "url": "https://www.saglik.gov.tr/TR-11403/bilateral-agreements-on-cooperation-in-the-fields-of-health-and-medicine.html"
+          }
+        ]
+      },
+      {
+        "id": "ticaret_dys",
+        "function": "Service Export Incentives (Decree No. 10962), DYS & Trade Network",
+        "authority": "T.C. Ticaret Bakanlığı (UHTGM) & HİB",
+        "operationalUse": "Filing 50%–70% export subsidies via DYS (requires HİB membership + Yetki Belgesi), accessing sector export guides, and contacting Turkish Commercial Counsellors abroad.",
+        "links": [
+          {
+            "label": "Decree No. 10962 Official Notice",
+            "url": "https://uhtgm.ticaret.gov.tr/duyurular/10962-sayili-hizmet-ihracatinin-tanimlanmasi-siniflandirilmasi-ve-hizmet-sektorlerinin-desteklenmesi-hakkinda-karar-yayimlanarak-yururluge-girdi"
+          },
+          {
+            "label": "Destek Yönetim Sistemi (DYS) Portal",
+            "url": "https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys"
+          },
+          {
+            "label": "Kolay Destek Portal",
+            "url": "https://kolaydestek.gov.tr"
+          },
+          {
+            "label": "Kolay İhracat Health Sector Guide",
+            "url": "https://www.kolayihracat.gov.tr/sektorler/saglik"
+          },
+          {
+            "label": "HİB (Service Exporters' Association)",
+            "url": "https://hib.org.tr"
+          },
+          {
+            "label": "Overseas Trade Counsellors Directory",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ]
+      },
+      {
+        "id": "mfa_pmm",
+        "function": "Entry Visas, Medical Visas & Residence Permits",
+        "authority": "T.C. Dışişleri Bakanlığı (MFA) & Göç İdaresi Başkanlığı (PMM)",
+        "operationalUse": "Checking country-specific entry rules and applying for Art. 31/1-f short-term medical treatment residence permits for stays exceeding 90 days.",
+        "links": [
+          {
+            "label": "Official e-Visa Portal",
+            "url": "https://www.evisa.gov.tr"
+          },
+          {
+            "label": "MFA Visa Regime by Country",
+            "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa"
+          },
+          {
+            "label": "e-İkamet Residence Permits",
+            "url": "https://e-ikamet.goc.gov.tr"
+          },
+          {
+            "label": "PMM Visa Guide (EN)",
+            "url": "https://en.goc.gov.tr/visa"
+          },
+          {
+            "label": "Turkish Diplomatic Missions Abroad",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          }
+        ]
+      },
+      {
+        "id": "patient_rights",
+        "function": "Patient Rights & Official Complaint Redress",
+        "authority": "Sağlık Bakanlığı Hasta Hakları & SABİM",
+        "operationalUse": "Formal patient-safety complaint intake, medical-records access redress (Patient Rights Regulation Art. 16), and 24/7 multilingual international patient support.",
+        "hotline": "+90 850 288 38 38 (24/7 International) · SABİM ALO 184 (Domestic)",
+        "email": "support.ht@saglik.gov.tr",
+        "links": [
+          {
+            "label": "Hasta Hakları (Patient Rights Portal)",
+            "url": "https://hastahaklari.saglik.gov.tr/"
+          }
+        ]
+      }
+    ]
+  },
+  "procedures": {
+    "mandatoryDisclaimer": "Indicative 2025–2026 private self-pay planning ranges, not binding clinic quotes. While select anchors come directly from published hospital fee schedules—such as Lausanne University Hospital (CHUV) fixed IVF tariffs and UK private hospital fixed-price knee pages compiled by Thera Travel (Practice Plus Group £13,799; Cromwell Hospital £20,995)—most cross-border figures derive from international medical-travel marketplaces and clinic calculators (Bookimed, PlacidWay, MediGence, CureMeAbroad, Acıbadem International, Turquie Santé, Fertility Clinics Abroad, Klineva, HealthFinder.ae, Healtra, Divinheal, MediPars, VisitIranHealth, and ProIVF). Final invoices vary substantially by clinical acuity, implant brand (e.g., Straumann/Nobel Biocare dental or Zimmer Biomet/Stryker orthopedic hardware), ICU stay, exchange rates, and home-country follow-up.",
+    "oncologyNote": "For oncology (a critical tertiary vertical alongside CABG), single-procedure averages are clinically unrepresentative because protocols combine surgery, radiotherapy, and systemic biologics. Verifiable Turkish planning anchors from medical-travel agency quotes cite $9,000–$25,000 for breast tumor surgery and $3,300–$6,000 (€2,900–€5,300) per cycle of cancer immunotherapy excluding PET-CT staging.",
+    "unbenchmarkedDataGapNotice": "Complete five-procedure private hospital benchmarks are sparse or unavailable in open international datasets for Malta, Austria, Kuwait, Iraq, Azerbaijan, Kazakhstan, Uzbekistan, and Bulgaria. For these eight countries, the platform displays verified WHO CHE/capita ratios, isolated published reference points where available, and clinical-capability gaps rather than imputed procedure savings.",
+    "catalog": [
+      {
+        "id": "cabg",
+        "name": "CABG (Heart Bypass Surgery)",
+        "shortName": "CABG (Heart Bypass)",
+        "trMinUsd": 10000,
+        "trMaxUsd": 18000,
+        "trMidUsd": 14000,
+        "trNote": "Robotic CABG up to $20,000",
+        "ticketsCount": 2,
+        "ticketsAssumption": "2 economy round-trip tickets (patient + 1 companion)",
+        "lodgingBufferUsd": 1400,
+        "stayAssumption": "14-day total stay beyond included inpatient nights"
+      },
+      {
+        "id": "knee_hip",
+        "name": "Total Knee / Hip Replacement",
+        "shortName": "Knee / Hip Replacement",
+        "trMinUsd": 7000,
+        "trMaxUsd": 14000,
+        "trMidUsd": 10500,
+        "trNote": "JCI/premium hospitals up to €16,200",
+        "ticketsCount": 2,
+        "ticketsAssumption": "2 economy round-trip tickets (patient + 1 companion)",
+        "lodgingBufferUsd": 1300,
+        "stayAssumption": "Post-discharge hotel and recovery living buffer"
+      },
+      {
+        "id": "dental_single",
+        "name": "Dental Implant (Single + Crown)",
+        "shortName": "Single Dental Implant",
+        "trMinUsd": 450,
+        "trMaxUsd": 1000,
+        "trMidUsd": 725,
+        "trNote": "Local brands from $310+; premium brands (e.g., Straumann/Nobel) €800+",
+        "ticketsCount": 1,
+        "ticketsAssumption": "1 economy round-trip ticket (patient)",
+        "lodgingBufferUsd": 500,
+        "stayAssumption": "Short-stay hotel and incidental buffer"
+      },
+      {
+        "id": "dental_allon4",
+        "name": "Dental All-on-4 (Per Arch)",
+        "shortName": "Dental All-on-4",
+        "trMinUsd": 4500,
+        "trMaxUsd": 8500,
+        "trMidUsd": 6500,
+        "trNote": "Full-arch restoration per arch",
+        "ticketsCount": 1,
+        "ticketsAssumption": "1 economy round-trip ticket (patient)",
+        "lodgingBufferUsd": 900,
+        "stayAssumption": "Extended dental stay lodging buffer"
+      },
+      {
+        "id": "ivf",
+        "name": "IVF Cycle (Standard Own-Egg)",
+        "shortName": "IVF Cycle (Own-Egg)",
+        "trMinUsd": 2500,
+        "trMaxUsd": 5000,
+        "trMidUsd": 3750,
+        "trNote": "Legally married heterosexual couples only; donor gametes strictly prohibited under Turkish law",
+        "ticketsCount": 2,
+        "ticketsAssumption": "2 economy round-trip tickets (couple)",
+        "lodgingBufferUsd": 1600,
+        "stayAssumption": "14–18 day IVF cycle lodging and living buffer"
+      },
+      {
+        "id": "hair",
+        "name": "Hair Transplant (3,000 Grafts FUE/DHI)",
+        "shortName": "Hair Transplant (3,000 Grafts)",
+        "trMinUsd": 2000,
+        "trMaxUsd": 4500,
+        "trMidUsd": 3250,
+        "trNote": "Packages typically bundle 2–3 hotel nights and airport transfers; premium physician-led clinics up to $5,400",
+        "ticketsCount": 1,
+        "ticketsAssumption": "1 economy round-trip ticket (patient)",
+        "lodgingBufferUsd": 350,
+        "stayAssumption": "Incidental buffer (2–3 hotel nights & transfers typically bundled)"
+      }
+    ]
+  },
+  "countries": [
+    {
+      "iso3": "GBR",
+      "iso2": "GB",
+      "name": "United Kingdom",
+      "cluster": "Western Europe & EU",
+      "clusterId": "western_europe",
+      "rank": 1,
+      "tier": 1,
+      "ek53": true,
+      "subsidyRatePct": 70,
+      "dataGapFlag": "Rich open data (NHS RTT, ONS)",
+      "rationale": "7.40M NHS RTT backlog (65.8% within 18 wks) drove 203,121 GB medical visits to Türkiye in 2025 (43.8% market share), backed by 70% EK-53 subsidy.",
+      "indicators": {
+        "chePerCapita2023": 5407,
+        "chePerCapita2024": 5860,
+        "oopPct": 14.6,
+        "oopNote": "2024",
+        "pop65Pct2025": 19.7,
+        "diabetesPct2024": null,
+        "diabetesBindingNote": "N/B (Aging / Waitlist dominant)",
+        "dominantPush": "Aging / Waitlist",
+        "empiricalHighlights": [
+          "NHS England RTT (Oct 2026): 7.40M incomplete pathways (~6.26M unique patients); only 65.8% treated within 18-week statutory standard; ~120,000 waiting >1 year.",
+          "3 in 5 English adults had not seen an NHS dentist over two years.",
+          "ONS 2025: 203,121 medical visits to Türkiye by Great Britain residents — 43.8% of the entire British outbound medical-travel market (nearly 3.8x Poland's 53,840 visits)."
+        ]
+      },
+      "scores": {
+        "total": 87.1,
+        "pillarA": 86.5,
+        "pillarB": 87.7,
+        "pillarC": 87.3,
+        "subPillars": {
+          "a1": 81.81,
+          "a2": 92,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3 (rubric-calibrated NHS RTT backlog)",
+          "a3": 82.08,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (87.7)",
+          "b2FlightHoursMin": 3.92,
+          "b2FlightHoursMax": 4.17,
+          "b2FlightTimeScoreMid": 63.52,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 90,
+          "b3Rule": "90d/180d visa-free passport (valid ≥150d)",
+          "c1": null,
+          "c2": 100,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "LHR",
+          "STN",
+          "LGW",
+          "MAN"
+        ],
+        "flightTimeToIstSaw": "3h 55m – 4h 10m",
+        "directIstanbulSummary": "Very High: THY 7–10x/day LHR–IST; AJet & Pegasus multi-daily STN/LGW–SAW",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Daily London Stansted (STN) via Pegasus/AJet",
+        "fareBandUsdMin": 150,
+        "fareBandUsdMax": 350,
+        "fareBandNotes": "Booking avg ~$274 SAW–STN; AJet from $148",
+        "modelTicketUsd": 250,
+        "connectivityNotes": "Multi-city UK regional coverage (MAN, BHX, EDI) supports dental/orthopedic catchment"
+      },
+      "costBenchmarks": {
+        "status": "benchmarked",
+        "isCompetitor": false,
+        "procedures": {
+          "cabg": {
+            "homeMinUsd": 32000,
+            "homeMaxUsd": 60000,
+            "homeNote": "£25k–£48k private",
+            "flag": null,
+            "estNetSavingsUsd": 30100,
+            "estNetSavingsPct": 65
+          },
+          "knee_hip": {
+            "homeMinUsd": 16000,
+            "homeMaxUsd": 25000,
+            "homeNote": "£12k–£21k private (Practice Plus £13,799; Cromwell £20,995)",
+            "flag": null,
+            "estNetSavingsUsd": 8200,
+            "estNetSavingsPct": 40
+          },
+          "dental_single": {
+            "homeMinUsd": 2500,
+            "homeMaxUsd": 4500,
+            "homeNote": "£1.8k–£3.5k+",
+            "flag": null,
+            "estNetSavingsUsd": 2025,
+            "estNetSavingsPct": 58
+          },
+          "dental_allon4": {
+            "homeMinUsd": 14000,
+            "homeMaxUsd": 28000,
+            "homeNote": "£11k–£25k",
+            "flag": null,
+            "estNetSavingsUsd": 13350,
+            "estNetSavingsPct": 64
+          },
+          "ivf": {
+            "homeMinUsd": 6500,
+            "homeMaxUsd": 13000,
+            "homeNote": "£5k–£13k w/ meds",
+            "flag": null,
+            "estNetSavingsUsd": 3900,
+            "estNetSavingsPct": 40
+          },
+          "hair": {
+            "homeMinUsd": 6500,
+            "homeMaxUsd": 18000,
+            "homeNote": "UK private self-pay range",
+            "flag": null,
+            "estNetSavingsUsd": 8400,
+            "estNetSavingsPct": 69
+          }
+        }
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Department of Health and Social Care (DHSC)",
+            "url": "https://www.gov.uk/government/organisations/department-of-health-and-social-care"
+          },
+          {
+            "label": "General Medical Council (GMC — Physician Regulator)",
+            "url": "https://www.gmc-uk.org"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "NHS England RTT Waiting Times Dashboard",
+            "url": "https://data.england.nhs.uk/dashboard/rtt"
+          },
+          {
+            "label": "FCDO Turkey Health Travel Advice (links to HealthTürkiye)",
+            "url": "https://www.gov.uk/foreign-travel-advice/turkey/health"
+          },
+          {
+            "label": "UK Reciprocal Healthcare Rules (GHIC/S2 do NOT cover Türkiye)",
+            "url": "https://www.gov.uk/guidance/uk-reciprocal-healthcare-agreements-with-non-eu-countries"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy London & Consulates (Edinburgh, Manchester)",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı UK Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          },
+          {
+            "label": "UK–Türkiye Health Forum (MoH DİSAB)",
+            "url": "https://disab.saglik.gov.tr/"
+          }
+        ],
+        "dataGapNotes": []
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Elective Orthopedics (knee/hip arthroplasty off 9–15 mo NHS waits)",
+          "Complex Restorative Dentistry (All-on-4/implants; 3 in 5 English adults lack recent NHS dental care)",
+          "Diagnostics, Ophthalmology & Bariatrics"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free for British citizens (passport valid ≥150d).",
+          "insuranceOrPayer": "Zero NHS S2/GHIC coverage in Türkiye; 100% self-pay; NHS handles emergency-only salvage aftercare.",
+          "trustOrAccess": "High FCDO/tabloid scrutiny requires named surgeons, complication insurance, and full English discharge notes."
+        },
+        "outboundOpportunities": [
+          "UK-Based Pre-Screening & Aftercare Partner Clinics (with locally licensed UK partners)",
+          "Overseas UHM Liaison Offices (London/Manchester, 70% subsidized under Decree 10962)",
+          "Telehealth Second-Opinion Hubs"
+        ],
+        "outboundBarriers": "Non-EU Turkish doctors must pass GMC registration (PLAB 1/2 aligned to MLA or CESR/MRCP/MRCS, IELTS 7.5 / OET B, MyIntealth verification); UK hospital CQC oversight and indemnity costs make direct greenfield hospitals capital-intensive."
+      },
+      "mapHub": "London",
+      "coords": [
+        -0.1276,
+        51.5072
+      ]
+    },
+    {
+      "iso3": "DEU",
+      "iso2": "DE",
+      "name": "Germany",
+      "cluster": "Western Europe & EU",
+      "clusterId": "western_europe",
+      "rank": 2,
+      "tier": 1,
+      "ek53": true,
+      "subsidyRatePct": 70,
+      "dataGapFlag": "Rich open data (Eurostat, OECD)",
+      "rationale": "23.7% aged 65+, Jan 1, 2027 GKV dental Festzuschuss cut (60%→50%), National-ID visa-free access, 3M diaspora, and 70% EK-53 subsidy.",
+      "indicators": {
+        "chePerCapita2023": 6395,
+        "chePerCapita2024": 6849,
+        "oopPct": 11.1,
+        "oopNote": "2023 (2024: 10.7%)",
+        "pop65Pct2025": 23.7,
+        "diabetesPct2024": null,
+        "diabetesBindingNote": "N/B (Aging 65+ dominant)",
+        "dominantPush": "Aging (65+)",
+        "empiricalHighlights": [
+          "Eurostat EU-SILC (hlth_silc_08b, updated Oct 2026): low 0.9% overall unmet medical-examination rate among seniors 65+ in 2025; flows driven by rapid aging (23.7% aged 65+), dental co-pays, and 3M Turkish-German diaspora.",
+          "Statutory GKV Festzuschuss dental subsidy drops from 60% to 50% on January 1, 2027."
+        ]
+      },
+      "scores": {
+        "total": 86.8,
+        "pillarA": 81.9,
+        "pillarB": 90.0,
+        "pillarC": 90.0,
+        "subPillars": {
+          "a1": 85.64,
+          "a2": 70,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 98.75,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (90.0)",
+          "b2FlightHoursMin": 2.75,
+          "b2FlightHoursMax": 3.42,
+          "b2FlightTimeScoreMid": 75.04,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 100,
+          "b3Rule": "90d/180d visa-free with National ID card",
+          "c1": null,
+          "c2": 100,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "FRA",
+          "MUC",
+          "BER",
+          "DUS",
+          "CGN",
+          "HAM"
+        ],
+        "flightTimeToIstSaw": "2h 45m – 3h 25m",
+        "directIstanbulSummary": "Unrivaled: THY 5–6x/day FRA–IST + 4–5x/day BER/MUC; Pegasus, AJet, Lufthansa",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Extensive multi-city nonstop network (FRA, MUC, BER, DUS, CGN, HAM, HAJ)",
+        "fareBandUsdMin": 170,
+        "fareBandUsdMax": 380,
+        "fareBandNotes": "SWISS from $172; LCC promos lower; THY peak higher",
+        "modelTicketUsd": 240,
+        "connectivityNotes": "Highest-density bilateral corridor; ideal for short dental trips and direct Ankara referrals"
+      },
+      "costBenchmarks": {
+        "status": "benchmarked",
+        "isCompetitor": false,
+        "procedures": {
+          "cabg": {
+            "homeMinUsd": 25000,
+            "homeMaxUsd": 50000,
+            "homeNote": "€22k–$54k",
+            "flag": null,
+            "estNetSavingsUsd": 21620,
+            "estNetSavingsPct": 58
+          },
+          "knee_hip": {
+            "homeMinUsd": 14500,
+            "homeMaxUsd": 25000,
+            "homeNote": "EndoProthetikZentrum $13.5k+",
+            "flag": null,
+            "estNetSavingsUsd": 7470,
+            "estNetSavingsPct": 38
+          },
+          "dental_single": {
+            "homeMinUsd": 1950,
+            "homeMaxUsd": 3800,
+            "homeNote": "€1.4k–€3.5k",
+            "flag": null,
+            "estNetSavingsUsd": 1410,
+            "estNetSavingsPct": 49
+          },
+          "dental_allon4": {
+            "homeMinUsd": 13000,
+            "homeMaxUsd": 24000,
+            "homeNote": "€12k–€25k",
+            "flag": null,
+            "estNetSavingsUsd": 10860,
+            "estNetSavingsPct": 59
+          },
+          "ivf": {
+            "homeMinUsd": 5500,
+            "homeMaxUsd": 11000,
+            "homeNote": "German private self-pay range",
+            "flag": null,
+            "estNetSavingsUsd": 2420,
+            "estNetSavingsPct": 29
+          },
+          "hair": {
+            "homeMinUsd": 5500,
+            "homeMaxUsd": 14000,
+            "homeNote": "German private self-pay range",
+            "flag": null,
+            "estNetSavingsUsd": 5910,
+            "estNetSavingsPct": 61
+          }
+        }
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Federal Ministry of Health (BMG — DE)",
+            "url": "https://www.bundesgesundheitsministerium.de/"
+          },
+          {
+            "label": "Federal Ministry of Health (BMG — EN)",
+            "url": "https://www.bundesgesundheitsministerium.de/en"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "EU Directive 2011/24/EU NCP (eu-patienten.de)",
+            "url": "https://www.eu-patienten.de",
+            "email": "info@eu-patienten.de"
+          },
+          {
+            "label": "GKV-Spitzenverband (Statutory Health Insurance Assoc.)",
+            "url": "https://www.gkv-spitzenverband.de/"
+          },
+          {
+            "label": "Auswärtiges Amt Türkiye Health Advice (T/A 11 ≤24h emergency only)",
+            "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/tuerkeisicherheit-201962"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Berlin & 13 Consulates General",
+            "url": "https://www.mfa.gov.tr/yurtdisi-teskilati.tr.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Overseas Network",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": []
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Geriatric Rehabilitation & Thermal Wellness (South Marmara, Phrygia, South Aegean corridors; 23.7% pop 65+)",
+          "Prosthetic / Implant Dentistry (statutory GKV Festzuschuss cut from 60% to 50% on Jan 1, 2027)",
+          "Ophthalmology & Orthopedics"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free with National ID card.",
+          "insuranceOrPayer": "Statutory GKV pays zero for planned non-EU care (§13 Abs. 4 SGB V); bilateral T/A 11 covers emergencies ≤24h only.",
+          "trustOrAccess": "German dentists may decline foreign-work revisions; provide itemized German contracts & 3D DVT scans."
+        },
+        "outboundOpportunities": [
+          "Specialty Outpatient / Diagnostic Satellite Centers (replicating proven EU outpatient footprints like Acıbadem & Dünyagöz in the Netherlands)",
+          "UHM Diaspora Triage Offices (70% EK-53 subsidy)",
+          "Private Insurer (PKV) Rehab Alliances"
+        ],
+        "outboundBarriers": "Nov 1, 2026 Licensing Reform: Direct Kenntnisprüfung exam is now the default route for third-country doctors (plus B2 general + C1 Fachsprachprüfung medical German); state-by-state Approbation and medical-chamber bureaucracy."
+      },
+      "mapHub": "Frankfurt",
+      "coords": [
+        8.6821,
+        50.1109
+      ]
+    },
+    {
+      "iso3": "SAU",
+      "iso2": "SA",
+      "name": "Saudi Arabia",
+      "cluster": "Gulf & MENA",
+      "clusterId": "gulf_mena",
+      "rank": 3,
+      "tier": 1,
+      "ek53": true,
+      "subsidyRatePct": 70,
+      "dataGapFlag": "Gap: No OECD waitlist API; WHO/MOH proxy",
+      "rationale": "23.1% adult diabetes burden, 9–12x/day JED–IST & direct ESB flights, active High Medical Commission referrals, and 70% EK-53 backing.",
+      "indicators": {
+        "chePerCapita2023": 1825,
+        "chePerCapita2024": null,
+        "oopPct": 14.1,
+        "oopNote": "2023",
+        "pop65Pct2025": 3.1,
+        "diabetesPct2024": 23.1,
+        "diabetesBindingNote": "Binding in A3 (23.1% IDF adult diabetes)",
+        "dominantPush": "NCD/Diabetes",
+        "empiricalHighlights": [
+          "23.1% adult diabetes prevalence drives high metabolic, cardiovascular, ophthalmologic, and oncology acuity despite young demographic (3.1% aged 65+).",
+          "Active High Medical Commission state outbound referrals + Dec 2025 Saudi–Turkish Social Services Agreement."
+        ]
+      },
+      "scores": {
+        "total": 79.5,
+        "pillarA": 73.0,
+        "pillarB": 81.4,
+        "pillarC": 87.3,
+        "subPillars": {
+          "a1": 57.02,
+          "a2": 74,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 90.23,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (81.4)",
+          "b2FlightHoursMin": 3.33,
+          "b2FlightHoursMax": 4.17,
+          "b2FlightTimeScoreMid": 67.0,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 90,
+          "b3Rule": "90d/180d visa-free (formal medical/extended stays use HealthTürkiye Visa Codes or consular medical visas)",
+          "c1": null,
+          "c2": 100,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "RUH",
+          "JED",
+          "MED",
+          "DMM"
+        ],
+        "flightTimeToIstSaw": "3h 20m – 4h 10m",
+        "directIstanbulSummary": "Very High: THY, Saudia, flynas, flyadeal, Pegasus, AJet (9–12x/day JED–IST; 5–6x/day RUH–IST)",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Direct Jeddah (JED, 1–3x/day) and Madinah (MED) via AJet/Pegasus/THY",
+        "fareBandUsdMin": 175,
+        "fareBandUsdMax": 480,
+        "fareBandNotes": "Skyscanner from $175; THY SAR 1,600–2,200 ≈ $427–$587",
+        "modelTicketUsd": 290,
+        "connectivityNotes": "High year-round capacity; August summer peaks drive highest fares"
+      },
+      "costBenchmarks": {
+        "status": "benchmarked",
+        "isCompetitor": false,
+        "procedures": {
+          "cabg": {
+            "homeMinUsd": 20000,
+            "homeMaxUsd": 45000,
+            "homeNote": "SAR 100k top private",
+            "flag": null,
+            "estNetSavingsUsd": 16520,
+            "estNetSavingsPct": 51
+          },
+          "knee_hip": {
+            "homeMinUsd": 11000,
+            "homeMaxUsd": 28000,
+            "homeNote": "Knee $11k+; Hip $28k+",
+            "flag": null,
+            "estNetSavingsUsd": 7120,
+            "estNetSavingsPct": 37
+          },
+          "dental_single": {
+            "homeMinUsd": 950,
+            "homeMaxUsd": 2000,
+            "homeNote": "SAR 3.5k–7.5k (Breakeven after travel)",
+            "flag": "Breakeven (-3%) after flights & lodging",
+            "estNetSavingsUsd": -40,
+            "estNetSavingsPct": -3
+          },
+          "dental_allon4": {
+            "homeMinUsd": 7000,
+            "homeMaxUsd": 15000,
+            "homeNote": "SAR 26.2k–56.2k",
+            "flag": null,
+            "estNetSavingsUsd": 3310,
+            "estNetSavingsPct": 30
+          },
+          "ivf": {
+            "homeMinUsd": 4000,
+            "homeMaxUsd": 8000,
+            "homeNote": "SAR 15k–30k (Complex/ICSI only)",
+            "flag": "Near breakeven (+1%)",
+            "estNetSavingsUsd": 70,
+            "estNetSavingsPct": 1
+          },
+          "hair": {
+            "homeMinUsd": 2500,
+            "homeMaxUsd": 6500,
+            "homeNote": "SAR 9.5k–24k",
+            "flag": null,
+            "estNetSavingsUsd": 610,
+            "estNetSavingsPct": 14
+          }
+        }
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry of Health (MoH Saudi Arabia)",
+            "url": "https://www.moh.gov.sa/en/pages/default.aspx"
+          },
+          {
+            "label": "MoH International Partnerships",
+            "url": "https://www.moh.gov.sa/en/ministry/partnerships/pages/international-partnerships.aspx"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "MoH Unified Medical Referral Platform (High Medical Commission, NAFATH)",
+            "url": "https://www.moh.gov.sa/en/eservices/cards/pages/treatment-requests-system.aspx"
+          },
+          {
+            "label": "Gov.sa Medical Commissions Abroad",
+            "url": "https://my.gov.sa/en/content/health-care"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Riyadh & Consulate Jeddah",
+            "url": "https://www.mfa.gov.tr/yurtdisi-teskilati.tr.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Saudi Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": [
+          "GCC–Türkiye Health Committee & Dec 2025 Saudi–Turkish Social Services Agreement active."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Complex Oncology, Organ & Bone Marrow Transplants (core High Medical Commission outbound categories)",
+          "Cardiothoracic & Bariatric/Metabolic Surgery (23.1% diabetes rate)",
+          "VIP Executive Check-Ups & Orthopedics"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free (tourist entry; formal medical/extended stays use HealthTürkiye Visa Codes or consular medical visas).",
+          "insuranceOrPayer": "State-funded referrals require High Medical Commission / NAFATH approval and Turkish hospital empanelment.",
+          "trustOrAccess": "Cultural expectations: Arabic-speaking female clinicians, halal/VIP family suites."
+        },
+        "outboundOpportunities": [
+          "Hospital Management, PPP Advisory & Multi-Specialty Clinical JVs (Vision 2030 expansion)",
+          "Overseas Pre-Diagnosis & Follow-Up Clinics (70% EK-53 subsidy)",
+          "Virtual Care & Medical Consumables Supply"
+        ],
+        "outboundBarriers": "Feb 2025 Investment Law (MISA) allows up to 100% foreign ownership in hospitals, general clinics, and telehealth, but single-specialty outpatient clinic licensing rules remain contested/restrictive, and SCFHS licensing + Saudization quotas apply."
+      },
+      "mapHub": "Riyadh",
+      "coords": [
+        46.6753,
+        24.7136
+      ]
+    },
+    {
+      "iso3": "CHE",
+      "iso2": "CH",
+      "name": "Switzerland",
+      "cluster": "Western Europe & EU",
+      "clusterId": "western_europe",
+      "rank": 4,
+      "tier": 1,
+      "ek53": false,
+      "subsidyRatePct": 50,
+      "dataGapFlag": "Rich open data (OECD, BAG)",
+      "rationale": "Enters Tier 1 without EK-53 on Europe's widest price spread ($11,784 CHE/cap, 22.0% OOP; up to 79% net CABG and 73% All-on-4 savings).",
+      "indicators": {
+        "chePerCapita2023": 11784,
+        "chePerCapita2024": null,
+        "oopPct": 22.0,
+        "oopNote": "2023",
+        "pop65Pct2025": 20.4,
+        "diabetesPct2024": null,
+        "diabetesBindingNote": "N/B (Aging / Cost dominant)",
+        "dominantPush": "Aging / Cost",
+        "empiricalHighlights": [
+          "Highest per-capita health spending in pilot ($11,784) plus 22.0% OOP share (dental excluded from basic KVG).",
+          "Eurostat EU-SILC 2024 unmet medical-examination rate for 65+ is 0.1%; outbound demand is purely cost-arbitrage and elective access driven."
+        ]
+      },
+      "scores": {
+        "total": 78.0,
+        "pillarA": 76.3,
+        "pillarB": 92.7,
+        "pillarC": 60.2,
+        "subPillars": {
+          "a1": 99.59,
+          "a2": 56,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 85.0,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (92.7)",
+          "b2FlightHoursMin": 3.08,
+          "b2FlightHoursMax": 3.25,
+          "b2FlightTimeScoreMid": 73.96,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 100,
+          "b3Rule": "90d/180d visa-free with National ID card",
+          "c1": null,
+          "c2": 60,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "ZRH",
+          "GVA",
+          "BSL"
+        ],
+        "flightTimeToIstSaw": "3h 05m – 3h 15m",
+        "directIstanbulSummary": "High: Daily nonstop THY, SWISS, Pegasus, AJet across ZRH, GVA, BSL",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Nonstop Basel (BSL) and Geneva (GVA) routes",
+        "fareBandUsdMin": 160,
+        "fareBandUsdMax": 350,
+        "fareBandNotes": "Booking avg ~$313 SAW–ZRH; Skyscanner promos from £76",
+        "modelTicketUsd": 280,
+        "connectivityNotes": "Direct access across both German- and French-speaking cantons"
+      },
+      "costBenchmarks": {
+        "status": "benchmarked",
+        "isCompetitor": false,
+        "procedures": {
+          "cabg": {
+            "homeMinUsd": 65000,
+            "homeMaxUsd": 85000,
+            "homeNote": "Basel/Lustmühle benchmark",
+            "flag": null,
+            "estNetSavingsUsd": 59040,
+            "estNetSavingsPct": 79
+          },
+          "knee_hip": {
+            "homeMinUsd": 18000,
+            "homeMaxUsd": 29000,
+            "homeNote": "Swiss private self-pay range",
+            "flag": null,
+            "estNetSavingsUsd": 11140,
+            "estNetSavingsPct": 47
+          },
+          "dental_single": {
+            "homeMinUsd": 3900,
+            "homeMaxUsd": 6200,
+            "homeNote": "CHF 3.5k–5.5k",
+            "flag": null,
+            "estNetSavingsUsd": 3545,
+            "estNetSavingsPct": 70
+          },
+          "dental_allon4": {
+            "homeMinUsd": 22000,
+            "homeMaxUsd": 35000,
+            "homeNote": "Scaled proxy from CH single-implant rate",
+            "flag": "Scaled proxy from CH single-implant rate",
+            "estNetSavingsUsd": 20820,
+            "estNetSavingsPct": 73
+          },
+          "ivf": {
+            "homeMinUsd": 6800,
+            "homeMaxUsd": 11500,
+            "homeNote": "CHF 6k–10k; CHUV published tariff CHF 5,650+",
+            "flag": null,
+            "estNetSavingsUsd": 3240,
+            "estNetSavingsPct": 35
+          },
+          "hair": {
+            "homeMinUsd": 6500,
+            "homeMaxUsd": 20000,
+            "homeNote": "CHF 5.7k–18k",
+            "flag": null,
+            "estNetSavingsUsd": 9370,
+            "estNetSavingsPct": 71
+          }
+        }
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Federal Office of Public Health (FOPH / BAG)",
+            "url": "https://www.bag.admin.ch/en"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "FOPH Treatment Abroad Rules (Swiss Residents)",
+            "url": "https://www.bag.admin.ch/en/treatment-abroad-for-policyholders-resident-in-switzerland"
+          },
+          {
+            "label": "Common Institution under KVG (Liaison Body)",
+            "url": "https://www.kvg.org/en/"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Bern & Consulates (Zurich, Geneva)",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Switzerland Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": []
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Full-Mouth Restorative Dentistry & Implants (70%–73% est. net savings; dental excluded from basic KVG)",
+          "Elective Orthopedics & Spine Surgery (47% est. net savings)",
+          "Executive Check-Ups & Private Cardiac/IVF"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free with National ID card.",
+          "insuranceOrPayer": "Basic KVG excludes planned non-EU/EFTA care unless approved unavailable; Canton of Zug 2026–2027 rule cuts non-EU emergency insurer share to 2%, making supplemental/complication cover essential.",
+          "trustOrAccess": "Multilingual DE/FR/IT medical records expected."
+        },
+        "outboundOpportunities": [
+          "Boutique Telehealth Second-Opinion & Concierge Liaison Desk (Zurich/Geneva, 50% Decree 10962 support)",
+          "Swiss-Licensed Local Dental/Diagnostic Aftercare Alliances",
+          "Medical Device OEM Supply"
+        ],
+        "outboundBarriers": "MEBEKO/FOPH automatic diploma recognition applies strictly to EU/EFTA citizens; non-EU Turkish doctors face cantonal work-permit hurdles, MedReg barriers, B2–C1 language gates, and high CapEx."
+      },
+      "mapHub": "Zurich",
+      "coords": [
+        8.5417,
+        47.3769
+      ]
+    },
+    {
+      "iso3": "AUT",
+      "iso2": "AT",
+      "name": "Austria",
+      "cluster": "Western Europe & EU",
+      "clusterId": "western_europe",
+      "rank": 5,
+      "tier": 2,
+      "ek53": false,
+      "subsidyRatePct": 50,
+      "dataGapFlag": "Rich open data (Eurostat, OECD)",
+      "rationale": "2.4h flight to IST/ESB, 21.1% aged 65+, high $6,268 CHE/cap, and ÖGK implant exclusions — requires differentiation vs. Prague/Bratislava.",
+      "indicators": {
+        "chePerCapita2023": 6268,
+        "chePerCapita2024": 6739,
+        "oopPct": 16.5,
+        "oopNote": "2024",
+        "pop65Pct2025": 21.1,
+        "diabetesPct2024": null,
+        "diabetesBindingNote": "N/B (Aging 65+ dominant)",
+        "dominantPush": "Aging (65+)",
+        "empiricalHighlights": [
+          "Eurostat EU-SILC 2025 unmet medical-examination rate (65+): 1.2%.",
+          "ÖGK statutory insurance excludes dental implants (local fees €1,500–€3,800)."
+        ]
+      },
+      "scores": {
+        "total": 77.2,
+        "pillarA": 76.3,
+        "pillarB": 86.6,
+        "pillarC": 65.6,
+        "subPillars": {
+          "a1": 85.18,
+          "a2": 64,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 87.92,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (86.6)",
+          "b2FlightHoursMin": 2.33,
+          "b2FlightHoursMax": 2.42,
+          "b2FlightTimeScoreMid": 83.44,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 90,
+          "b3Rule": "90d/180d visa-free (ordinary passport)",
+          "c1": null,
+          "c2": 60,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "VIE"
+        ],
+        "flightTimeToIstSaw": "2h 20m – 2h 25m",
+        "directIstanbulSummary": "High: THY, Pegasus, AJet (~56 weekly SAW–VIE plus daily IST–VIE)",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Up to 2x/day Vienna (VIE) via AJet, Pegasus, SunExpress",
+        "fareBandUsdMin": 140,
+        "fareBandUsdMax": 300,
+        "fareBandNotes": "Skyscanner from £88; Expedia from CA$246",
+        "modelTicketUsd": null,
+        "connectivityNotes": "Short 2.4-hour flight supports repeat-visit dental and rehabilitation pathways"
+      },
+      "costBenchmarks": {
+        "status": "data_gap",
+        "isCompetitor": false,
+        "notice": "Complete five-procedure private hospital benchmarks are sparse in open international datasets for Austria. Display verified WHO CHE/capita parity ($6,268 vs. Türkiye $548 = 11.4x) and isolated published anchors rather than imputed savings.",
+        "isolatedPublishedRanges": [
+          "CABG: ~€19,000",
+          "Single dental implant: €1,500–€3,800",
+          "IVF: ~$4,200"
+        ]
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Federal Ministry of Labour, Social Affairs, Health, Care and Consumer Protection",
+            "url": "https://www.sozialministerium.gv.at/en.html"
+          },
+          {
+            "label": "Austrian National Health Portal (gesundheit.gv.at)",
+            "url": "https://www.gesundheit.gv.at/index.html"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "EU Directive 2011/24/EU NCP (Gesundheit Österreich GmbH)",
+            "url": "https://www.gesundheit.gv.at/service/patientenmobilitaet/patient-mobility-en",
+            "email": "patientenmobilitaet@goeg.at"
+          },
+          {
+            "label": "Doctor Qualification Recognition (USP)",
+            "url": "https://www.usp.gv.at/en/themen/brancheninformationen/gesundheitswesen/aerzte/aerzte-qualifikation-anerkennung.html"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Vienna & Consulates (Salzburg, Bregenz)",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Austria Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": []
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Complex Dental Implants & Prosthetics (ÖGK excludes implants; local fees €1.5k–€3.8k)",
+          "Senior Thermal Care & Post-Op Rehabilitation (21.1% pop 65+)",
+          "Ophthalmology & Orthopedics"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free (ordinary passport).",
+          "insuranceOrPayer": "EU Directive 2011/24/EU applies only inside EU/EEA; ÖGK does not cover planned Turkish care (patients may check Austrian tax-return 'extraordinary burden' eligibility).",
+          "trustOrAccess": "Must differentiate against drive-across Prague/Bratislava dental clinics."
+        },
+        "outboundOpportunities": [
+          "Vienna Liaison & Pre-Diagnosis Office (50% Decree 10962 support)",
+          "Rehab/Thermal Co-Marketing with Austrian Senior Associations & Supplementary Insurers"
+        ],
+        "outboundBarriers": "Non-EU medical degrees fall outside EU Directive 2005/36/EC automatic recognition and require individual non-automatic recognition via the Austrian Medical Chamber (ÖÄK)."
+      },
+      "mapHub": "Vienna",
+      "coords": [
+        16.3738,
+        48.2082
+      ]
+    },
+    {
+      "iso3": "AZE",
+      "iso2": "AZ",
+      "name": "Azerbaijan",
+      "cluster": "CIS & Eurasia",
+      "clusterId": "cis_eurasia",
+      "rank": 6,
+      "tier": 2,
+      "ek53": true,
+      "subsidyRatePct": 70,
+      "dataGapFlag": "Gap: No waitlist API; WHO/TABIB proxy",
+      "rationale": "Highest Pillar C (95.1) in the pilot: 64.6% OOP push, National-ID visa-free shuttle to IST/ESB, 70% EK-53, and proven Liv/Dünyagöz Baku footprints.",
+      "indicators": {
+        "chePerCapita2023": 300,
+        "chePerCapita2024": null,
+        "oopPct": 64.6,
+        "oopNote": "2023",
+        "pop65Pct2025": 9.2,
+        "diabetesPct2024": null,
+        "diabetesBindingNote": "N/B (64.6% OOP Push dominant)",
+        "dominantPush": "OOP Push",
+        "empiricalHighlights": [
+          "64.6% out-of-pocket health expenditure share (highest in the 15-country pilot) drives self-pay tertiary referrals to Istanbul and Ankara.",
+          "Mutual linguistic intelligibility + proven Turkish branded clinic presence (MLP Care / Liv Hospital Baku & Dünyagöz Baku)."
+        ]
+      },
+      "scores": {
+        "total": 77.0,
+        "pillarA": 68.3,
+        "pillarB": 74.1,
+        "pillarC": 95.1,
+        "subPillars": {
+          "a1": 15.82,
+          "a2": 86,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 99.38,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (74.1)",
+          "b2FlightHoursMin": 2.83,
+          "b2FlightHoursMax": 2.83,
+          "b2FlightTimeScoreMid": 78.04,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 100,
+          "b3Rule": "90d/180d visa-free with National ID card",
+          "c1": null,
+          "c2": 100,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "GYD"
+        ],
+        "flightTimeToIstSaw": "2h 50m",
+        "directIstanbulSummary": "Very High: THY, AZAL, Pegasus, AJet (7–8x/day IST–GYD plus SAW)",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "2–3x/day Baku (GYD, 2h 30m–3h) via AZAL, Pegasus, AJet",
+        "fareBandUsdMin": 190,
+        "fareBandUsdMax": 360,
+        "fareBandNotes": "Expedia SAW–GYD from $230 RT; seasonal $159–$785",
+        "modelTicketUsd": null,
+        "connectivityNotes": "High-frequency shuttle corridor enabling seamless Ankara and Istanbul referral intake"
+      },
+      "costBenchmarks": {
+        "status": "data_gap",
+        "isCompetitor": false,
+        "notice": "Complete five-procedure private hospital benchmarks are unavailable in open international datasets for Azerbaijan. Driven by tertiary clinical-capability gap and 64.6% OOP spending ($300 CHE/cap vs. Türkiye $548).",
+        "isolatedPublishedRanges": []
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry of Health of Azerbaijan",
+            "url": "https://sehiyye.gov.az/en/"
+          },
+          {
+            "label": "TABIB (Public Hospital Network)",
+            "url": "https://tabib.gov.az/"
+          },
+          {
+            "label": "SAMHI (State Agency on Mandatory Health Insurance)",
+            "url": "https://its.gov.az/"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "SAMHI Mandatory Health Insurance Portal (domestic referrals)",
+            "url": "https://its.gov.az/"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Baku & Consulates (Ganja, Nakhchivan)",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Azerbaijan Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": [
+          "No public self-service portal for state-funded elective outbound treatment in Türkiye verified (64.6% OOP market).",
+          "Türkiye–Azerbaijan Health Cooperation Protocol (May 2022) & Health Business Forum active."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Oncology, Bone Marrow & Organ Transplantation",
+          "Cardiothoracic & Complex Pediatric Surgery",
+          "Specialized Ophthalmology & Tertiary Diagnostics (64.6% OOP; high linguistic affinity)"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free with National ID card.",
+          "insuranceOrPayer": "SAMHI mandatory health insurance covers domestic TABIB/contracted clinics; care in Türkiye is largely OOP, making upfront fixed-cost transparency vital.",
+          "trustOrAccess": "Minimal language barrier (mutual intelligibility)."
+        },
+        "outboundOpportunities": [
+          "Branded Specialty Hospitals & Satellite Clinics in Baku (proven by MLP Care / Liv Hospital Baku and Dünyagöz Baku, eligible for 70% EK-53 unit support)",
+          "USHAŞ Clinical Training & TABIB Hospital Consultancy"
+        ],
+        "outboundBarriers": "Rural capacity gaps vs. competitive Baku private segment; Analytical Expertise Center (Analitik Ekspertiza Mərkəzi) pharma/private-facility licensing; SAMHI domestic tariff ceilings require dual-tier private/VIP positioning."
+      },
+      "mapHub": "Baku",
+      "coords": [
+        49.8671,
+        40.4093
+      ]
+    },
+    {
+      "iso3": "ARE",
+      "iso2": "AE",
+      "name": "United Arab Emirates",
+      "cluster": "Gulf & MENA",
+      "clusterId": "gulf_mena",
+      "rank": 7,
+      "tier": 2,
+      "ek53": true,
+      "subsidyRatePct": 70,
+      "dataGapFlag": "Gap: No OECD waitlist; DoH/DHA proxy",
+      "rationale": "20.7% diabetes burden, 33%–52% net savings on ortho/dental vs. Dubai, DoH TAMM referrals, 70% EK-53, and visiting-surgeon permit channel.",
+      "indicators": {
+        "chePerCapita2023": 2402,
+        "chePerCapita2024": null,
+        "oopPct": 9.7,
+        "oopNote": "2023",
+        "pop65Pct2025": 1.8,
+        "diabetesPct2024": 20.7,
+        "diabetesBindingNote": "Binding in A3 (20.7% IDF adult diabetes)",
+        "dominantPush": "NCD/Diabetes",
+        "empiricalHighlights": [
+          "20.7% adult diabetes prevalence offsets young expatriate demographic (1.8% aged 65+).",
+          "DHA basic insurance plans exclude IVF and dental; Abu Dhabi UAE-national outbound referrals route through DoH TAMM mini-app."
+        ]
+      },
+      "scores": {
+        "total": 76.6,
+        "pillarA": 66.2,
+        "pillarB": 82.3,
+        "pillarC": 85.1,
+        "subPillars": {
+          "a1": 63.29,
+          "a2": 60,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 80.86,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (82.3)",
+          "b2FlightHoursMin": 4.42,
+          "b2FlightHoursMax": 4.5,
+          "b2FlightTimeScoreMid": 58.48,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 90,
+          "b3Rule": "90d/180d visa-free",
+          "c1": null,
+          "c2": 100,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "DXB",
+          "AUH"
+        ],
+        "flightTimeToIstSaw": "4h 25m – 4h 30m",
+        "directIstanbulSummary": "Very High: THY, Emirates, flydubai, AJet, Pegasus (7–9x/day DXB–IST plus SAW)",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Direct Dubai (DXB, ~4x/week) via flydubai, Pegasus, AJet",
+        "fareBandUsdMin": 220,
+        "fareBandUsdMax": 480,
+        "fareBandNotes": "Skyscanner/AJet from $220 RT",
+        "modelTicketUsd": 320,
+        "connectivityNotes": "Strong widebody business-class availability for VIP executive check-ups and oncology"
+      },
+      "costBenchmarks": {
+        "status": "benchmarked",
+        "isCompetitor": false,
+        "procedures": {
+          "cabg": {
+            "homeMinUsd": 18000,
+            "homeMaxUsd": 35000,
+            "homeNote": "MediGence $26.6k+",
+            "flag": null,
+            "estNetSavingsUsd": 10460,
+            "estNetSavingsPct": 39
+          },
+          "knee_hip": {
+            "homeMinUsd": 12000,
+            "homeMaxUsd": 25000,
+            "homeNote": "AED 30k–75k+",
+            "flag": null,
+            "estNetSavingsUsd": 6060,
+            "estNetSavingsPct": 33
+          },
+          "dental_single": {
+            "homeMinUsd": 2000,
+            "homeMaxUsd": 3500,
+            "homeNote": "UAE private range",
+            "flag": null,
+            "estNetSavingsUsd": 1205,
+            "estNetSavingsPct": 44
+          },
+          "dental_allon4": {
+            "homeMinUsd": 12000,
+            "homeMaxUsd": 20000,
+            "homeNote": "Scaled proxy from UAE dental gap",
+            "flag": "Scaled proxy from UAE dental gap",
+            "estNetSavingsUsd": 8280,
+            "estNetSavingsPct": 52
+          },
+          "ivf": {
+            "homeMinUsd": 5500,
+            "homeMaxUsd": 11000,
+            "homeNote": "AED 20k–45k w/ meds",
+            "flag": null,
+            "estNetSavingsUsd": 2260,
+            "estNetSavingsPct": 27
+          },
+          "hair": {
+            "homeMinUsd": 4300,
+            "homeMaxUsd": 9500,
+            "homeNote": "AED 16k–35k mid–prem",
+            "flag": null,
+            "estNetSavingsUsd": 2980,
+            "estNetSavingsPct": 43
+          }
+        }
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Federal MoHAP (Ministry of Health and Prevention)",
+            "url": "https://mohap.gov.ae/"
+          },
+          {
+            "label": "Dubai Health Authority (DHA)",
+            "url": "https://www.dha.gov.ae/en"
+          },
+          {
+            "label": "Department of Health Abu Dhabi (DoH)",
+            "url": "https://www.doh.gov.ae/"
+          },
+          {
+            "label": "Emirates Drug Establishment (EDE — drugs/devices since Dec 29, 2025)",
+            "url": "https://ede.gov.ae"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "Abu Dhabi DoH International Patient Care Mini-App (TAMM)",
+            "url": "https://www.doh.gov.ae/en/news/doh-launches-international-patient-care-mini-app-on-tamm-"
+          },
+          {
+            "label": "Federal MoHAP Treatment Abroad Service (UAE Nationals)",
+            "url": "https://mohap.gov.ae/"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "GCC–Türkiye Bilateral Health Committee (MoHAP)",
+            "url": "https://mohap.gov.ae/en/w/uae-participates-in-gcc-turkish-bilateral-health-committee-meeting-in-kuwait-1"
+          },
+          {
+            "label": "Turkish Embassy Abu Dhabi & Consulate Dubai",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı UAE Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": []
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "High-Acuity Oncology, Neurosurgery & Transplants (national + expat tiers)",
+          "Orthopedic Joint Replacement & Full-Arch Dental (33%–52% est. net savings vs. Dubai)",
+          "Bariatric/Metabolic Surgery & IVF (20.7% diabetes; DHA basic plans exclude IVF/dental)"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free.",
+          "insuranceOrPayer": "DHA basic cover excludes IVF and dental; Abu Dhabi UAE-national outbound care routes through DoH TAMM International Patient Care.",
+          "trustOrAccess": "High expectations for bilingual AR/EN concierge and transparent VAT-exempt medical invoicing."
+        },
+        "outboundOpportunities": [
+          "Dubai/Abu Dhabi Triage & Follow-Up Hubs (70% EK-53 subsidy)",
+          "Visiting Specialist Surgeon Permits (MOHAP/DHA permit 2–4 part-time visiting permits hosted by licensed local facilities)",
+          "HealthTech / Diagnostics Export"
+        ],
+        "outboundBarriers": "Five separate regulators (DHA, DoH, MOHAP, SHA, DCAS) — a license in one emirate is invalid in another; separate EDE registration for medicines/devices (since Dec 29, 2025); tight insurer panel empanelment and high local OpEx."
+      },
+      "mapHub": "Dubai",
+      "coords": [
+        55.2708,
+        25.2048
+      ]
+    },
+    {
+      "iso3": "BGR",
+      "iso2": "BG",
+      "name": "Bulgaria",
+      "cluster": "Balkan Border / EU",
+      "clusterId": "balkan_eu",
+      "rank": 8,
+      "tier": 2,
+      "ek53": false,
+      "subsidyRatePct": 50,
+      "dataGapFlag": "Rich open data (Eurostat, OECD 2026)",
+      "rationale": "75m flight / land border + National-ID visa-free + 35.1% OOP & 22.2% 65+ drive oncology/cardiology cross-border escalation (proven by Acıbadem City Clinic).",
+      "indicators": {
+        "chePerCapita2023": 1258,
+        "chePerCapita2024": null,
+        "oopPct": 35.1,
+        "oopNote": "Latest WDI Table 2.12 baseline",
+        "pop65Pct2025": 22.2,
+        "diabetesPct2024": null,
+        "diabetesBindingNote": "N/B (Aging / OOP dominant)",
+        "dominantPush": "Aging / OOP",
+        "empiricalHighlights": [
+          "Eurostat EU-SILC 2025 unmet medical-examination rate (65+): 2.0% (highest among EU pilot peers).",
+          "Bulgaria's National Children's Hospital still being restarted as of Sept 2026, sustaining pediatric tertiary demand.",
+          "Flagship Turkish footprint: Acıbadem City Clinic operates 4 inpatient hospitals in Sofia (including JCI-accredited Tokuda) + Varna Medical Center."
+        ]
+      },
+      "scores": {
+        "total": 75.6,
+        "pillarA": 74.6,
+        "pillarB": 76.4,
+        "pillarC": 76.3,
+        "subPillars": {
+          "a1": 48.53,
+          "a2": 82,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 92.5,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (76.4)",
+          "b2FlightHoursMin": 1.25,
+          "b2FlightHoursMax": 1.33,
+          "b2FlightTimeScoreMid": 96.52,
+          "b2DirectESB": 0,
+          "b2RouteFreqTier": null,
+          "b3": 100,
+          "b3Rule": "90d/180d visa-free with National ID card",
+          "c1": null,
+          "c2": 60,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "SOF",
+          "Land Border"
+        ],
+        "flightTimeToIstSaw": "1h 15m – 1h 20m",
+        "directIstanbulSummary": "Very High + Land Border: THY 23/wk IST–SOF; Pegasus 9/wk SAW–SOF; direct overland border access",
+        "directAnkaraEsb": "No",
+        "directAnkaraDetails": "1-stop via IST; direct overland/air access into Edirne and Istanbul",
+        "fareBandUsdMin": 90,
+        "fareBandUsdMax": 285,
+        "fareBandNotes": "Google Flights Pegasus from $87 (typ. $105–$185); THY typ. $155–$285",
+        "modelTicketUsd": null,
+        "connectivityNotes": "Unmatched short-haul proximity drives high-frequency cross-border oncology and cardiology visits"
+      },
+      "costBenchmarks": {
+        "status": "data_gap",
+        "isCompetitor": false,
+        "notice": "Complete five-procedure private hospital benchmarks are unavailable in open international datasets for Bulgaria. Driven by tertiary oncology/cardiology/pediatric capability gaps and 35.1% OOP burden ($1,258 CHE/cap vs. Türkiye $548).",
+        "isolatedPublishedRanges": [
+          "Hip replacement: ~$3,694"
+        ]
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry of Health of Bulgaria (EN)",
+            "url": "https://www.mh.government.bg/en/"
+          },
+          {
+            "label": "Ministry of Health of Bulgaria (BG)",
+            "url": "https://www.mh.government.bg/"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "EU Directive 2011/24/EU NCP — NHIF / NZOK (EU/EEA only, not Türkiye)",
+            "url": "https://www.nhif.bg/en",
+            "email": "crossbordercare@nhif.bg"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Sofia & Consulates (Plovdiv, Burgas)",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Bulgaria Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": [
+          "Balkan Health Business Forum held in Edirne (April 2025)."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Medical & Radiation Oncology (PET-CT, Immunotherapy, Radiotherapy)",
+          "Cardiology, Cardiac Surgery & Pediatric Tertiary Care (National Children's Hospital still being restarted as of Sept 2026)",
+          "Diagnostics & Fertility (35.1% OOP; 22.2% pop 65+)"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free with National ID card.",
+          "insuranceOrPayer": "EU Directive 2011/24/EU via NHIF does not cover non-EU Türkiye; cross-border care is self-pay or private supplemental insurance.",
+          "trustOrAccess": "1h 15m flight or short overland border trip; Bulgarian-speaking clinical desks essential."
+        },
+        "outboundOpportunities": [
+          "Integrated Cross-Border Hospital Networks & Diagnostic Hubs (proven by Acıbadem City Clinic: 4 inpatient hospitals in Sofia incl. JCI Tokuda + Varna Medical Center)",
+          "Balkan HealthTech & Pharma Distribution"
+        ],
+        "outboundBarriers": "EU member-state compliance (GDPR, EU medical regulations, NHIF contracting); non-EU Turkish doctors face EU Directive 2005/36/EC gates (note Bulgaria MoH's Dec 2026 draft ordinance specifically facilitating invited foreign specialists for scientific exchange)."
+      },
+      "mapHub": "Sofia",
+      "coords": [
+        23.3219,
+        42.6977
+      ]
+    },
+    {
+      "iso3": "KWT",
+      "iso2": "KW",
+      "name": "Kuwait",
+      "cluster": "Gulf & MENA",
+      "clusterId": "gulf_mena",
+      "rank": 9,
+      "tier": 2,
+      "ek53": false,
+      "subsidyRatePct": 50,
+      "dataGapFlag": "Gap: No OECD waitlist; MOH board proxy",
+      "rationale": "25.6% adult diabetes (#3 globally, maxes A3 at 100), Oct 2023 Kuwait–Türkiye Health MoU, and Supreme Medical Committee outbound pathway.",
+      "indicators": {
+        "chePerCapita2023": 1679,
+        "chePerCapita2024": null,
+        "oopPct": 10.0,
+        "oopNote": "2023",
+        "pop65Pct2025": 3.2,
+        "diabetesPct2024": 25.6,
+        "diabetesBindingNote": "Binding in A3 (25.6% IDF adult diabetes — #3 globally)",
+        "dominantPush": "NCD/Diabetes",
+        "empiricalHighlights": [
+          "25.6% adult diabetes prevalence (#3 globally) hits the 100 ceiling in Sub-Pillar A3.",
+          "Active October 2023 Kuwait–Türkiye Health Cooperation MoU covering joint treatment abroad, procurement, investments, and training."
+        ]
+      },
+      "scores": {
+        "total": 75.4,
+        "pillarA": 76.6,
+        "pillarB": 74.5,
+        "pillarC": 74.7,
+        "subPillars": {
+          "a1": 55.12,
+          "a2": 78,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 100.0,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (74.5)",
+          "b2FlightHoursMin": 3.33,
+          "b2FlightHoursMax": 3.67,
+          "b2FlightTimeScoreMid": 70.0,
+          "b2DirectESB": 0,
+          "b2RouteFreqTier": null,
+          "b3": 90,
+          "b3Rule": "90d/180d visa-free",
+          "c1": null,
+          "c2": 60,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "KWI"
+        ],
+        "flightTimeToIstSaw": "3h 20m – 3h 40m",
+        "directIstanbulSummary": "High: Daily nonstop THY, Kuwait Airways, Pegasus to IST/SAW",
+        "directAnkaraEsb": "No",
+        "directAnkaraDetails": "Year-round nonstop ESB not listed in Dec 2026 schedule; 1-stop via IST",
+        "fareBandUsdMin": 180,
+        "fareBandUsdMax": 450,
+        "fareBandNotes": "Skyscanner promos from £106–£117; full-service higher",
+        "modelTicketUsd": null,
+        "connectivityNotes": "Official Kuwait MoH referrals rely primarily on high-frequency IST access"
+      },
+      "costBenchmarks": {
+        "status": "data_gap",
+        "isCompetitor": false,
+        "notice": "Complete five-procedure private hospital benchmarks are sparse in open international datasets for Kuwait. Evaluate via WHO CHE/capita parity ($1,679 vs. Türkiye $548 = 3.1x) and Supreme Medical Committee tertiary referral demand.",
+        "isolatedPublishedRanges": []
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry of Health Kuwait (MoH)",
+            "url": "https://www.moh.gov.kw"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "Kuwait Gov Online — Request Treatment Abroad (Supreme Medical Committee)",
+            "url": "https://e.gov.kw/sites/kgoenglish/Pages/Services/MOH/RequestTreatmentAbroad.aspx"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Kuwait",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Kuwait Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": [
+          "Kuwait MoH operates a 24/7 Virtual Health Office for patients treated abroad.",
+          "Active Kuwait–Türkiye Health Cooperation MoU signed Oct 2023."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "State-Referred Tertiary Oncology, Cardiac & Pediatric Surgery (Supreme Medical Committee abroad pathway)",
+          "Bariatric, Metabolic & Diabetic-Complication Care (25.6% diabetes — #3 globally)",
+          "Orthopedics & Executive Check-Ups"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free.",
+          "insuranceOrPayer": "Citizens need MoH Specialty/Supreme Medical Committee approval (Form No. 1) verifying local unavailability, supported via Kuwait's 24/7 Virtual Health Office; expats rely on self-pay/private plans (Afya covers subsidized public care only).",
+          "trustOrAccess": "Arabic coordination + English medical reports required for Kuwait MoH."
+        },
+        "outboundOpportunities": [
+          "G2G Medication/Device Procurement & Short-Term Clinical Training (explicit pillars of Oct 2023 Kuwait–Türkiye Health MoU)",
+          "Direct Empanelment with Kuwait MoH Virtual Office",
+          "Local Partner Triage Desk"
+        ],
+        "outboundBarriers": "KDIPA direct-investment licensing required for foreign majority ownership (otherwise local Kuwaiti partner rules apply); Kuwait MoH clinician licensing is jurisdiction-specific."
+      },
+      "mapHub": "Kuwait City",
+      "coords": [
+        47.9774,
+        29.3759
+      ]
+    },
+    {
+      "iso3": "MLT",
+      "iso2": "MT",
+      "name": "Malta",
+      "cluster": "Western Europe & EU",
+      "clusterId": "western_europe",
+      "rank": 10,
+      "tier": 2,
+      "ek53": false,
+      "subsidyRatePct": 50,
+      "dataGapFlag": "Small-island tertiary referral gap",
+      "rationale": "Active Malta–Türkiye Health MoU, 30.9% OOP, daily IST–MLA flights, and Mater Dei quaternary scale constraints open visiting-specialist & referral paths.",
+      "indicators": {
+        "chePerCapita2023": 3623,
+        "chePerCapita2024": null,
+        "oopPct": 30.9,
+        "oopNote": "2023",
+        "pop65Pct2025": 20.5,
+        "diabetesPct2024": null,
+        "diabetesBindingNote": "N/B (Aging / OOP dominant)",
+        "dominantPush": "Aging / OOP",
+        "empiricalHighlights": [
+          "Eurostat EU-SILC 2025 unmet medical-examination rate (65+): 0.1%, yet small-island scale limits quaternary specialist capacity at Mater Dei Hospital.",
+          "Effective bilateral Malta–Türkiye Health Cooperation MoU provides direct G2G channel alongside Mater Dei's Treatment Abroad Coordination Office."
+        ]
+      },
+      "scores": {
+        "total": 72.4,
+        "pillarA": 77.4,
+        "pillarB": 75.7,
+        "pillarC": 59.7,
+        "subPillars": {
+          "a1": 72.67,
+          "a2": 76,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 85.42,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (75.7)",
+          "b2FlightHoursMin": 2.58,
+          "b2FlightHoursMax": 2.67,
+          "b2FlightTimeScoreMid": 80.44,
+          "b2DirectESB": 0,
+          "b2RouteFreqTier": null,
+          "b3": 100,
+          "b3Rule": "90d/180d visa-free with National ID card",
+          "c1": null,
+          "c2": 60,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "MLA"
+        ],
+        "flightTimeToIstSaw": "2h 35m – 2h 40m",
+        "directIstanbulSummary": "Moderate-High: Daily nonstop IST–MLA via THY and KM Malta Airlines",
+        "directAnkaraEsb": "No",
+        "directAnkaraDetails": "1-stop via IST (14x/day IST–ESB domestic hop, 1h 10m–1h 20m)",
+        "fareBandUsdMin": 175,
+        "fareBandUsdMax": 400,
+        "fareBandNotes": "Skyscanner from £103; Trip.com from $175; THY higher",
+        "modelTicketUsd": null,
+        "connectivityNotes": "Single island hub; reliable daily wide-network connection into Istanbul tertiary centers"
+      },
+      "costBenchmarks": {
+        "status": "data_gap",
+        "isCompetitor": false,
+        "notice": "Complete five-procedure private hospital benchmarks are unavailable in open international datasets for Malta. Evaluate via WHO CHE/capita parity ($3,623 vs. Türkiye $548 = 6.6x), 30.9% OOP share, and island quaternary referral requirements.",
+        "isolatedPublishedRanges": []
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry for Health and Active Ageing (Malta)",
+            "url": "https://health.gov.mt/"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "EU Directive 2011/24/EU NCP Malta",
+            "url": "https://crossborderhealth.gov.mt/crossborder-healthcare-services/",
+            "email": "crossborderhealth@gov.mt"
+          },
+          {
+            "label": "Treatment Abroad Coordination Office (Mater Dei National Highly Specialised Referrals)",
+            "url": "https://treatmentabroad.gov.mt/en/treatment-abroad-coordination-office/"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Effective Malta–Türkiye Health Cooperation MoU (Malta MFA)",
+            "url": "https://foreign.gov.mt/treaty/memorandum-of-understanding-between-the-government-of-the-republic-of-malta-and-the-government-of-the-republic-of-turkey-on-cooperation-in-the-fields-of-health-and-medical-sciences/"
+          },
+          {
+            "label": "Turkish MoH DİSAB Malta MoU Record",
+            "url": "https://disab.saglik.gov.tr/EN,15208/memorandum-of-understanding-signed-for-cooperation-in-the-fields-of-health-and-medical-sciences-between-turkey-and-malta.html?_Dil=1"
+          }
+        ],
+        "dataGapNotes": []
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Quaternary / Complex Specialist Referrals (oncology, complex cardiac, transplant care exceeding Mater Dei scale)",
+          "High-End Ophthalmology & Robotic Surgery",
+          "Restorative Dentistry (30.9% OOP share)"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free with National ID card.",
+          "insuranceOrPayer": "EU Directive 2011/24/EU covers EU states, and Mater Dei's Treatment Abroad Office historically liaises with UK hospitals via London; requires activating the effective Malta–Türkiye Health MoU for direct G2G contracting.",
+          "trustOrAccess": "English-first clinical documentation required."
+        },
+        "outboundOpportunities": [
+          "Visiting Turkish Specialist Exchanges at Mater Dei (explicitly encouraged by Malta MoH to reduce family travel hardship)",
+          "B2B Tele-Oncology Tumor Boards under the active bilateral MoU"
+        ],
+        "outboundBarriers": "Small domestic island market makes standalone Turkish-owned inpatient hospitals uneconomic; EU Directive 2005/36/EC bars automatic non-EU physician registration."
+      },
+      "mapHub": "Valletta",
+      "coords": [
+        14.5146,
+        35.8989
+      ]
+    },
+    {
+      "iso3": "UZB",
+      "iso2": "UZ",
+      "name": "Uzbekistan",
+      "cluster": "CIS & Eurasia",
+      "clusterId": "cis_eurasia",
+      "rank": 11,
+      "tier": 2,
+      "ek53": true,
+      "subsidyRatePct": 70,
+      "dataGapFlag": "High Gap: No OECD; WHO/ILO 2026 proxy",
+      "rationale": "64.1% OOP tertiary push, Jan 29, 2026 bilateral Health Agreement, $300M Fergana PPP hospital award, and 70% EK-53 subsidy.",
+      "indicators": {
+        "chePerCapita2023": 192,
+        "chePerCapita2024": null,
+        "oopPct": 64.1,
+        "oopNote": "2023",
+        "pop65Pct2025": 6.1,
+        "diabetesPct2024": 7.5,
+        "diabetesBindingNote": "N/B (64.1% OOP Push dominant)",
+        "dominantPush": "OOP Push",
+        "empiricalHighlights": [
+          "64.1% OOP share + low $192 CHE/capita drive outbound tertiary demand in hematology, oncology, and transplants.",
+          "Signed Uzbekistan–Türkiye Health Cooperation Agreement in Ankara (Jan 29, 2026) and awarded $300M 800-bed Fergana PPP Medical Center (Apr 2026) to Saudi Vision Int'l + Turkish Koç Construction (IFC/BMZ backed)."
+        ]
+      },
+      "scores": {
+        "total": 71.6,
+        "pillarA": 65.9,
+        "pillarB": 66.6,
+        "pillarC": 87.6,
+        "subPillars": {
+          "a1": 5.63,
+          "a2": 88,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 98.62,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (66.6)",
+          "b2FlightHoursMin": 4.5,
+          "b2FlightHoursMax": 4.93,
+          "b2FlightTimeScoreMid": 55.36,
+          "b2DirectESB": "partial",
+          "b2RouteFreqTier": null,
+          "b3": 90,
+          "b3Rule": "90d/180d visa-free",
+          "c1": null,
+          "c2": 100,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "TAS",
+          "SKD",
+          "BHK",
+          "UGC"
+        ],
+        "flightTimeToIstSaw": "4h 30m – 4h 56m",
+        "directIstanbulSummary": "Strong: THY, Uzbekistan Airways, Centrum Air, Qanot Sharq (6–10x/day IST–TAS + regional cities)",
+        "directAnkaraEsb": "Partial",
+        "directAnkaraDetails": "Newly added direct Samarkand (SKD) via AJet; Tashkent (TAS) 1-stop via IST",
+        "fareBandUsdMin": 315,
+        "fareBandUsdMax": 520,
+        "fareBandNotes": "Kayak typical $355–$464 (avg $404); Booking peak avg $668",
+        "modelTicketUsd": null,
+        "connectivityNotes": "Expanding private-carrier competition (Centrum Air, Qanot Sharq) is compressing fares"
+      },
+      "costBenchmarks": {
+        "status": "data_gap",
+        "isCompetitor": false,
+        "notice": "Complete five-procedure private hospital benchmarks are unavailable in open international datasets for Uzbekistan. Driven by clinical-capability gaps and 64.1% OOP financing ($192 CHE/cap vs. Türkiye $548).",
+        "isolatedPublishedRanges": []
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry of Health of Uzbekistan",
+            "url": "https://gov.uz/en/ssv"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "Ministry of Economy & Finance — Healthcare PPP Tenders",
+            "url": "https://gov.uz/en/imv/news/view/127560"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Prior Uzbekistan–Türkiye Health Cooperation MoU (MoH)",
+            "url": "https://www.saglik.gov.tr/TR-26135/ozbekistan-ile-saglik-alaninda-isbirligine-dair-mutabakat-muhtirasi-imzalandi.html"
+          },
+          {
+            "label": "Ticaret Bakanlığı Uzbekistan Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": [
+          "No public state outbound treatment-abroad reimbursement portal verified (64.1% private OOP market).",
+          "New Uzbekistan–Türkiye Health Cooperation Agreement signed in Ankara on January 29, 2026."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Hematology, Oncology & Organ/Tissue Transplants (explicit bilateral MoU priorities)",
+          "Pediatric Cardiac & Neurosurgery",
+          "High-Acuity Diagnostics & Fertility (64.1% OOP; regional bed/quality gaps)"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free.",
+          "insuranceOrPayer": "Low CHE ($192/cap) and 64.1% OOP mean self-pay families require all-inclusive written hospital quotes upfront.",
+          "trustOrAccess": "Uzbek & Russian coordinators essential; 4.5–5 hr nonstop flight to IST."
+        },
+        "outboundOpportunities": [
+          "Consortium PPP Hospitals & Hospital Management (flagship proof: $300M 800-bed Fergana PPP Medical Center awarded Apr 2026 to Saudi Vision Int'l + Turkish Koç Construction with IFC/BMZ support)",
+          "Tashkent/Samarkand Pre-Screening Clinics (70% EK-53)",
+          "Workforce Training & HIS Digitalization under Jan 2026 Agreement"
+        ],
+        "outboundBarriers": "Evolving 2026–2036 regional master plans and UHC purchasing reforms; stringent PPP financial/experience tender criteria; foreign-currency repatriation and local specialist credentialing rules."
+      },
+      "mapHub": "Tashkent",
+      "coords": [
+        69.2401,
+        41.2995
+      ]
+    },
+    {
+      "iso3": "IRQ",
+      "iso2": "IQ",
+      "name": "Iraq",
+      "cluster": "Gulf & MENA",
+      "clusterId": "gulf_mena",
+      "rank": 12,
+      "tier": 3,
+      "ek53": false,
+      "subsidyRatePct": 50,
+      "dataGapFlag": "High Gap: No OECD; Kapita/WHO proxy",
+      "rationale": "Severe bed deficit (1.06/1,000) & $750M–$1B annual outbound spend (200k+ patients), suppressed into Tier 3 by age-restricted visas (15–50) and non-EK-53 status.",
+      "indicators": {
+        "chePerCapita2023": 333,
+        "chePerCapita2024": null,
+        "oopPct": 54.0,
+        "oopNote": "2023",
+        "pop65Pct2025": 3.5,
+        "diabetesPct2024": 13.4,
+        "diabetesBindingNote": "N/B (54.0% OOP / Beds dominant)",
+        "dominantPush": "OOP / Beds",
+        "empiricalHighlights": [
+          "June 2026 Kapita Research investor brief: Iraq operates with just 1.06 hospital beds per 1,000 residents (vs. 3.05 in Türkiye) and loses $750M–$1B annually across 200,000+ outbound patients.",
+          "Domestic NHI (Dhamani, Law No. 22/2020) targets 5.5M enrollees across nine additional provinces in 2026."
+        ]
+      },
+      "scores": {
+        "total": 69.5,
+        "pillarA": 68.5,
+        "pillarB": 65.5,
+        "pillarC": 76.7,
+        "subPillars": {
+          "a1": 18.2,
+          "a2": 94,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3 (highest system strain in pilot)",
+          "a3": 83.08,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (65.5)",
+          "b2FlightHoursMin": 2.42,
+          "b2FlightHoursMax": 3.0,
+          "b2FlightTimeScoreMid": 79.48,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 45,
+          "b3Rule": "Age-restricted exemption (<15 and >50 visa-free 90d/180d since Sept 2024); ages 15–50 require consular visa (or 30d e-Visa only with valid Schengen/US/UK/Ireland visa)",
+          "c1": null,
+          "c2": 60,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "BGW",
+          "EBL"
+        ],
+        "flightTimeToIstSaw": "2h 25m – 3h 00m",
+        "directIstanbulSummary": "High: THY (2–3x/day BGW, 1–2x/day EBL), Iraqi Airways, UR Airlines, Fly Baghdad, Pegasus, AJet",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Direct Baghdad (BGW, 2h 20m) and Erbil (EBL, 2h) via AJet/Iraqi Airways",
+        "fareBandUsdMin": 220,
+        "fareBandUsdMax": 480,
+        "fareBandNotes": "Booking avg $370 SAW–BGW; Skyscanner SAW from £126, IST from £228",
+        "modelTicketUsd": null,
+        "connectivityNotes": "Direct access to both Ankara and Istanbul plus overland border connectivity from northern Iraq"
+      },
+      "costBenchmarks": {
+        "status": "data_gap",
+        "isCompetitor": false,
+        "notice": "Complete five-procedure private hospital benchmarks are unavailable in open international datasets for Iraq. Demand is driven by severe tertiary infrastructure deficit (1.06 beds/1,000 vs. Türkiye 3.05) and 54.0% OOP ($333 CHE/cap).",
+        "isolatedPublishedRanges": []
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Federal Ministry of Health Iraq",
+            "url": "https://moh.gov.iq/"
+          },
+          {
+            "label": "Kurdistan Regional Government (KRG) Portal",
+            "url": "https://gov.krd/"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "Iraq National Investment Commission",
+            "url": "https://investpromo.gov.iq/"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Baghdad & Consulates (Erbil, Basra, Mosul, Sulaymaniyah)",
+            "url": "https://www.mfa.gov.tr/yurtdisi-teskilati.tr.mfa"
+          },
+          {
+            "label": "Baghdad Trade Counsellor (bagdat@ticaret.gov.tr via Ticaret Bakanlığı)",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati",
+            "email": "bagdat@ticaret.gov.tr"
+          }
+        ],
+        "dataGapNotes": [
+          "Legacy standalone KRG MoH site mohkrg.org archived; separate Federal vs. KRG governorate licensing applies.",
+          "No public English online state outbound medical-referral portal verified. Domestic NHI (Dhamani, Law No. 22/2020) links via Ur portal on moh.gov.iq."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Tertiary Oncology & Pediatric Hematology/Surgery (1.06 beds/1,000 vs. 3.05 in Türkiye)",
+          "Neurosurgery, Spine & Cardiac Surgery",
+          "Organ Transplant & Diagnostics ($750M–$1B est. annual outbound spend)"
+        ],
+        "inboundFrictions": {
+          "visa": "Major friction: Citizens under 15 and over 50 are visa-exempt (90d/180d since Sept 2024); ages 15–50 require a consular visa (or 30d e-Visa only if holding valid Schengen/US/UK/Ireland visa).",
+          "insuranceOrPayer": "54% OOP cash-heavy market vulnerable to unlicensed intermediaries; use HealthTürkiye Visa Codes.",
+          "trustOrAccess": "Arabic & Kurdish interpreters essential."
+        },
+        "outboundOpportunities": [
+          "Turnkey Hospital Management Contracts (Iraq MoH actively contracting international operators for 7 modern public hospitals)",
+          "Contracted Diagnostics, Consumables & Pharma Supply for expanding Dhamani NHI (5.5M target in 2026)",
+          "Baghdad/Erbil Pre-Screening Partner Clinics"
+        ],
+        "outboundBarriers": "Dual legal regimes (Federal Iraq vs. KRG require separate corporate and health-facility licenses); strict legal separation between investment approval, hospital licensing, and referral-commission legality; foreign-doctor work permits and payment-collection risk."
+      },
+      "mapHub": "Baghdad",
+      "coords": [
+        44.3661,
+        33.3152
+      ]
+    },
+    {
+      "iso3": "KAZ",
+      "iso2": "KZ",
+      "name": "Kazakhstan",
+      "cluster": "CIS & Eurasia",
+      "clusterId": "cis_eurasia",
+      "rank": 13,
+      "tier": 3,
+      "ek53": true,
+      "subsidyRatePct": 70,
+      "dataGapFlag": "Gap: No OECD waitlist; MOH/PPP proxy",
+      "rationale": "Strong Pillar C (89.0, 70% EK-53, €454M Kokshetau PPP proof point, state outbound dossier), moderated by lower demographic/OOP push (A: 53.8) and 5h+ flights.",
+      "indicators": {
+        "chePerCapita2023": 490,
+        "chePerCapita2024": null,
+        "oopPct": 27.6,
+        "oopNote": "2023",
+        "pop65Pct2025": 9.0,
+        "diabetesPct2024": 6.8,
+        "diabetesBindingNote": "N/B (27.6% OOP / Tertiary dominant)",
+        "dominantPush": "OOP / Tertiary",
+        "empiricalHighlights": [
+          "State Outbound Treatment Referral Service operates under Guaranteed Volume of Free Medical Care via non-electronic regional commission dossier.",
+          "Flagship Turkish PPP proof: Rönesans Sağlık Yatırım €454M 630-bed Kokshetau PPP Hospital (co-financed by EBRD, AIIB, DEG, Proparco)."
+        ]
+      },
+      "scores": {
+        "total": 67.5,
+        "pillarA": 53.8,
+        "pillarB": 67.7,
+        "pillarC": 89.0,
+        "subPillars": {
+          "a1": 27.01,
+          "a2": 78,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 42.46,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (67.7)",
+          "b2FlightHoursMin": 4.92,
+          "b2FlightHoursMax": 5.62,
+          "b2FlightTimeScoreMid": 48.76,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 90,
+          "b3Rule": "90d/180d visa-free",
+          "c1": null,
+          "c2": 100,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "ALA",
+          "NQZ",
+          "SCO"
+        ],
+        "flightTimeToIstSaw": "4h 55m – 5h 37m",
+        "directIstanbulSummary": "Strong: THY & Air Astana (4x/day ALA–IST, 2–3x/day NQZ–IST); Pegasus/AJet 6x/wk SAW–ALA",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Direct Almaty (ALA, ~5h) and Astana (NQZ, ~5h) routes",
+        "fareBandUsdMin": 250,
+        "fareBandUsdMax": 550,
+        "fareBandNotes": "Skyscanner SAW–ALA from £154; Aktau SAW–SCO ~$135–$177; full-service higher",
+        "modelTicketUsd": null,
+        "connectivityNotes": "Longer flight times favor bundled 10–14 day diagnostic and surgical itineraries"
+      },
+      "costBenchmarks": {
+        "status": "data_gap",
+        "isCompetitor": false,
+        "notice": "Complete five-procedure private hospital benchmarks are sparse in open international datasets for Kazakhstan. Evaluate via WHO CHE/capita parity ($490 vs. Türkiye $548) and tertiary clinical capability.",
+        "isolatedPublishedRanges": [
+          "Hip replacement: $2,868–$12,280 across tiers"
+        ]
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry of Healthcare of Kazakhstan (Primary)",
+            "url": "https://www.gov.kz/memleket/entities/dsm?lang=en"
+          },
+          {
+            "label": "Ministry of Healthcare of Kazakhstan (Alt)",
+            "url": "https://www.gov.kz/org/dsm?lang=en"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "State Outbound Treatment Referral Service (Non-electronic regional commission dossier)",
+            "url": "https://www.gov.kz/org/dsm/activities/services?lang=en"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Türkiye–Kazakhstan MoU on Health Investments (PPP / USHAŞ)",
+            "url": "https://www.saglik.gov.tr/EN-58502/memorandum-of-understanding-between-turkey-and-kazakhstan-in-the-field-of-health-investments.html"
+          },
+          {
+            "label": "Turkish Embassy Astana & Consulates (Almaty, Aktau, Turkistan)",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Kazakhstan Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": [
+          "2027–2028 Bilateral Health Cooperation Plan active alongside Health Investments MoU."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Complex Oncology, Radiotherapy & Pediatric Onco-Hematology",
+          "Organ Transplant & Neurosurgery",
+          "Complex Orthopedics & Diagnostics (supported by state outbound referral pathway)"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free.",
+          "insuranceOrPayer": "State-funded referrals require non-electronic regional commission dossier approval.",
+          "trustOrAccess": "5+ hour flight times require bundled 10–14 day diagnostic-plus-surgical stays; Russian and Kazakh patient coordinators needed."
+        },
+        "outboundOpportunities": [
+          "Multilateral-Backed Healthcare PPPs & Facility Management (flagship proof: Rönesans Sağlık Yatırım €454M 630-bed Kokshetau PPP Hospital with EBRD/AIIB/DEG/Proparco)",
+          "Almaty/Astana Pre-Diagnosis Centers (70% EK-53 subsidy)"
+        ],
+        "outboundBarriers": "Complex national PPP tendering and multi-year FM KPIs; MoH licensing of foreign clinical specialists (gov.kz/org/dsm specialist admission certificates); pharma/device expertise approvals."
+      },
+      "mapHub": "Almaty",
+      "coords": [
+        76.8897,
+        43.2389
+      ]
+    },
+    {
+      "iso3": "RUS",
+      "iso2": "RU",
+      "name": "Russia",
+      "cluster": "CIS & Eurasia",
+      "clusterId": "cis_eurasia",
+      "rank": 14,
+      "tier": 3,
+      "ek53": true,
+      "subsidyRatePct": 70,
+      "dataGapFlag": "Gap: Sanctions & payment-rail friction",
+      "rationale": "Massive airlift & historical volume, but negative price arbitrage vs. Moscow clinics, total Russian bank-card disconnection since Sept 2022, and secondary sanctions restrict focus to tertiary biologics/oncology.",
+      "indicators": {
+        "chePerCapita2023": 1003,
+        "chePerCapita2024": null,
+        "oopPct": 28.4,
+        "oopNote": "2023",
+        "pop65Pct2025": 17.8,
+        "diabetesPct2024": null,
+        "diabetesBindingNote": "N/B (Aging / Access dominant)",
+        "dominantPush": "Aging / Access",
+        "empiricalHighlights": [
+          "Russian Mir, Visa, Mastercard, and Russian UnionPay cards remain completely disconnected in Türkiye as of late 2026 (since Sept 2022).",
+          "Negative price arbitrage across all 6 benchmarked procedures vs. Moscow clinics; sustainable edge is access to FDA/CE biologics, oncology immunotherapy, and robotic platforms."
+        ]
+      },
+      "scores": {
+        "total": 65.8,
+        "pillarA": 64.0,
+        "pillarB": 62.6,
+        "pillarC": 73.2,
+        "subPillars": {
+          "a1": 43.36,
+          "a2": 72,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 74.17,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (62.6)",
+          "b2FlightHoursMin": 3.83,
+          "b2FlightHoursMax": 4.75,
+          "b2FlightTimeScoreMid": 60.52,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 75,
+          "b3Rule": "60 days per entry (max 90d/180d) visa-free",
+          "c1": null,
+          "c2": 100,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "VKO",
+          "SVO",
+          "DME",
+          "LED"
+        ],
+        "flightTimeToIstSaw": "3h 50m – 4h 45m",
+        "directIstanbulSummary": "Very High: THY (51/wk IST–VKO), Aeroflot, Pobeda, Pegasus, AJet, S7, Southwind (13+/day Moscow + 5/day LED)",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Daily Moscow (VKO, 4h 15m) via AJet & St. Petersburg (LED)",
+        "fareBandUsdMin": 260,
+        "fareBandUsdMax": 580,
+        "fareBandNotes": "Trip.com from $260; AJet TRY 11,547; THY TRY 16,500–24,500+",
+        "modelTicketUsd": 380,
+        "connectivityNotes": "Istanbul functions as Russia's premier year-round international aviation bridge"
+      },
+      "costBenchmarks": {
+        "status": "benchmarked",
+        "isCompetitor": false,
+        "negativeArbitrageWarning": "Türkiye is more expensive than local Moscow clinics on baseline pricing across all 6 benchmarked procedures once flights and lodging are included. Compete strictly on clinical capability (FDA/CE-approved biologics, oncology, robotics), never on lowest price.",
+        "procedures": {
+          "cabg": {
+            "homeMinUsd": 7000,
+            "homeMaxUsd": 15000,
+            "homeNote": "Low-confidence community est. / RUB split",
+            "flag": "Low-confidence community est. / RUB split · Negative arbitrage",
+            "estNetSavingsUsd": -5160,
+            "estNetSavingsPct": -47
+          },
+          "knee_hip": {
+            "homeMinUsd": 3500,
+            "homeMaxUsd": 9000,
+            "homeNote": "Community/aggregator est.",
+            "flag": "Community/aggregator est. · Negative arbitrage",
+            "estNetSavingsUsd": -6310,
+            "estNetSavingsPct": -101
+          },
+          "dental_single": {
+            "homeMinUsd": 500,
+            "homeMaxUsd": 1200,
+            "homeNote": "Community est.",
+            "flag": "Community est. · Negative arbitrage",
+            "estNetSavingsUsd": -755,
+            "estNetSavingsPct": -89
+          },
+          "dental_allon4": {
+            "homeMinUsd": 4700,
+            "homeMaxUsd": 9500,
+            "homeNote": "₽450k–900k (Near parity)",
+            "flag": "Near parity (-10% net)",
+            "estNetSavingsUsd": -680,
+            "estNetSavingsPct": -10
+          },
+          "ivf": {
+            "homeMinUsd": 1900,
+            "homeMaxUsd": 3200,
+            "homeNote": "₽183k–225k Moscow; free OMS available locally",
+            "flag": "Negative arbitrage (-140% net)",
+            "estNetSavingsUsd": -3560,
+            "estNetSavingsPct": -140
+          },
+          "hair": {
+            "homeMinUsd": 2200,
+            "homeMaxUsd": 4100,
+            "homeNote": "₽210k–390k Moscow",
+            "flag": "Negative arbitrage (-26% net)",
+            "estNetSavingsUsd": -830,
+            "estNetSavingsPct": -26
+          }
+        }
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry of Health of the Russian Federation (Minzdrav — RU)",
+            "url": "https://minzdrav.gov.ru/"
+          },
+          {
+            "label": "Minzdrav (EN)",
+            "url": "https://minzdrav.gov.ru/en"
+          },
+          {
+            "label": "Russian Government Minzdrav Profile",
+            "url": "http://government.ru/en/department/23/"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "OFAC Russia Sanctions Program (B2B Compliance Reference)",
+            "url": "https://ofac.treasury.gov/sanctions-programs-and-country-information/russian-harmful-foreign-activities-sanctions"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Turkish Embassy Moscow & Consulates (St. Petersburg, Kazan, Krasnodar)",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          },
+          {
+            "label": "Ticaret Bakanlığı Moscow Trade Counsellor",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati"
+          }
+        ],
+        "dataGapNotes": [
+          "No public state outbound medical-reimbursement portal exists (OMS statutory insurance does not cover elective care abroad)."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Advanced Oncology, Targeted Immunotherapy & Radiotherapy (Western biologics/protocols constrained domestically)",
+          "Complex Neurosurgery, Pediatric Surgery & Spine",
+          "Premium Check-Ups & Robotic Surgery"
+        ],
+        "inboundFrictions": {
+          "visa": "60 days per entry (max 90d/180d) visa-free.",
+          "insuranceOrPayer": "Critical friction: Russian Mir, Visa, Mastercard, and Russian UnionPay cards do not function in Türkiye as of late 2026; zero OMS coverage; compliant payment rails must be pre-verified.",
+          "trustOrAccess": "Russian-speaking coordinators mandatory."
+        },
+        "outboundOpportunities": [
+          "Strictly Capital-Light: Telehealth Second-Opinion Portals & Compliant Medical Supply (Russia extended special foreign-drug sale rules to Dec 31, 2027)",
+          "Compliance Warning: Avoid equity clinics or sanctioned Russian banking partners exposed to US EO 14024/14114/14436 & EU/UK sanctions"
+        ],
+        "outboundBarriers": "Sweeping US OFAC / EU / UK sanctions & correspondent banking prohibitions (EU asset freezes renewed to 2029; US Public Law 119-111 / EO 14436); tightened Roszdravnadzor device authorized-rep rules and proposed March 2027 approval rule for medical conferences."
+      },
+      "mapHub": "Moscow",
+      "coords": [
+        37.6173,
+        55.7558
+      ]
+    },
+    {
+      "iso3": "IRN",
+      "iso2": "IR",
+      "name": "Iran",
+      "cluster": "Regional / Persian",
+      "clusterId": "regional_persian",
+      "rank": 15,
+      "tier": 4,
+      "ek53": false,
+      "subsidyRatePct": 50,
+      "dataGapFlag": "High Gap: Sanctions + price competitor",
+      "rationale": "Sole Tier 4 market: operates primarily as a 72%–181% lower-priced regional competitor alongside SWIFT/card cutoffs, OFAC sanctions, and airspace volatility.",
+      "indicators": {
+        "chePerCapita2023": 267,
+        "chePerCapita2024": null,
+        "oopPct": 43.2,
+        "oopNote": "2023",
+        "pop65Pct2025": 8.6,
+        "diabetesPct2024": 9.0,
+        "diabetesBindingNote": "N/B (43.2% OOP / Niche dominant)",
+        "dominantPush": "OOP / Niche",
+        "empiricalHighlights": [
+          "Iranian clinic quotes undercut Türkiye by 72%–181% across all 6 benchmarked procedures and legally permit donor-egg IVF and gender selection.",
+          "Iranian bank cards are cut off from SWIFT/global card networks; regional airspace closures and OFAC sanctions on carriers (e.g., Mahan Air) drive severe fare/schedule volatility."
+        ]
+      },
+      "scores": {
+        "total": 55.3,
+        "pillarA": 53.9,
+        "pillarB": 56.9,
+        "pillarC": 55.4,
+        "subPillars": {
+          "a1": 13.16,
+          "a2": 74,
+          "a2Provenance": "Algebraically derived from published Pillar A = 0.30*A1 + 0.45*A2 + 0.25*A3",
+          "a3": 66.46,
+          "b1": null,
+          "b1Note": "Rubric-calibrated sub-pillar not individually tabulated in PDF; locked within published Pillar B (56.9)",
+          "b2FlightHoursMin": 3.08,
+          "b2FlightHoursMax": 3.25,
+          "b2FlightTimeScoreMid": 73.96,
+          "b2DirectESB": 1,
+          "b2RouteFreqTier": null,
+          "b3": 90,
+          "b3Rule": "90d/180d visa-free",
+          "c1": null,
+          "c2": 60,
+          "c3": null
+        }
+      },
+      "aviation": {
+        "primaryHubs": [
+          "IKA"
+        ],
+        "flightTimeToIstSaw": "3h 05m – 3h 15m",
+        "directIstanbulSummary": "High (Volatile): THY, Mahan Air, Iran Air, Iran Airtour, Qeshm Air, Sepehran (6–8x/day IST + 2–7/day SAW)",
+        "directAnkaraEsb": "Yes",
+        "directAnkaraDetails": "Direct Tehran (IKA, ~2h 15m) operated by Iran Airtour",
+        "fareBandUsdMin": 260,
+        "fareBandUsdMax": 650,
+        "fareBandNotes": "Skyscanner winter from £208; tension spikes €629–$1,372",
+        "modelTicketUsd": 340,
+        "connectivityNotes": "High Volatility Flag: Regional airspace closures and sanctions on Iranian carriers (e.g., OFAC Mahan Air designations) cause severe fare/schedule swings"
+      },
+      "costBenchmarks": {
+        "status": "benchmarked",
+        "isCompetitor": true,
+        "negativeArbitrageWarning": "Regional Price Competitor: Iranian local clinic quotes undercut Türkiye by 72%–181% across all 6 benchmarked procedures (and Iran permits donor-egg IVF/PGD). Do NOT market to Iran on price; focus strictly on FDA/EMA-approved oncology biologics, robotic surgery, and genetic diagnostics.",
+        "procedures": {
+          "cabg": {
+            "homeMinUsd": 4500,
+            "homeMaxUsd": 10000,
+            "homeNote": "Iran local competitor range",
+            "flag": "Iran cheaper by ~$8,830 (-122%)",
+            "estNetSavingsUsd": -8830,
+            "estNetSavingsPct": -122
+          },
+          "knee_hip": {
+            "homeMinUsd": 4000,
+            "homeMaxUsd": 6500,
+            "homeNote": "Iran local competitor range",
+            "flag": "Iran cheaper by ~$7,230 (-138%)",
+            "estNetSavingsUsd": -7230,
+            "estNetSavingsPct": -138
+          },
+          "dental_single": {
+            "homeMinUsd": 650,
+            "homeMaxUsd": 900,
+            "homeNote": "Iran local competitor range",
+            "flag": "Iran cheaper by ~$790 (-102%)",
+            "estNetSavingsUsd": -790,
+            "estNetSavingsPct": -102
+          },
+          "dental_allon4": {
+            "homeMinUsd": 3500,
+            "homeMaxUsd": 5500,
+            "homeNote": "Scaled proxy",
+            "flag": "Scaled proxy · Iran cheaper by ~$3,240 (-72%)",
+            "estNetSavingsUsd": -3240,
+            "estNetSavingsPct": -72
+          },
+          "ivf": {
+            "homeMinUsd": 2200,
+            "homeMaxUsd": 4200,
+            "homeNote": "Permits donor eggs / PGD (prohibited in Türkiye)",
+            "flag": "Iran cheaper by ~$2,830 (-88%)",
+            "estNetSavingsUsd": -2830,
+            "estNetSavingsPct": -88
+          },
+          "hair": {
+            "homeMinUsd": 800,
+            "homeMaxUsd": 2000,
+            "homeNote": "Iran local competitor range",
+            "flag": "Iran cheaper by ~$2,540 (-181%)",
+            "estNetSavingsUsd": -2540,
+            "estNetSavingsPct": -181
+          }
+        }
+      },
+      "officialChannels": {
+        "ministryOfHealth": [
+          {
+            "label": "Ministry of Health and Medical Education (MoHME)",
+            "url": "https://behdasht.gov.ir"
+          },
+          {
+            "label": "IranGov MoHME Profile",
+            "url": "https://irangov.ir/ministry-of-health-and-medical-education"
+          },
+          {
+            "label": "MoHME Services Portal",
+            "url": "https://mohed.behdasht.gov.ir/"
+          }
+        ],
+        "crossBorderAndReferral": [
+          {
+            "label": "Iran Inbound IPD Licensed Facilities Registry (Competitor Benchmark)",
+            "url": "https://iht.behdasht.gov.ir"
+          }
+        ],
+        "bilateralTradeAndDiplomatic": [
+          {
+            "label": "Türkiye–Iran Health & Medicine Cooperation Agreement (MoH)",
+            "url": "https://www.saglik.gov.tr/TR-50751/turkiye-iran-arasinda-saglik-ve-tip-alanlarinda-isbirligi-anlasmasi-imzalandi.html"
+          },
+          {
+            "label": "Ticaret Bakanlığı Iran Trade Counsellor Reports",
+            "url": "https://ticaret.gov.tr/yurtdisi-teskilati/guney-asya/iran/raporlar/musavirlik-raporlari"
+          },
+          {
+            "label": "Turkish Embassy Tehran & Consulates (Tabriz, Mashhad, Urmia)",
+            "url": "https://www.mfa.gov.tr/turkish-representations.en.mfa"
+          }
+        ],
+        "dataGapNotes": [
+          "No state outbound treatment-reimbursement portal exists for Iranian citizens traveling to Türkiye."
+        ]
+      },
+      "opportunities": {
+        "inboundVerticals": [
+          "Targeted Oncology & FDA/EMA-Approved Biologics (sanctions-restricted domestically)",
+          "Advanced Robotic Surgery & Genetic Diagnostics",
+          "Select Tertiary Second Opinions (do NOT compete on price in rhinoplasty, hair, or basic IVF where Iran undercuts Türkiye by 72%–181%)"
+        ],
+        "inboundFrictions": {
+          "visa": "90d/180d visa-free.",
+          "insuranceOrPayer": "Major friction: Iranian bank cards are cut off from SWIFT/global card networks; cash handling and strict AML/sanctions screening apply.",
+          "trustOrAccess": "Sudden regional airspace disruptions and fare surges; Persian (FA) interpreters supported 24/7 by HealthTürkiye."
+        },
+        "outboundOpportunities": [
+          "Strictly Capital-Light: Telehealth Second Opinions & Compliant Humanitarian/Pharma Trade Only",
+          "Avoid direct clinic equity or Iranian banking JVs due to comprehensive US OFAC/UK/EU sanctions (including 2026 E.O. 13902 / E.O. 14436 & Public Law 119-111)"
+        ],
+        "outboundBarriers": "Comprehensive international financial sanctions, secondary-sanctions risk for Turkish hospitals with Western lenders or JCI affiliations, currency volatility, and domestic IPD protectionism."
+      },
+      "mapHub": "Tehran",
+      "coords": [
+        51.389,
+        35.6892
+      ]
+    }
+  ],
+  "clusterPlaybooks": [
+    {
+      "clusterId": "western_europe",
+      "name": "Western Europe & EU",
+      "countries": [
+        "GBR",
+        "DEU",
+        "CHE",
+        "AUT",
+        "MLT"
+      ],
+      "ek53Countries": [
+        "GBR",
+        "DEU"
+      ],
+      "recommendedModel": "Capital-Light Hub-and-Spoke Triage & Aftercare",
+      "summary": "Direct greenfield hospital ownership faces steep clinical-licensing walls (Germany's Nov 1, 2026 Kenntnisprüfung default + C1 medical German; UK GMC PLAB/MLA + IELTS 7.5; Swiss MEBEKO EU/EFTA-only recognition). Deploy Ministry-subsidized Overseas Units (Yurt Dışı Birim) in London, Frankfurt, Berlin, Munich, and Zurich (70% subsidized in UK/Germany up to 6M TL/unit/yr; 50% in CH/AT), contract locally licensed dentists/physiotherapists for 3D DVT & post-op care, and activate the Malta–Türkiye Health MoU for visiting specialist rotations at Mater Dei.",
+      "flagshipProofPoints": [
+        "Acıbadem International Medical Centers (Amsterdam & Rotterdam)",
+        "Dünyagöz Amsterdam"
+      ]
+    },
+    {
+      "clusterId": "gulf_mena",
+      "name": "Gulf & MENA",
+      "countries": [
+        "SAU",
+        "ARE",
+        "KWT",
+        "IRQ"
+      ],
+      "ek53Countries": [
+        "SAU",
+        "ARE"
+      ],
+      "recommendedModel": "Visiting Specialist Permits, Multi-Specialty Hospital JVs & Turnkey Management",
+      "summary": "Host governments are investing in domestic hospitals while still exporting ultra-complex oncology, transplant, and metabolic cases. In the UAE, combine 70%-subsidized Dubai/Abu Dhabi triage offices with MOHAP/DHA visiting specialist surgeon permits (2–4 part-time permits hosted by licensed local facilities). In Saudi Arabia, pursue multi-specialty hospital JVs, PPP advisory, and High Medical Commission empanelment over standalone single-specialty clinics. In Iraq, target MoH turnkey hospital management contracts (7 modern public hospitals) and Dhamani NHI (5.5M enrollees in 2026) supply, cleanly separating Federal Baghdad and KRG Erbil licensing.",
+      "flagshipProofPoints": [
+        "Saudi Feb 2025 MISA Investment Law (up to 100% foreign ownership in hospitals/general clinics/telehealth)",
+        "UAE MOHAP/DHA 2–4 part-time visiting surgeon permits",
+        "Iraq MoH international management tenders for 7 modern public hospitals"
+      ]
+    },
+    {
+      "clusterId": "cis_eurasia",
+      "name": "CIS & Eurasia",
+      "countries": [
+        "AZE",
+        "KAZ",
+        "UZB",
+        "RUS"
+      ],
+      "ek53Countries": [
+        "AZE",
+        "KAZ",
+        "UZB",
+        "RUS"
+      ],
+      "recommendedModel": "Strictly Bifurcated: Premier PPP/Branded Expansion (AZ/KZ/UZ) vs. Sanctions-Screened Capital-Light (RU)",
+      "summary": "Azerbaijan, Kazakhstan, and Uzbekistan form Türkiye's premier outbound investment and PPP corridor — all backed by 70% EK-53 subsidies and landmark Turkish hospital executions. Conversely, Russia — despite appearing on Annex EK-53 — must be engaged strictly via sanctions-screened inbound care, telehealth second opinions, and authorized medical supply (leveraging Russia's special foreign-drug sale extension to Dec 31, 2027), avoiding equity clinics or sanctioned banking partners exposed to US EO 14024/14114/14436 & EU/UK sanctions.",
+      "flagshipProofPoints": [
+        "MLP Care (Liv Hospital Baku) & Dünyagöz Baku (Azerbaijan)",
+        "Rönesans Sağlık Yatırım €454M 630-bed Kokshetau PPP Hospital with EBRD/AIIB/DEG/Proparco (Kazakhstan)",
+        "$300M 800-bed Fergana Regional PPP Medical Center awarded Apr 2026 to Saudi Vision Int'l + Turkish Koç Construction with IFC/BMZ (Uzbekistan)"
+      ]
+    },
+    {
+      "clusterId": "balkan_eu",
+      "name": "Balkan Border / EU",
+      "countries": [
+        "BGR"
+      ],
+      "ek53Countries": [],
+      "recommendedModel": "Integrated EU-Border Hospital & Escalation Funnel",
+      "summary": "Capture local secondary care inside the EU while channeling ultra-complex oncology, robotic, cardiac, and pediatric cases across a 75-minute flight or short overland border crossing into Edirne and Istanbul. Leverage Bulgaria MoH's Dec 2026 draft ordinance facilitating invited foreign specialists for scientific exchange.",
+      "flagshipProofPoints": [
+        "Acıbadem City Clinic: 4 full inpatient hospitals in Sofia (including JCI-accredited Tokuda) + Varna Medical Center"
+      ]
+    },
+    {
+      "clusterId": "regional_persian",
+      "name": "Regional / Persian",
+      "countries": [
+        "IRN"
+      ],
+      "ek53Countries": [],
+      "recommendedModel": "Sanctions-Compliant Telehealth & Competitive Price Monitoring Only",
+      "summary": "Restrict outbound activity strictly to compliant telehealth second opinions and humanitarian/pharmaceutical channels; avoid local clinic equity or Iranian banking JVs due to comprehensive US OFAC/UK/EU sanctions. Actively monitor Iranian competitive pricing in Iraq, Azerbaijan, and GCC markets.",
+      "flagshipProofPoints": [
+        "Competitor tracking benchmark: Iran Inbound IPD Registry (iht.behdasht.gov.ir)"
+      ]
+    }
+  ],
+  "decree10962": {
+    "officialName": "Presidential Decree No. 10962 (2026)",
+    "publishedDate": "2026-02-27",
+    "effectiveDate": "2026-01-01",
+    "repealedDecree": "Presidential Decree No. 5448",
+    "ek53TotalCountries": 20,
+    "ek53PilotCountries": [
+      "GBR",
+      "DEU",
+      "SAU",
+      "ARE",
+      "AZE",
+      "KAZ",
+      "UZB",
+      "RUS"
+    ],
+    "basePilotCountries": [
+      "CHE",
+      "AUT",
+      "MLT",
+      "KWT",
+      "IRQ",
+      "BGR",
+      "IRN"
+    ],
+    "subsidyTiers": {
+      "ek53RatePct": 70,
+      "baseRatePct": 50
+    },
+    "statutoryCaps": [
+      {
+        "item": "Overseas Units (Yurt Dışı Birim — Liaison Offices & Pre-Diagnosis Centers)",
+        "capText": "Up to 6,000,000 TL/year per unit (up to 25 units)",
+        "rateText": "70% in EK-53 target countries / 50% base"
+      },
+      {
+        "item": "Overseas Unit Employment",
+        "capText": "Up to 250,000 TL/month per overseas employee (up to 5 staff)",
+        "rateText": "70% in EK-53 / 50% base"
+      },
+      {
+        "item": "Overseas Marketing, Advertising & Promotion",
+        "capText": "Up to 25,000,000 TL/year",
+        "rateText": "70% in EK-53 (single-market campaign rule) / 50% base"
+      },
+      {
+        "item": "International Patient Transport Support",
+        "capText": "Up to 25,000,000 TL/year",
+        "rateText": "Per Decree No. 10962 schedules"
+      },
+      {
+        "item": "Complication Insurance Support (Art. 20)",
+        "capText": "Up to 8,000,000 TL/year",
+        "rateText": "50% (WARNING: Statutory text excludes legally mandatory baseline policies — verify eligible policy tiers with Ticaret Bakanlığı/HİB)"
+      }
+    ],
+    "complianceChecklist": [
+      {
+        "step": 1,
+        "id": "prereq",
+        "title": "Verify Mandatory Prerequisites Before Spending",
+        "criticalFlag": "Dec 31, 2026 TÜSKA Cutoff",
+        "detail": "All DYS filings (ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys) require active HİB membership (hib.org.tr), a valid Health Tourism Authorization Certificate (Yetki Belgesi), HealthTürkiye integration, and timely compliance with the December 31, 2026 TÜSKA/Ministry certification requirement."
+      },
+      {
+        "step": 2,
+        "id": "segregate_ads",
+        "title": "Segregate Digital Ad Campaigns Strictly by Country (Circular Art. 102/2)",
+        "criticalFlag": "70% → 50% Rate Penalty Risk",
+        "detail": "Under Circular Art. 102/2, combining an EK-53 target country (e.g., Germany or UK) with a non-EK-53 country (e.g., Austria or Switzerland) in a single Meta or Google campaign lowers the entire expenditure's reimbursement from 70% to 50%. Separate ad sets strictly by single target market."
+      },
+      {
+        "step": 3,
+        "id": "pre_approval",
+        "title": "Secure 1-Month Pre-Approvals & Track Filing/Revenue Caps",
+        "criticalFlag": "1-Month Pre-Approval & 1/3 Export Cap",
+        "detail": "Influencer campaigns (of any amount), promotional delegations, and PR/launch/sponsorship projects ≥200,000 TL require DYS pre-approval at least 1 month before execution; claims must be filed within 6 months of payment; starting in Year 2 after first payout, annual total support cannot exceed one-third (1/3) of prior-year service export revenue."
+      },
+      {
+        "step": 4,
+        "id": "insurance_tax",
+        "title": "Audit Complication-Insurance Exclusion & Tax/VAT Rules",
+        "criticalFlag": "Mandatory Policy Exclusion & Aesthetic VAT",
+        "detail": "Decree 10962 Art. 20 allocates up to 8,000,000 TL/year at 50% for complication insurance, but advisory analyses flag statutory language excluding legally mandatory baseline policies ('yasal zorunluluk nedeniyle yaptırılan sigorta hariç') — confirm eligible tiers with Ticaret Bakanlığı/HİB. Separately, health-export corporate/income tax deductions require full repatriation of earnings before tax filing, separate accounting, and foreign-patient invoicing; VAT exemption applies to non-cosmetic preventive, diagnostic, therapeutic, and rehabilitative services for non-resident foreigners (excluding aesthetic procedures, lodging, transport, and meals)."
+      }
+    ]
+  },
+  "dataPipelines": [
+    {
+      "layer": "Health Spending, OOP, Aging & NCD Burden",
+      "source": "World Bank WDI REST API v2 + WHO GHED",
+      "url": "https://apps.who.int/nha/database/",
+      "cadence": "Annual (WHO GHED updates each December)",
+      "series": [
+        "SH.XPD.CHEX.PC.CD",
+        "SH.XPD.OOPC.CH.ZS",
+        "SP.POP.65UP.TO.ZS",
+        "SH.STA.DIAB.ZS"
+      ],
+      "fallback": "Uniform zero-fee coverage across all 15 pilot countries (live browser fetch enabled in Pillar 1)"
+    },
+    {
+      "layer": "UK Elective Backlogs & Outbound Medical Travel",
+      "source": "NHS England RTT Waiting Times + ONS IPS Ad-hoc Releases",
+      "url": "https://data.england.nhs.uk/dashboard/rtt",
+      "cadence": "Monthly (RTT); Annual (ONS IPS)",
+      "series": [
+        "Incomplete pathways",
+        "% within 18 weeks",
+        ">52-week waits",
+        "Cancer 62-day %",
+        "GB medical visits by destination"
+      ],
+      "fallback": "Hard empirical anchor for UK demand and Türkiye market share (43.8% in 2025)"
+    },
+    {
+      "layer": "EU/Swiss System Strain & Spending Parity",
+      "source": "Eurostat Data Browser / SDMX API + OECD Health Statistics",
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_silc_08b/default/table?lang=en",
+      "cadence": "Annual (Eurostat updated Oct 2026)",
+      "series": [
+        "hlth_silc_08",
+        "hlth_silc_08b",
+        "sdg_03_60",
+        "OECD Health at a Glance"
+      ],
+      "fallback": "Covers DE, AT, MT, BG, CH; non-EU markets rely on WHO bed-density and OOP/NCD proxies"
+    },
+    {
+      "layer": "Aviation Connectivity (Zero Paid Airline APIs)",
+      "source": "Eurostat Air Transport + DHMİ Reports + World Bank Air Transport",
+      "url": "https://dhmi.gov.tr",
+      "cadence": "Monthly / Quarterly (Eurostat avia_paoc updated Nov 2026)",
+      "series": [
+        "avia_paoc",
+        "avia_par",
+        "DHMİ IST/SAW/ESB movements",
+        "IS.AIR.DPRT",
+        "IS.AIR.PSGR"
+      ],
+      "fallback": "Supplement semi-annually via public carrier/airport timetables (THY, AJet, ESB)"
+    },
+    {
+      "layer": "Türkiye Inbound Health Tourism Actuals",
+      "source": "TÜİK Tourism Statistics Quarterly Releases & USHAŞ / HİB Bulletins",
+      "url": "https://www.ushas.gov.tr",
+      "cadence": "Quarterly",
+      "series": [
+        "Departing health-motivated visitor totals",
+        "Health-expenditure revenue"
+      ],
+      "fallback": "Flagged gap: national totals update quarterly; country-level rankings rely on periodic USHAŞ/HİB disclosures"
+    }
+  ],
+  "reputationRadar": {
+    "technicalArchitecture": {
+      "gdeltBehaviorNotes": [
+        "English MT Layer + sourcelang: Filtering: GDELT's older native-script searchlang: operator is no longer supported. DOC 2.0 machine-translates 65 languages into English in real time, so queries must use English keywords paired with sourcelang: filters.",
+        "Rate Limits & Windows: No API key needed; ArtList caps at 250 records over a rolling 3-month window (~1 request every 5 seconds; HTTP 429 possible without Retry-After header). Live browser scan runs strictly one language per click.",
+        "Phase 2 Native RSS Worker: Because browsers block cross-origin XML RSS fetches (CORS) and GDELT MT recall is weaker for Persian (FA) and regional Arabic/Russian press, all verified public XML RSS/Atom feeds below are pre-configured for the Phase 2 GitHub Actions Python feedparser worker (polling every 30–60 minutes)."
+      ]
+    },
+    "triageFirewall": [
+      {
+        "category": "Cat A",
+        "code": "A",
+        "title": "Verified / Plausible Individual Patient Safety or Malpractice Complaint",
+        "colorHex": "#255C8A",
+        "bgHex": "#EDF4FA",
+        "neverDisinformation": true,
+        "criteria": "Names a specific clinic, hospital, surgeon, coroner inquest, lawsuit, or plausible clinical harm (e.g., sepsis, fat embolism, nerve injury, withheld medical records).",
+        "verificationSignals": "Official UK/EU inquest record, named Turkish legal entity cross-checked against SHGM Yetki Belgesi registry, cited hospital records.",
+        "platformAction": "NEVER tag as disinformation. Route internally within 24h to MoH Inspection / SHGM & USHAŞ for clinical/licensing audit; pair publicly with neutral Patient Rights & Redress Fact-Bank (SABİM 184, +90 850 288 38 38, Art. 16 medical-records right, complication insurance verification)."
+      },
+      {
+        "category": "Cat B",
+        "code": "B",
+        "title": "Unlicensed Intermediary / Pricing Scam Alert",
+        "colorHex": "#C25E1A",
+        "bgHex": "#FDF3EC",
+        "neverDisinformation": false,
+        "criteria": "Exposes fraudulent social-media brokers, forged Ministry/JCI badges, upfront cash scams, bait-and-switch clinic swaps, or underground venues lacking Yetki Belgesi.",
+        "verificationSignals": "Entity absent from shgmturizmdb.saglik.gov.tr and healthturkiye.gov.tr/tr/agency; unrealistically low offers (e.g., <€1,000–€1,200 for 3,000+ grafts).",
+        "platformAction": "Co-amplify consumer warning. Escalate illegal operators to USHAŞ / Provincial Health Directorate for enforcement (50,000–250,000 TL fines & closure); display 3-Step Verification Checklist (SHGM facility list + HealthTürkiye agency list + TÜSKA/JCI registry)."
+      },
+      {
+        "category": "Cat C",
+        "code": "C",
+        "title": "Sensationalist or Generalized Media Framing",
+        "colorHex": "#9E7416",
+        "bgHex": "#FCF7E8",
+        "neverDisinformation": false,
+        "criteria": "Extrapolates isolated tragedies or black-market abuses into blanket indictments of Türkiye's entire healthcare sector ('All clinics in Türkiye are unregulated'), omitting accreditation and 2025–2026 reforms.",
+        "verificationSignals": "Tabloid headlines conflating unlicensed cosmetic mills with JCI/TÜSKA hospitals; omission of April 2025 Regulation or denominator scale (~1.4M–1.5M annual patients).",
+        "platformAction": "Contextualize neutrally. Auto-attach Verified Fact-Bank Context Card distinguishing authorized, TÜSKA/JCI-accredited hospitals from illegal operators, citing Official Gazette No. 32882, mandatory complication insurance, and Dec 31, 2026 accreditation cutoff."
+      },
+      {
+        "category": "Cat D",
+        "code": "D",
+        "title": "Coordinated or Factually False Disinformation",
+        "colorHex": "#9E2432",
+        "bgHex": "#FBECEE",
+        "neverDisinformation": false,
+        "criteria": "Contains demonstrably fabricated statistics, forged official advisories, false legal claims (e.g., claiming Türkiye permanently abolished complication insurance or bars foreign patient lawsuits), or synchronized smear bursts.",
+        "verificationSignals": "Direct contradiction against Official Gazette texts, Danıştay İDDK May 21, 2026 ruling, JCI live registry, or official FCDO/WHO pages.",
+        "platformAction": "Rapid Fact-Check Rebuttal. Trigger Tier-1 Alert to MoH/USHAŞ Communications and relevant Turkish Embassy; publish timestamped multilingual Fact-Bank Rebuttal citing exact statutory/registry links."
+      }
+    ],
+    "languages": [
+      {
+        "code": "EN",
+        "name": "English",
+        "sourcelang": "english",
+        "targetMarkets": "UK, Malta, and international Anglophone audiences",
+        "narrativeSummary": "Cyclical UK tabloid, broadcast, and parliamentary reporting around 'Turkey teeth,' 'botched surgery abroad,' and unregulated cosmetic 'pop-up' clinics. Anchored to the March 12, 2024 UK Parliament FCDO disclosure of 28 British nationals who died in Türkiye following elective medical procedures since 2019, plus 2025–2026 press investigations into multi-procedure BBL/'mummy makeover' fatalities, technician-led hair transplants, and NHS emergency salvage burdens.",
+        "dominantNarratives": [
+          "UK tabloid 'Turkey teeth' & botched BBL cycles",
+          "Coroner inquests & March 12, 2024 FCDO parliamentary disclosure (28 UK deaths since 2019)",
+          "FCDO health travel advisory revisions & NHS salvage-cost debates",
+          "Unlicensed cosmetic pop-up clinic exposés"
+        ],
+        "gdeltQuery": "(turkey OR turkiye OR istanbul OR antalya OR izmir) (\"medical tourism\" OR \"turkey teeth\" OR \"cosmetic surgery\" OR \"hair transplant\" OR \"gastric sleeve\" OR \"dental clinic\" OR \"BBL\") (botched OR death OR inquest OR warning OR unlicensed OR \"black market\" OR complication OR FCDO) sourcelang:english -recipe -thanksgiving -poultry",
+        "nativeKeywords": [
+          "Turkey teeth",
+          "botched surgery Turkey",
+          "cosmetic surgery Turkey death",
+          "hair transplant Turkey clinic",
+          "FCDO Turkey health",
+          "gastric sleeve Turkey inquest",
+          "unlicensed clinic Istanbul",
+          "dental tourism Turkey complication"
+        ],
+        "rssRole": "Real-time tracking of FCDO advisory revisions, UK clinical safety reporting, and national broadcast cycles",
+        "rssFeeds": [
+          {
+            "name": "GOV.UK Foreign Travel Advice (Atom)",
+            "url": "https://www.gov.uk/foreign-travel-advice.atom",
+            "type": "Atom"
+          },
+          {
+            "name": "BBC News Health",
+            "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
+            "type": "RSS"
+          },
+          {
+            "name": "BBC News UK",
+            "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+            "type": "RSS"
+          },
+          {
+            "name": "The Guardian UK",
+            "url": "https://www.theguardian.com/uk/rss",
+            "type": "RSS"
+          },
+          {
+            "name": "Al Jazeera English",
+            "url": "https://www.aljazeera.com/xml/rss/all.xml",
+            "type": "RSS"
+          }
+        ]
+      },
+      {
+        "code": "DE",
+        "name": "German",
+        "sourcelang": "german",
+        "targetMarkets": "Germany, Austria, and German-speaking Switzerland",
+        "narrativeSummary": "Driven primarily by institutional consumer-protection bodies, statutory dental associations, and medical-malpractice lawyers (Verbraucherzentrale, KZBV, DVKA, Swiss university dental panels on SRF). Highlights irreversible grinding of healthy teeth ('Türkei-Zähne'), rushed hotel-bound schedules omitting 3D DVT imaging, zero statutory GKV Festzuschuss reimbursement, non-enforceable verbal 'lifetime warranties,' and German/Swiss dentists declining non-emergency revision work.",
+        "dominantNarratives": [
+          "Verbraucherzentrale & KZBV dental safety warnings ('Türkei-Zähne')",
+          "Zero statutory GKV Festzuschuss reimbursement rules",
+          "Aggressive crown grinding & omitted 3D DVT imaging",
+          "Warranty disputes & Austrian/Swiss legal advisories"
+        ],
+        "gdeltQuery": "(turkey OR turkiye OR istanbul OR antalya) (\"dental treatment\" OR \"cosmetic surgery\" OR \"hair transplant\" OR \"health tourism\" OR \"gastric sleeve\") (warning OR risk OR botched OR complication OR warranty OR \"health insurance\" OR illegal OR consumer) sourcelang:german -poultry",
+        "nativeKeywords": [
+          "Türkei-Zähne",
+          "Zahnbehandlung Türkei Warnung",
+          "Schönheits-OP Türkei Risiko",
+          "Schönheits-OP Türkei schief gelaufen",
+          "Haartransplantation Türkei Komplikation",
+          "Medizintourismus Türkei Verbraucherzentrale",
+          "Zahnersatz Türkei Krankenkasse",
+          "Magenverkleinerung Türkei Todesfall"
+        ],
+        "rssRole": "Monitors German medical-chamber commentary, statutory insurance legislative changes, and consumer-protection warnings",
+        "rssFeeds": [
+          {
+            "name": "Tagesschau (ARD)",
+            "url": "https://www.tagesschau.de/xml/rss2",
+            "type": "RSS"
+          },
+          {
+            "name": "Deutsches Ärzteblatt (Medical Press)",
+            "url": "https://www.aerzteblatt.de/rss/news",
+            "type": "RSS"
+          },
+          {
+            "name": "Zeit Online",
+            "url": "http://newsfeed.zeit.de/all",
+            "type": "RSS"
+          },
+          {
+            "name": "Google News RSS — Verbraucherzentrale Scoped",
+            "url": "https://news.google.com/rss/search?q=site:verbraucherzentrale.de+T%C3%BCrkei&hl=de&gl=DE&ceid=DE:de",
+            "type": "Google News RSS"
+          },
+          {
+            "name": "Google News RSS — Auswärtiges Amt Scoped",
+            "url": "https://news.google.com/rss/search?q=site:auswaertiges-amt.de+T%C3%BCrkei&hl=de&gl=DE&ceid=DE:de",
+            "type": "Google News RSS"
+          }
+        ]
+      },
+      {
+        "code": "AR",
+        "name": "Arabic",
+        "sourcelang": "arabic",
+        "targetMarkets": "Saudi Arabia, UAE, Kuwait, Iraq, and broader MENA",
+        "narrativeSummary": "Primary threat vector is social-media broker fraud and clinic impersonation across WhatsApp, Instagram, and TikTok: unlicensed brokers demanding rapid deposits without doctor evaluation, bait-and-switch clinic venues, hidden post-arrival add-ons, and technician-led hair transplants marketed under prominent doctor names (context: 2025 ISHRS census notes 59.4% of hair-restoration physicians globally report black-market clinics in their own cities). Rising queries on malpractice liability and medical-record retrieval.",
+        "dominantNarratives": [
+          "WhatsApp/Instagram/TikTok medical-broker deposit scams",
+          "Unlicensed Istanbul clinics & bait-and-switch clinic swaps",
+          "Technician-led hair transplants & hidden pricing add-ons",
+          "Malpractice liability & medical-record retrieval inquiries"
+        ],
+        "gdeltQuery": "(turkey OR turkiye OR istanbul) (\"medical tourism\" OR \"hair transplant\" OR \"dental implant\" OR \"plastic surgery\" OR \"cosmetic clinic\") (fraud OR scam OR broker OR unlicensed OR warning OR complication OR malpractice OR embassy) sourcelang:arabic",
+        "nativeKeywords": [
+          "السياحة العلاجية في تركيا",
+          "احتيال زراعة الشعر تركيا",
+          "نصب عيادات تركيا",
+          "سماسرة العلاج في تركيا",
+          "عيادات غير مرخصة تركيا",
+          "مضاعفات التجميل في تركيا",
+          "تحذير السياحة العلاجية تركيا",
+          "خطأ طبي تركيا",
+          "تكميم المعدة في تركيا مضاعفات"
+        ],
+        "rssRole": "Pan-Arab and GCC mainstream coverage of consular warnings, Gulf MoH referral policies, and health-tourism fraud alerts",
+        "rssFeeds": [
+          {
+            "name": "Asharq Al-Awsat — Health",
+            "url": "https://aawsat.com/feed/health",
+            "type": "RSS"
+          },
+          {
+            "name": "Asharq Al-Awsat — Economy",
+            "url": "https://aawsat.com/feed/economy",
+            "type": "RSS"
+          },
+          {
+            "name": "Asharq Al-Awsat — Gulf",
+            "url": "https://aawsat.com/feed/gulf",
+            "type": "RSS"
+          },
+          {
+            "name": "Asharq Al-Awsat — News",
+            "url": "https://aawsat.com/feed/news",
+            "type": "RSS"
+          },
+          {
+            "name": "Al Jazeera Arabic",
+            "url": "https://www.aljazeera.net/rss",
+            "type": "RSS"
+          },
+          {
+            "name": "Al Jazeera Economy (Google News RSS)",
+            "url": "https://news.google.com/rss/search?q=when:24h+site:aljazeera.net/ebusiness&hl=ar&gl=EG&ceid=EG:ar",
+            "type": "Google News RSS"
+          },
+          {
+            "name": "Sky News Arabia",
+            "url": "https://www.skynewsarabia.com/rss.xml",
+            "type": "RSS"
+          },
+          {
+            "name": "24.ae (UAE)",
+            "url": "https://24.ae/rss.aspx",
+            "type": "RSS"
+          },
+          {
+            "name": "Al-Youm (Saudi Arabia)",
+            "url": "https://alyaum.com/rssFeed/1005",
+            "type": "RSS"
+          },
+          {
+            "name": "Al-Sharq (Gulf)",
+            "url": "https://al-sharq.com/rss/latestNews",
+            "type": "RSS"
+          }
+        ]
+      },
+      {
+        "code": "RU",
+        "name": "Russian",
+        "sourcelang": "russian",
+        "targetMarkets": "Russia and Russophone CIS",
+        "narrativeSummary": "Bifurcates between payment/sanctions friction and aesthetic safety skepticism. Practical anxiety centers on the total non-acceptance of Russian Mir, Visa, Mastercard, and UnionPay cards in Türkiye (since Sept 2022), fears of arbitrary 'foreigner price markups,' and July 2025 changes affecting resident access to certain free public services. Cosmetic forums also scrutinize BBL/plastic-surgery risks, surgeon verification, and whether complication insurance pays out for Russian patients.",
+        "dominantNarratives": [
+          "Mir / Russian bank-card payment disruptions (since Sept 2022)",
+          "'Foreigner price markup' fears & July 2025 public-service access changes",
+          "Plastic-surgery / BBL complication forum scrutiny",
+          "Clinic verification & complication-insurance payout disputes"
+        ],
+        "gdeltQuery": "(turkey OR turkiye OR istanbul OR antalya) (\"medical tourism\" OR \"plastic surgery\" OR \"hair transplant\" OR \"dental clinic\" OR \"treatment in turkey\") (complication OR malpractice OR fraud OR unsafe OR \"Mir card\" OR payment OR death OR warning) sourcelang:russian",
+        "nativeKeywords": [
+          "медицинский туризм Турция осложнения",
+          "пластическая хирургия в Турции риски",
+          "врачебная ошибка в Турции",
+          "мошенничество клиники Турция",
+          "пересадка волос Турция неудачно",
+          "оплата лечения в Турции карты Мир",
+          "страховка осложнений Турция",
+          "нелицензированная клиника Стамбул"
+        ],
+        "rssRole": "Tracks Russian payment-rail news, Roszdravnadzor rules, and mainstream Russophone medical-travel reporting",
+        "rssFeeds": [
+          {
+            "name": "TASS",
+            "url": "https://tass.ru/rss/v2.xml",
+            "type": "RSS"
+          },
+          {
+            "name": "Kommersant",
+            "url": "https://www.kommersant.ru/rss/news.xml",
+            "type": "RSS"
+          },
+          {
+            "name": "Interfax",
+            "url": "https://www.interfax.ru/rss.asp",
+            "type": "RSS"
+          },
+          {
+            "name": "Google News RSS — RBC Scoped",
+            "url": "https://news.google.com/rss/search?q=site:rbc.ru+%D0%A2%D1%83%D1%80%D1%86%D0%B8%D1%8F+%D0%BC%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D0%BD%D0%B0&hl=ru&gl=RU&ceid=RU:ru",
+            "type": "Google News RSS"
+          }
+        ]
+      },
+      {
+        "code": "FA",
+        "name": "Persian",
+        "sourcelang": "persian",
+        "targetMarkets": "Iran and regional Persian-speaking audiences",
+        "narrativeSummary": "Reflects direct bilateral market rivalry positioning Iran as a more affordable, physician-led alternative to Türkiye. Economic dailies and Iranian news agencies frame Turkish inflation and Istanbul capacity saturation as eroding Türkiye's value advantage, while Persian health blogs highlight technician-operated hair clinics and unlicensed immigrant-targeted brokers in Istanbul alongside Iran's lower prices and legal donor-egg IVF/gender selection.",
+        "dominantNarratives": [
+          "Bilateral competitor framing (Iran vs. Türkiye price & physician-led quality)",
+          "Claims of Turkish technician-led hair mills & unlicensed Istanbul brokers",
+          "Turkish inflation & Istanbul tourism saturation narratives",
+          "Iranian legal donor-egg IVF & PGD comparison"
+        ],
+        "gdeltQuery": "(turkey OR turkiye OR istanbul) (\"health tourism\" OR \"medical tourism\" OR \"hair transplant\" OR \"cosmetic surgery\" OR rhinoplasty) (iran OR competitor OR technician OR unlicensed OR failure OR expensive OR inflation OR scam) sourcelang:persian",
+        "gdeltGapFlag": "Primary GDELT MT recall gap — must be supplemented heavily by Phase 2 Python feedparser worker polling verified native Persian XML RSS feeds below.",
+        "nativeKeywords": [
+          "گردشگری سلامت ترکیه",
+          "کاشت مو ترکیه ناموفق",
+          "مقایسه گردشگری سلامت ایران و ترکیه",
+          "جراحی زیبایی ترکیه عوارض",
+          "تکنسین کاشت مو استانبول",
+          "کلینیک غیرمجاز ترکیه",
+          "کلاهبرداری درمان ترکیه",
+          "هزینه درمان ترکیه گرانی",
+          "وزارت بهداشت ترکیه"
+        ],
+        "rssRole": "Primary GDELT gap mitigation — captures Iranian state, economic, and health-ministry competitor framing on medical tourism, Turkish inflation, and IPD policy missed by GDELT",
+        "rssFeeds": [
+          {
+            "name": "ISNA Persian",
+            "url": "https://www.isna.ir/rss",
+            "type": "RSS"
+          },
+          {
+            "name": "ISNA English",
+            "url": "https://en.isna.ir/rss",
+            "type": "RSS"
+          },
+          {
+            "name": "Mehr News Persian",
+            "url": "https://www.mehrnews.com/rss",
+            "type": "RSS"
+          },
+          {
+            "name": "Mehr News English Economy",
+            "url": "https://en.mehrnews.com/rss/tp/557",
+            "type": "RSS"
+          },
+          {
+            "name": "Tabnak All News (~194 posts/day)",
+            "url": "https://www.tabnak.ir/fa/rss/allnews",
+            "type": "RSS"
+          },
+          {
+            "name": "Entekhab All News",
+            "url": "https://entekhab.ir/fa/rss/allnews",
+            "type": "RSS"
+          },
+          {
+            "name": "IRNA Official RSS Hub",
+            "url": "https://www.irna.ir/rss-help",
+            "type": "RSS Hub"
+          },
+          {
+            "name": "KhabarOnline RSS Hub",
+            "url": "https://www.khabaronline.ir/rss-help",
+            "type": "RSS Hub"
+          },
+          {
+            "name": "IRIB News RSS Hub",
+            "url": "https://www.irib-news.ir/fa/rss",
+            "type": "RSS Hub"
+          },
+          {
+            "name": "Google News RSS — Donya-e-Eqtesad Scoped",
+            "url": "https://news.google.com/rss/search?q=site:donya-e-eqtesad.com+%D8%AA%D8%B1%DA%A9%DB%8C%D9%87&hl=fa&gl=IR&ceid=IR:fa",
+            "type": "Google News RSS"
+          },
+          {
+            "name": "Google News RSS — SalamatNews Scoped",
+            "url": "https://news.google.com/rss/search?q=site:salamatnews.com+%D8%AA%D8%B1%DA%A9%DB%8C%D9%87&hl=fa&gl=IR&ceid=IR:fa",
+            "type": "Google News RSS"
+          }
+        ]
+      }
+    ],
+    "factBankAnchors": [
+      {
+        "id": "fb_unregulated",
+        "triggerClaim": "\"Turkish clinics are unregulated / anyone can treat foreign patients.\"",
+        "applicableCategories": [
+          "Cat B",
+          "Cat C",
+          "Cat D"
+        ],
+        "verifiedFact": "Under the Regulation on International Health Tourism and Tourist Health (Official Gazette No. 32882, April 26, 2025), every health facility admitting international patients must hold a Ministry of Health Health Tourism Authorization Certificate (Yetki Belgesi), and every facilitator/agency must hold a separate USHAŞ Authorization Certificate and integrate with HealthTürkiye. Breaches carry 50,000–250,000 TL administrative fines, 6-month suspension, or certificate cancellation with a 1-year re-application ban.",
+        "disclaimer": "A facility permit confirms legal authorization, not a clinical outcome guarantee; patients must separately verify the named surgeon's credentials.",
+        "verificationLinks": [
+          {
+            "label": "SHGM Authorized Facilities Registry (EN)",
+            "url": "https://shgmturizmdb.saglik.gov.tr/EN-69289/healthcare-providers-with-international-health-tourism-authorization-certificates.html"
+          },
+          {
+            "label": "HealthTürkiye Authorized Agencies",
+            "url": "https://healthturkiye.gov.tr/tr/agency"
+          }
+        ]
+      },
+      {
+        "id": "fb_accreditation",
+        "triggerClaim": "\"Hospitals in Türkiye lack internationally recognized quality accreditation.\"",
+        "applicableCategories": [
+          "Cat C",
+          "Cat D"
+        ],
+        "verifiedFact": "Türkiye enforces a two-tier accreditation structure: (1) Mandatory National Accreditation/Certification by December 31, 2026 — all authorized hospitals, medical centers, laboratories, and dialysis centers must earn TÜSKA accreditation (using SAS standards accredited internationally by ISQua), while outpatient/dental clinics must pass a 32-criterion Ministry certification (≥80% pass mark) or halt international intake; and (2) Voluntary JCI Accreditation — an independent review of JCI's live directory on December 8, 2026 confirmed 43 accredited Turkish organizations, including 38 hospitals (33 Hospital Program + 5 Academic Medical Center Hospital Program), 3 ambulatory centers, 1 laboratory, and 1 telehealth certification.",
+        "disclaimer": "Disregard vague marketing claims ('JCI standards,' '50+ hospitals') unless the exact legal facility and branch appear on the live registry.",
+        "verificationLinks": [
+          {
+            "label": "TÜSKA Live Accredited Registry (EN)",
+            "url": "https://tuska.tuseb.gov.tr/en/accredited-organizations"
+          },
+          {
+            "label": "JCI Live Global Directory",
+            "url": "https://www.jointcommissioninternational.org/who-we-are/accredited-organizations/"
+          }
+        ]
+      },
+      {
+        "id": "fb_complication_insurance",
+        "triggerClaim": "\"There is no financial protection for complications / Türkiye canceled complication insurance.\"",
+        "applicableCategories": [
+          "Cat A",
+          "Cat C",
+          "Cat D"
+        ],
+        "verifiedFact": "Nuanced Legal Fact: Article 6/1-c of the April 26, 2025 Regulation mandates Complication Insurance (Komplikasyon Sigortası) for international health-tourism surgical and interventional procedures performed in operating rooms (transition ended Dec 31, 2025). Although the Council of State 10th Chamber temporarily stayed this clause in March 2026, the Council of State Plenary (Danıştay İDDK) lifted that stay in a decision dated May 21, 2026 (YD İtiraz No. 2026/329, circulated September 2026), reinstating mandatory complication insurance nationwide while merits review continues. Complication insurance covers revision surgery, inpatient care, and return travel for medically accepted risks — distinct from mandatory physician malpractice insurance.",
+        "disclaimer": "Complication insurance does not cover purely aesthetic dissatisfaction, and policy caps/exclusions vary; patients must review written policy terms beforehand (and note the İDDK kept the stay on Art. 6/3 strict-liability wording).",
+        "verificationLinks": [
+          {
+            "label": "HealthTürkiye Official Portal (RG No. 32882)",
+            "url": "https://healthturkiye.gov.tr"
+          }
+        ]
+      },
+      {
+        "id": "fb_patient_rights",
+        "triggerClaim": "\"Foreign patients have no legal rights, cannot get records, or have nowhere to complain.\"",
+        "applicableCategories": [
+          "Cat A",
+          "Cat C",
+          "Cat D"
+        ],
+        "verifiedFact": "Under Türkiye's Patient Rights Regulation (Art. 16), foreign patients hold equal statutory rights to Turkish citizens — including mandatory access to and copies of all medical records, scans, and operation notes even after returning home — plus informed consent in a language they understand. Official channels operate 24/7: HealthTürkiye International Call Center (+90 850 288 38 38 in 6 languages: EN, DE, AR, RU, FA, FR), SABİM ALO 184, the Patient Rights Portal, Turkish Consumer Arbitration Committees under Law No. 6502 (disputes under 186,000 TRY in 2026 via passport ID, noting official applicability to dental-malpractice claims remains unconfirmed in legal reviews), and Turkish courts (5-year medical statute of limitations).",
+        "disclaimer": "Require written contracts naming the legal Turkish hospital, operating surgeon, implant brands, and formal invoices — never wire untracked cash to unregistered brokers.",
+        "verificationLinks": [
+          {
+            "label": "Patient Rights Portal (Hasta Hakları)",
+            "url": "https://hastahaklari.saglik.gov.tr/"
+          },
+          {
+            "label": "24/7 Support Email (support.ht@saglik.gov.tr)",
+            "url": "mailto:support.ht@saglik.gov.tr"
+          }
+        ]
+      },
+      {
+        "id": "fb_eu_uk_insurance_scam",
+        "triggerClaim": "\"UK/EU health insurance (GHIC / EHIC / GKV) covers planned surgery in Türkiye.\" (Scam Counter-Anchor)",
+        "applicableCategories": [
+          "Cat B",
+          "Cat D"
+        ],
+        "verifiedFact": "False: Türkiye is outside the EU/EEA Cross-Border Healthcare Directive (2011/24/EU) and outside the UK GHIC/EHIC/S2 schemes. Neither the UK NHS nor German statutory GKV (§13 Abs. 4 SGB V) nor Swiss basic KVG routinely reimburses planned elective procedures in Türkiye (Germany's bilateral T/A 11 arrangement covers only acute unplanned emergencies required within 24 hours).",
+        "disclaimer": "Any broker promising NHS S2, GHIC/EHIC, or GKV routine reimbursement for planned elective care in Türkiye is misrepresenting statutory law.",
+        "verificationLinks": [
+          {
+            "label": "UK FCDO Turkey Health Advice",
+            "url": "https://www.gov.uk/foreign-travel-advice/turkey/health"
+          },
+          {
+            "label": "Germany EU-Patienten NCP",
+            "url": "https://www.eu-patienten.de"
+          },
+          {
+            "label": "Switzerland FOPH/BAG Treatment Abroad Rules",
+            "url": "https://www.bag.admin.ch/en/treatment-abroad-for-policyholders-resident-in-switzerland"
+          }
+        ]
+      },
+      {
+        "id": "fb_russian_cards",
+        "triggerClaim": "\"Russian Mir / Russian bank cards work seamlessly in Turkish hospitals.\" (Practical Friction Counter-Anchor)",
+        "applicableCategories": [
+          "Cat B",
+          "Cat D"
+        ],
+        "verifiedFact": "False: As of late 2026, Russian Mir cards and Russian-issued Visa, Mastercard, and UnionPay cards are not accepted in Türkiye (disconnected since September 2022). Russian patients must pre-confirm compliant payment rails directly with authorized hospital international-patient billing offices prior to departure.",
+        "disclaimer": "Always confirm billing and currency transfer compliance directly with the authorized hospital's international patient office before traveling.",
+        "verificationLinks": [
+          {
+            "label": "Official Authorized Provider Lookup (HealthTürkiye)",
+            "url": "https://healthturkiye.gov.tr"
+          }
+        ]
+      }
+    ]
+  },
+  "turkiyeHubs": {
+    "istanbul": {
+      "name": "Istanbul (IST / SAW)",
+      "coords": [
+        28.9784,
+        41.0082
+      ]
+    },
+    "ankara": {
+      "name": "Ankara (ESB)",
+      "coords": [
+        32.8597,
+        39.9334
+      ]
+    }
+  },
+  "turkishNewsFeeds": [
+    {
+      "name": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/rss/default?cat=saglik",
+      "lang": "TR",
+      "lane": "turkiye"
+    },
+    {
+      "name": "Anadolu Ajansı — Health (EN)",
+      "url": "https://www.aa.com.tr/en/rss/default?cat=health",
+      "lang": "EN",
+      "lane": "turkiye"
+    },
+    {
+      "name": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/search?q=(%22USHA%C5%9E%22+OR+%22HealthT%C3%BCrkiye%22+OR+%22sa%C4%9Fl%C4%B1k+turizmi%22)+when:14d&hl=tr&gl=TR&ceid=TR:tr",
+      "lang": "TR",
+      "lane": "turkiye"
+    },
+    {
+      "name": "Google News RSS — Türkiye Health Tourism (EN)",
+      "url": "https://news.google.com/rss/search?q=(%22Health+Turkiye%22+OR+%22HealthTurkiye%22+OR+%22health+tourism+Turkey%22)+when:14d&hl=en&gl=US&ceid=US:en",
+      "lang": "EN",
+      "lane": "turkiye"
+    }
+  ]
+}

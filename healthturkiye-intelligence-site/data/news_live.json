@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-17T07:00:00Z",
+  "liveSynced": false,
+  "note": "Starter institutional headlines verified from the Dec 15, 2026 report. Click 'Run workflow' in GitHub Actions to populate live RSS streams automatically every 3 hours.",
+  "items": [
+    {
+      "title": "Mandatory TÜSKA Accreditation & MoH Certification Cutoff Takes Effect December 31, 2026",
+      "source": "T.C. Sağlık Bakanlığı / TÜSKA",
+      "url": "https://tuska.tuseb.gov.tr/en/accredited-organizations",
+      "published": "2026-12-15",
+      "lang": "EN",
+      "lane": "turkiye",
+      "summary": "All authorized hospitals, medical centers, laboratories, and dialysis centers must obtain ISQua-accredited TÜSKA accreditation; outpatient/dental clinics must pass 32-criterion MoH certification (≥80%)."
+    },
+    {
+      "title": "10962 Sayılı Hizmet İhracatı Kararı ile 20 Hedef Ülkede %70 Destek Dönemi",
+      "source": "T.C. Ticaret Bakanlığı (UHTGM)",
+      "url": "https://uhtgm.ticaret.gov.tr/duyurular/10962-sayili-hizmet-ihracatinin-tanimlanmasi-siniflandirilmasi-ve-hizmet-sektorlerinin-desteklenmesi-hakkinda-karar-yayimlanarak-yururluge-girdi",
+      "published": "2026-12-15",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "EK-53 listesinde yer alan 20 hedef ülkede yurt dışı birim, istihdam ve tanıtım destekleri %70 oranında uygulanıyor; DYS başvuruları için Yetki Belgesi ve HİB üyeliği zorunlu."
+    },
+    {
+      "title": "Independent JCI Live Directory Audit Confirms 43 Accredited Organizations in Türkiye",
+      "source": "Joint Commission International (Live Directory)",
+      "url": "https://www.jointcommissioninternational.org/who-we-are/accredited-organizations/",
+      "published": "2026-12-08",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Verified live count includes 38 hospitals (33 Hospital Program + 5 Academic Medical Center Hospital Program), 3 ambulatory centers, 1 laboratory, and 1 telehealth certification."
+    },
+    {
+      "title": "UK FCDO Health Travel Advice for Türkiye Links Directly to Official HealthTürkiye Portal",
+      "source": "GOV.UK Foreign, Commonwealth & Development Office",
+      "url": "https://www.gov.uk/foreign-travel-advice/turkey/health",
+      "published": "2026-12-15",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Official UK guidance advises patients traveling to Türkiye to verify facility authorization via HealthTürkiye and confirms GHIC/S2 schemes do not cover planned elective treatment."
+    },
+    {
+      "title": "Auswärtiges Amt & EU-Patienten: Gesetzliche GKV übernimmt keine geplanten Behandlungen außerhalb der EU",
+      "source": "EU-Patienten.de / Auswärtiges Amt",
+      "url": "https://www.eu-patienten.de",
+      "published": "2026-12-15",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Clarifies §13 Abs. 4 SGB V rules and notes Germany's bilateral T/A 11 agreement covers acute unplanned emergencies required within 24 hours only."
+    },
+    {
+      "title": "منصة الإحالة الطبية الموحدة ومكاتب التنسيق الرسمية للعلاج بالخارج",
+      "source": "GCC–Türkiye Bilateral Health Cooperation",
+      "url": "https://www.moh.gov.sa/en/eservices/cards/pages/treatment-requests-system.aspx",
+      "published": "2026-12-15",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "Official state referral pathways for Gulf patients require verified Ministry of Health channels and licensed HealthTürkiye facilities rather than unverified social-media brokers."
+    }
+  ]
+}

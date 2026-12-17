@@ -1,0 +1,108 @@
+{
+  "generatedAt": "2026-12-17T07:00:00Z",
+  "liveSynced": false,
+  "activeAlerts": [
+    {
+      "id": "alert_insurance_scam",
+      "severity": "high",
+      "category": "Cat B",
+      "status": "Active Scam Warning",
+      "languages": [
+        "EN",
+        "DE"
+      ],
+      "title": {
+        "en": "Brokers Falsely Claiming UK GHIC / German GKV Reimburses Elective Surgery in Türkiye",
+        "tr": "İngiltere GHIC / Almanya GKV'nin Türkiye'de Planlı Tedaviyi Karşıladığına Dair Sahte Aracı İddiaları",
+        "de": "Warnung: Vermittler behaupten fälschlich, dass GKV oder GHIC geplante OPs in der Türkei zahlen",
+        "ar": "تحذير: وسطاء يزعمون كذباً أن التأمين الحكومي البريطاني أو الألماني يغطي العمليات الاختيارية في تركيا"
+      },
+      "summary": {
+        "en": "Türkiye is outside the EU/EEA Directive 2011/24/EU and UK GHIC/S2 schemes. Never pay a deposit to any broker promising automatic NHS or German statutory GKV reimbursement for planned dental or cosmetic surgery.",
+        "tr": "Türkiye, AB 2011/24/EU Yönergesi ve Birleşik Krallık GHIC/S2 kapsamı dışındadır. Planlı diş veya estetik işlemler için otomatik NHS/GKV geri ödemesi vadeden kayıtsız aracılara ödeme yapmayın.",
+        "de": "Die Türkei liegt außerhalb der EU-Richtlinie 2011/24/EU. Weder die deutsche GKV (§13 Abs. 4 SGB V) noch der britische NHS erstatten regulär geplante Behandlungen in der Türkei (T/A 11 gilt nur für akute Notfälle ≤24h).",
+        "ar": "تركيا خارج نطاق التوجيه الأوروبي 2011/24/EU ونظام GHIC البريطاني. لا تدفع أي مبلغ لوسطاء يعدون باسترداد تلقائي من التأمين الحكومي الأوروبي للعلاجات الاختيارية."
+      },
+      "verifyUrl": "https://www.gov.uk/foreign-travel-advice/turkey/health",
+      "verifyLabel": "Verify Official Insurance Rules"
+    },
+    {
+      "id": "alert_whatsapp_brokers",
+      "severity": "high",
+      "category": "Cat B",
+      "status": "Active Scam Warning",
+      "languages": [
+        "AR",
+        "EN",
+        "FA"
+      ],
+      "title": {
+        "en": "Unlicensed Social-Media Brokers & Impersonated Clinics on WhatsApp / Instagram",
+        "tr": "WhatsApp ve Instagram Üzerinden Yetkisiz Sağlık Aracıları ve Sahte Klinik Hesapları",
+        "de": "Warnung vor nicht lizenzierten Social-Media-Vermittlern ohne Yetki Belgesi",
+        "ar": "تحذير نشط: سماسرة غير مرخصين عبر واتساب وإنستغرام وانتحال أسماء عيادات وأطباء"
+      },
+      "summary": {
+        "en": "Unregistered intermediaries demand fast deposits without doctor evaluation and swap patients into unlicensed venues. Always verify both the facility (SHGM Yetki Belgesi) and agency (HealthTürkiye) before wiring money.",
+        "tr": "Yetkisiz aracılar hekim değerlendirmesi olmadan hızlı kapora talep edip hastaları ruhsatsız merkezlere yönlendirebilmektedir. Ödeme yapmadan önce hem tesisi (SHGM) hem de aracı kuruluşu (HealthTürkiye) doğrulayın.",
+        "de": "Nicht lizenzierte Vermittler fordern schnelle Anzahlungen ohne ärztliche Diagnose. Prüfen Sie vor jeder Zahlung zwingend die SHGM-Lizenz der Klinik und das HealthTürkiye-Agenturregister.",
+        "ar": "يطلب سماسرة غير مرخصين تحويلات سريعة دون تقييم طبيب ويقومون بتبديل العيادة عند الوصول. تحقق دائماً من شهادة الترخيص (Yetki Belgesi) وسجل الوكالات في HealthTürkiye قبل الدفع."
+      },
+      "verifyUrl": "https://healthturkiye.gov.tr/tr/agency",
+      "verifyLabel": "Check Authorized Agencies"
+    },
+    {
+      "id": "alert_complication_rumor",
+      "severity": "medium",
+      "category": "Cat D",
+      "status": "Fact-Checked False",
+      "languages": [
+        "EN",
+        "DE",
+        "RU",
+        "TR"
+      ],
+      "title": {
+        "en": "False Claim: 'Türkiye Permanently Canceled Mandatory Complication Insurance'",
+        "tr": "Yanlış İddia: 'Türkiye Zorunlu Komplikasyon Sigortasını Kalıcı Olarak İptal Etti'",
+        "de": "Falschmeldung: 'Die Türkei hat die verpflichtende Komplikationsversicherung abgeschafft'",
+        "ar": "ادعاء خاطئ: 'تركيا ألغت التأمين الإلزامي ضد المضاعفات الطبية نهائياً'"
+      },
+      "summary": {
+        "en": "False. After a temporary March 2026 stay, the Council of State Plenary (Danıştay İDDK) reinstated mandatory operating-room complication insurance nationwide on May 21, 2026 (YD İtiraz No. 2026/329) while merits review continues.",
+        "tr": "Yanlış. Mart 2026'daki geçici yürütmeyi durdurma kararının ardından Danıştay İDDK, 21 Mayıs 2026 tarihli kararıyla (YD İtiraz No. 2026/329) ameliyathane ortamındaki işlemlerde zorunlu komplikasyon sigortasını ülke genelinde yeniden yürürlüğe koydu.",
+        "de": "Falsch. Nach einer vorübergehenden Aussetzung im März 2026 hat das Plenum des Staatsrats (Danıştay İDDK) am 21. Mai 2026 (Nr. 2026/329) die Pflicht zur Komplikationsversicherung für OP-Eingriffe landesweit wieder in Kraft gesetzt.",
+        "ar": "غير صحيح. بعد تعليق مؤقت في مارس 2026، أعادت الهيئة العامة لمجلس الدولة التركي (Danıştay İDDK) في 21 مايو 2026 (رقم 2026/329) إلزامية تأمين المضاعفات للعمليات الجراحية على مستوى البلاد."
+      },
+      "verifyUrl": "https://healthturkiye.gov.tr",
+      "verifyLabel": "View Official Regulation Context"
+    }
+  ],
+  "surgeMetricsByLang": {
+    "EN": {
+      "articleCount": 0,
+      "status": "baseline",
+      "latestArticles": []
+    },
+    "DE": {
+      "articleCount": 0,
+      "status": "baseline",
+      "latestArticles": []
+    },
+    "AR": {
+      "articleCount": 0,
+      "status": "baseline",
+      "latestArticles": []
+    },
+    "RU": {
+      "articleCount": 0,
+      "status": "baseline",
+      "latestArticles": []
+    },
+    "FA": {
+      "articleCount": 0,
+      "status": "baseline",
+      "latestArticles": []
+    }
+  }
+}

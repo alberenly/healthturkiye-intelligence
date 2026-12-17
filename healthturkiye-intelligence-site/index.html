@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthTürkiye — Global Health Tourism Intelligence &amp; Verification Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <link href="./assets/css/styles.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Official Ministry Ribbon -->
+  <div class="gov-ribbon">
+    <div class="container gov-ribbon-inner">
+      <div style="display:flex; align-items:center; gap:9px;">
+        <span class="gov-dot" aria-hidden="true"></span>
+        <span id="tGovBar">Republic of Türkiye Ministry of Health · HealthTürkiye Official Intelligence Module</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+        <span class="live-pill">
+          <span class="live-dot" id="liveDot"></span>
+          <span id="liveStatusText">Loading live feeds…</span>
+        </span>
+        <span class="live-pill num" id="fxHeaderText">FX: USD</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Seamless HealthTürkiye / USHAŞ Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-logos">
+        <a href="#top" aria-label="HealthTürkiye Home">
+          <img class="logo-ht" src="./assets/logos/healthturkiye-logo.png" alt="HealthTürkiye — Heart of Health" />
+        </a>
+        <div class="logo-ushas-pill" title="USHAŞ — Uluslararası Sağlık Hizmetleri A.Ş.">
+          <img class="logo-ushas" src="./assets/logos/ushas-logo.png" alt="USHAŞ" />
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Main Navigation">
+        <button class="nav-btn active" data-view="explore" id="navExplore" type="button">Plan Your Journey</button>
+        <button class="nav-btn" data-view="safety" id="navSafety" type="button">Truth &amp; Safety Alerts</button>
+        <button class="nav-btn" data-view="news" id="navNews" type="button">Live Newsroom</button>
+        <button class="nav-btn analyst-tab" data-view="analyst" id="navAnalyst" type="button">Strategy &amp; Index</button>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="en" type="button">EN</button>
+          <button class="lang-btn" data-lang="tr" type="button">TR</button>
+          <button class="lang-btn" data-lang="de" type="button">DE</button>
+          <button class="lang-btn" data-lang="ar" type="button">AR</button>
+        </div>
+        <button class="cta-verify" id="openVerifyBtn" type="button">Verify Clinic</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Minimal Bar shown ONLY when embedded via ?embed=true inside healthturkiye.gov.tr -->
+  <div class="embed-mini-bar">
+    <div style="display:flex; gap:6px; flex-wrap:wrap;">
+      <button class="nav-btn active" data-view="explore" type="button" style="font-size:12.5px; padding:6px 12px;">Plan</button>
+      <button class="nav-btn" data-view="safety" type="button" style="font-size:12.5px; padding:6px 12px;">Truth &amp; Alerts</button>
+      <button class="nav-btn" data-view="news" type="button" style="font-size:12.5px; padding:6px 12px;">Live News</button>
+      <button class="nav-btn" data-view="analyst" type="button" style="font-size:12.5px; padding:6px 12px;">Strategy &amp; Index</button>
+    </div>
+    <div style="display:flex; align-items:center; gap:8px;">
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="en" type="button">EN</button>
+        <button class="lang-btn" data-lang="tr" type="button">TR</button>
+        <button class="lang-btn" data-lang="de" type="button">DE</button>
+        <button class="lang-btn" data-lang="ar" type="button">AR</button>
+      </div>
+      <button class="cta-verify" id="openVerifyEmbedBtn" type="button" style="padding:6px 12px;">Verify</button>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- VIEW 1: PLAN YOUR JOURNEY (TOURIST FRONT DOOR)                          -->
+  <!-- ======================================================================= -->
+  <main class="view-pane active" id="pane-explore">
+
+    <!-- Photographic Editorial Hero -->
+    <section class="photo-hero" id="top">
+      <div class="container hero-inner">
+        <div>
+          <div class="eyebrow eyebrow-light">
+            <span class="eyebrow-line"></span>
+            <span id="tHeroEyebrow">Heart of Health · Verified Cross-Border Guide</span>
+          </div>
+          <h1 class="hero-h1" id="tHeroTitle">World-Class Care in Türkiye, Backed by Open Data &amp; Law.</h1>
+          <p class="hero-lead" id="tHeroLead">Explore direct flights from your city, estimate honest all-in treatment and travel costs, check active scam alerts, and verify any Turkish hospital's official Ministry license in 60 seconds.</p>
+          <div class="hero-btns">
+            <a class="btn-pill btn-ruby" href="#journey-map" id="tHeroCta1">Explore Your Country on the Map</a>
+            <button class="btn-pill btn-glass" id="heroSafetyBtn" type="button">Check Active Scam Alerts</button>
+          </div>
+        </div>
+
+        <div class="hero-glass-stats">
+          <div class="hstat-row">
+            <div>
+              <div style="font-weight:600; font-size:13.5px;" id="tStatYieldLabel">H1 2026 Avg. Clinical Yield</div>
+              <div style="font-size:12px; color:rgba(255,255,255,0.72);" id="tStatYieldSub">Pivoting to complex tertiary care</div>
+            </div>
+            <div class="hstat-big mint num">$2,600</div>
+          </div>
+          <div class="hstat-row">
+            <div>
+              <div style="font-weight:600; font-size:13.5px;" id="tStatJciLabel">JCI-Accredited Centers</div>
+              <div style="font-size:12px; color:rgba(255,255,255,0.72);" id="tStatJciSub">Live directory audit (Dec 8, 2026)</div>
+            </div>
+            <div class="hstat-big num">43</div>
+          </div>
+          <div class="hstat-row">
+            <div>
+              <div style="font-weight:600; font-size:13.5px;" id="tStatSupLabel">24/7 Multilingual Support</div>
+              <div style="font-size:12px; color:rgba(255,255,255,0.72);" id="tStatSupSub">Official HealthTürkiye Line</div>
+            </div>
+            <div style="font-weight:700; font-size:15px; color:#FFFFFF; white-space:nowrap;" class="num">+90 850 288 38 38</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Geographic Flight Corridor Map (MapLibre GL) -->
+    <section class="band band-white" id="journey-map">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span><span id="tMapEyebrow">Interactive Corridor Explorer</span></div>
+            <h2 class="sec-title" id="tMapTitle">Where Are You Traveling From?</h2>
+            <p class="sec-sub" id="tMapSub">Click any departure hub on the map (or select below) to trace nonstop flights to Istanbul &amp; Ankara, view plain-English visa rules, and personalize your cost estimate.</p>
+          </div>
+        </div>
+
+        <div class="map-stage-wrap">
+          <div class="map-country-bar" id="mapCountryBar"></div>
+          <div id="corridorMap"></div>
+          <div class="map-floating-card" id="mapFloatingCard"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Honest Trip & Treatment Cost Estimator -->
+    <section class="band band-porcelain" id="cost-estimator">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span><span id="tCalcEyebrow">Honest Trip + Treatment Cost Estimator</span></div>
+            <h2 class="sec-title" id="tCalcTitle">Compare Real All-In Costs — Including Flights &amp; Hotel</h2>
+            <p class="sec-sub" id="tCalcSub">Unlike clinic ads, we add round-trip economy flights and post-discharge hotel buffers to Türkiye's published ranges.</p>
+          </div>
+          <div class="segmented" id="currencyToggle" role="group" aria-label="Currency">
+            <button type="button" data-cur="USD" class="active">USD</button>
+            <button type="button" data-cur="EUR">EUR</button>
+            <button type="button" data-cur="GBP">GBP</button>
+            <button type="button" data-cur="TRY">TRY</button>
+          </div>
+        </div>
+
+        <div class="calc-grid">
+          <aside class="calc-rail">
+            <div>
+              <label class="field-lbl" for="calcCountrySelect" id="tCalcCountryLbl">Origin Country</label>
+              <select id="calcCountrySelect" class="clean-select" style="width:100%;"></select>
+            </div>
+            <div>
+              <span class="field-lbl" id="tCalcProcLbl">Select Procedure</span>
+              <div id="calcProcList"></div>
+            </div>
+            <div style="padding-top:14px; border-top:1px solid var(--hairline);">
+              <label style="display:flex; gap:9px; align-items:flex-start; font-size:12.5px; color:var(--ink-700); cursor:pointer;">
+                <input type="checkbox" id="thyCheck" style="margin-top:3px; accent-color:var(--navy-900);" />
+                <span><strong id="tThyLabel">Apply THY 10% Official Referral Discount</strong><br/><span style="font-size:11.5px; color:var(--ink-500);" id="tThySub">Contracted HealthTürkiye official institutions</span></span>
+              </label>
+            </div>
+          </aside>
+          <div class="calc-stage" id="calcStage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fun Interactive 60-Second "Spot the 3 Red Flags" Clinic Safety Check -->
+    <section class="band band-white" id="safety-game">
+      <div class="container">
+        <div class="game-split">
+          <div class="editorial-photo-frame">
+            <img src="./assets/images/clinical-care.jpg" alt="Physician consulting international patients in Türkiye" onerror="this.style.display='none'" />
+            <div class="photo-caption">
+              <strong>Verify Before You Travel:</strong> Every authorized Turkish facility holds a Ministry of Health <em>Yetki Belgesi</em> and integrates with <strong>HealthTürkiye</strong>.
+            </div>
+          </div>
+
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span><span id="tGameEyebrow">Interactive 60-Second Safety Check</span></div>
+            <h2 class="sec-title" id="tGameTitle">Can You Spot the 3 Red Flags in a Fake Clinic Offer?</h2>
+            <p class="sec-sub" id="tGameSub" style="margin-bottom:20px;">Tap the 3 suspicious lines in this realistic sample message to see what Turkish law actually requires.</p>
+
+            <div class="phone-mock">
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; font-size:12px; color:var(--ink-500);">
+                <strong id="tGameSender">Unverified WhatsApp Broker</strong>
+                <span class="badge b-danger num" id="gameProgressBadge">0 / 3</span>
+              </div>
+              <div id="gameLinesContainer"></div>
+              <div id="gameFeedbackBox" style="margin-top:12px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- VIEW 2: TRUTH, SAFETY & ACTIVE SCAM ALERTS (REPUTATION CENTER)          -->
+  <!-- ======================================================================= -->
+  <main class="view-pane" id="pane-safety">
+    <section class="band band-porcelain">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span><span id="tSafetyEyebrow">Truth, Patient Protection &amp; Scam Defense</span></div>
+            <h2 class="sec-title" id="tSafetyTitle">Active Alerts &amp; Verified Turkish Healthcare Law</h2>
+            <p class="sec-sub" id="tSafetySub">We publish active broker scams and fact-checked viral rumors openly—so patients can separate regulated Turkish hospitals from unlicensed operators.</p>
+          </div>
+          <button class="btn-pill btn-ruby" id="safetyVerifyBtn" type="button">90-Second Clinic License Audit</button>
+        </div>
+
+        <h3 style="margin:0 0 14px; font-size:15px; text-transform:uppercase; letter-spacing:0.06em; color:var(--cat-d);" id="tAlertsTitle">Active Disinformation &amp; Scam Alerts</h3>
+        <div class="alert-grid" id="activeAlertsGrid"></div>
+
+        <!-- Ethical Firewall Commitment + Robotic Clinical Excellence Photo -->
+        <div class="game-split" style="margin-top:36px;">
+          <div class="note-box info" style="padding:24px 26px; border-radius:var(--r-md);">
+            <span class="badge b-info" style="margin-bottom:10px;">Cat A Ethical Firewall</span>
+            <h3 class="serif" style="margin:0 0 8px; font-size:28px; font-weight:400; color:var(--ink-900);" id="tFirewallTitle">Real Patient Complaints Are Never Called 'Disinformation'</h3>
+            <p style="margin:0 0 16px; font-size:14px;" id="tFirewallBody"></p>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <a class="ext-pill" href="https://hastahaklari.saglik.gov.tr/" target="_blank" rel="noopener noreferrer">Hasta Hakları Portal ↗</a>
+              <a class="ext-pill" href="https://shgmturizmdb.saglik.gov.tr/EN-69289/healthcare-providers-with-international-health-tourism-authorization-certificates.html" target="_blank" rel="noopener noreferrer">SHGM Yetki Belgesi List ↗</a>
+              <a class="ext-pill" href="https://tuska.tuseb.gov.tr/en/accredited-organizations" target="_blank" rel="noopener noreferrer">TÜSKA Registry ↗</a>
+            </div>
+          </div>
+
+          <div class="editorial-photo-frame" style="min-height:260px;">
+            <img src="./assets/images/robotic-suite.jpg" alt="Robotic surgical center in Türkiye" style="min-height:260px;" onerror="this.style.display='none'" />
+            <div class="photo-caption">
+              <strong>Two-Tier Quality Governance:</strong> Mandatory TÜSKA accreditation (ISQua-accredited SAS standards, Dec 31, 2026 cutoff) + 43 live JCI-accredited Turkish organizations (verified Dec 8, 2026).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-white">
+      <div class="container">
+        <div class="sec-head" style="margin-bottom:22px;">
+          <div>
+            <h2 class="sec-title" id="tMythTitle">Myth vs. Verified Turkish Law (Tap to Inspect)</h2>
+          </div>
+        </div>
+        <div class="myth-grid" id="mythCardsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- VIEW 3: LIVE TURKISH & INTERNATIONAL NEWSROOM                           -->
+  <!-- ======================================================================= -->
+  <main class="view-pane" id="pane-news">
+    <section class="band band-porcelain">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span><span id="tNewsEyebrow">Automated Multi-Source Media Feed</span></div>
+            <h2 class="sec-title" id="tNewsTitle">Live Turkish &amp; International Health Tourism Newsroom</h2>
+            <p class="sec-sub" id="tNewsSub">Automatically refreshed every 3 hours via verified Turkish official feeds, Anadolu Ajansı, GOV.UK FCDO, BBC, Tagesschau, Asharq Al-Awsat, and regional press.</p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
+            <div class="segmented" id="newsLaneSeg">
+              <button type="button" data-lane="all" class="active" id="tLaneAll">All Sources</button>
+              <button type="button" data-lane="turkiye" id="tLaneTr">Türkiye &amp; Official</button>
+              <button type="button" data-lane="international" id="tLaneIntl">International Press</button>
+            </div>
+            <select id="newsLangFilter" class="clean-select" style="padding:7px 12px; font-size:12.5px;">
+              <option value="all">All Languages</option>
+              <option value="TR">Turkish (TR)</option>
+              <option value="EN">English (EN)</option>
+              <option value="DE">German (DE)</option>
+              <option value="AR">Arabic (AR)</option>
+              <option value="RU">Russian (RU)</option>
+              <option value="FA">Persian (FA)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="newsMetaBanner" style="margin-bottom:18px;"></div>
+        <div class="news-grid" id="newsFeedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================= -->
+  <!-- VIEW 4: USHAŞ & HOSPITAL STRATEGY DESK (PLAIN-LANGUAGE INDEX + DECREE)  -->
+  <!-- ======================================================================= -->
+  <main class="view-pane" id="pane-analyst">
+    <section class="band band-white">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span><span id="tAnalystEyebrow">USHAŞ, Hospitals &amp; Policy Analysts</span></div>
+            <h2 class="sec-title" id="tAnalystTitle">Understanding the Numbers: 15-Country Corridor Index</h2>
+            <p class="sec-sub" id="tAnalystSub">Transparent 0–100 scoring explained in plain language so every stakeholder understands what the rankings measure.</p>
+          </div>
+          <div class="segmented" id="scoreSourceSeg">
+            <button type="button" data-src="live" class="active">Live World Bank API</button>
+            <button type="button" data-src="baseline">Dec 2026 Baseline</button>
+          </div>
+        </div>
+
+        <!-- Plain-Language 3-Pillar Explainer Bar (40% + 35% + 25% = 100) -->
+        <div class="explainer-3">
+          <div class="exp-box">
+            <h3 style="margin:0 0 6px; font-size:16px; color:var(--navy-900);" id="tPillarATitle">40% · Why Patients Travel</h3>
+            <p style="margin:0; font-size:13px; color:var(--ink-500);" id="tPillarADesc"></p>
+          </div>
+          <div class="exp-box b">
+            <h3 style="margin:0 0 6px; font-size:16px; color:#2D6F8E;" id="tPillarBTitle">35% · Savings &amp; Travel Ease</h3>
+            <p style="margin:0; font-size:13px; color:var(--ink-500);" id="tPillarBDesc"></p>
+          </div>
+          <div class="exp-box c">
+            <h3 style="margin:0 0 6px; font-size:16px; color:var(--t1);" id="tPillarCTitle">25% · Agreements &amp; Payment Readiness</h3>
+            <p style="margin:0; font-size:13px; color:var(--ink-500);" id="tPillarCDesc"></p>
+          </div>
+        </div>
+
+        <div style="overflow-x:auto; border:1px solid var(--hairline); border-radius:var(--r-md);">
+          <table class="ed-tbl">
+            <thead>
+              <tr>
+                <th style="width:44px; text-align:center;">#</th>
+                <th>Target Corridor</th>
+                <th>Strength Score &amp; Tier</th>
+                <th>40% Demand · 35% Access · 25% Readiness</th>
+                <th>Why It Ranks Here (Plain-Language Driver)</th>
+                <th>Dossier</th>
+              </tr>
+            </thead>
+            <tbody id="analystIndexTbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Sided Opportunities & Decree No. 10962 EK-53 Simulator -->
+    <section class="band band-porcelain">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title" id="tOppTitle">Dual-Sided Playbooks &amp; Decree No. 10962 (EK-53)</h2>
+          </div>
+          <div class="segmented" id="oppPerspSeg">
+            <button type="button" data-p="inbound" class="active" id="tInboundBtn">Inbound: Patients → Türkiye</button>
+            <button type="button" data-p="outbound" id="tOutboundBtn">Outbound: Turkish Providers → Abroad</button>
+          </div>
+        </div>
+
+        <div id="analystOppGrid" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(360px, 1fr)); gap:16px; margin-bottom:36px;"></div>
+
+        <!-- Interactive Decree 10962 EK-53 Ad-Campaign Mix Simulator -->
+        <div style="background:var(--white); border:1px solid var(--hairline); border-top:4px solid var(--outbound); border-radius:var(--r-md); padding:26px 28px;">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:14px; flex-wrap:wrap; margin-bottom:14px;">
+            <div>
+              <h3 class="serif" style="margin:0; font-size:28px; font-weight:400;">Presidential Decree No. 10962 — Circular Art. 102/2 Ad-Mix Simulator (70% vs. 50%)</h3>
+              <p style="margin:4px 0 0; font-size:13.5px; color:var(--ink-500);">Click target markets combined inside a single Meta/Google campaign to test whether your DYS reimbursement stays at 70% (Annex EK-53) or drops to 50%.</p>
+            </div>
+            <a class="ext-pill" href="https://www.ticaret.gov.tr/destekler/destek-yonetim-sistemi-dys" target="_blank" rel="noopener noreferrer">Open DYS Portal ↗</a>
+          </div>
+          <div id="decreeChipsWrap" style="display:flex; flex-wrap:wrap; gap:7px; margin-bottom:14px;"></div>
+          <div id="decreeVerdictBox"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Analyst 5-Language GDELT Surge Tracker -->
+    <section class="band band-white">
+      <div class="container">
+        <div class="sec-head" style="margin-bottom:20px;">
+          <div>
+            <h2 class="sec-title" id="tRadarTitle">Analyst 5-Language Live GDELT Surge Scanner</h2>
+            <p class="sec-sub">Automated surge counts from GitHub Actions (`alerts_live.json`) plus on-demand live browser queries against GDELT DOC 2.0 (1 language per click).</p>
+          </div>
+        </div>
+        <div id="analystSurgeRow" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:14px; margin-bottom:18px;"></div>
+        <div id="analystGdeltOutput"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Institutional Footer -->
+  <footer class="site-footer">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap;">
+      <div style="display:flex; align-items:center; gap:18px; flex-wrap:wrap;">
+        <img src="./assets/logos/healthturkiye-logo.png" alt="HealthTürkiye" style="height:36px;" />
+        <div class="logo-ushas-pill"><img src="./assets/logos/ushas-logo.png" alt="USHAŞ" style="height:24px;" /></div>
+      </div>
+      <div style="max-width:560px; font-size:12.5px;">
+        <strong>HealthTürkiye Global Intelligence Module</strong> · Republic of Türkiye Ministry of Health &amp; USHAŞ · Baseline: Dec 15, 2026.<br/>
+        Embed inside <strong>healthturkiye.gov.tr</strong> using <code>?embed=true&amp;lang=en</code>. Procedure ranges are indicative planning benchmarks; verify facilities live via SHGM, HealthTürkiye, TÜSKA &amp; JCI.
+      </div>
+    </div>
+  </footer>
+
+  <!-- 4-Tab Country Working Dossier Drawer -->
+  <div class="overlay-backdrop" id="dossierBackdrop" role="dialog" aria-modal="true">
+    <div class="drawer">
+      <div class="drawer-head">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px;">
+          <div>
+            <div id="dossierBadges" style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:6px;"></div>
+            <h2 id="dossierTitle" class="serif" style="margin:0; font-size:32px; font-weight:400;">Country</h2>
+            <div id="dossierSub" style="font-size:13px; color:rgba(255,255,255,0.74);"></div>
+          </div>
+          <button class="btn-pill btn-ruby" id="closeDossierBtn" type="button" style="padding:7px 14px; font-size:12.5px;">Close ✕</button>
+        </div>
+        <div style="display:flex; gap:6px; margin-top:16px; overflow-x:auto;">
+          <button class="nav-btn active" data-dtab="audit" type="button" style="border-radius:6px 6px 0 0;">1. Score Audit</button>
+          <button class="nav-btn" data-dtab="costs" type="button" style="border-radius:6px 6px 0 0;">2. Flights &amp; Costs</button>
+          <button class="nav-btn" data-dtab="channels" type="button" style="border-radius:6px 6px 0 0;">3. Official Channels</button>
+          <button class="nav-btn" data-dtab="playbook" type="button" style="border-radius:6px 6px 0 0;">4. Playbook</button>
+        </div>
+      </div>
+      <div class="drawer-body" id="dossierBody"></div>
+    </div>
+  </div>
+
+  <!-- 90-Second Verification & Patient Rights Modal -->
+  <div class="modal-backdrop" id="verifyBackdrop" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div style="background:var(--navy-900); color:#FFFFFF; padding:22px 26px; border-bottom:3px solid var(--ruby); display:flex; justify-content:space-between; align-items:center;">
+        <h2 id="tVerifyModalTitle" class="serif" style="margin:0; font-size:28px; font-weight:400;">Verify Any Turkish Hospital or Agency in 90 Seconds</h2>
+        <button class="btn-pill btn-glass" id="closeVerifyBtn" type="button" style="padding:6px 14px; font-size:12.5px;">Close ✕</button>
+      </div>
+      <div style="padding:24px 26px; overflow-y:auto;" id="verifyModalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toastEl" role="status"></div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+{
+  "dir": "ltr",
+  "langName": "Türkçe",
+  "defaultCountry": "DEU",
+  "govBar": "T.C. Sağlık Bakanlığı · HealthTürkiye & USHAŞ Resmî Sağlık Turizmi İstihbarat Modülü",
+  "nav": {
+    "explore": "Seyahatinizi Planlayın",
+    "safety": "Doğrulama & Uyarılar",
+    "news": "Canlı Haber Akışı",
+    "analyst": "Strateji & Endeks",
+    "verifyCta": "Tesis Doğrula"
+  },
+  "hero": {
+    "eyebrow": "Sağlığın Kalbi · Doğrulanmış Sağlık Turizmi Rehberi",
+    "title": "Türkiye'de Güvenli Sağlık Hizmeti: Açık Veri ve Mevzuat Güvencesiyle.",
+    "lead": "15 öncelikli ülkeden İstanbul ve Ankara'ya direkt uçuşları keşfedin, uçuş ve konaklama dahil gerçek maliyetleri hesaplayın, aktif dolandırıcılık uyarılarını görün ve yetkili hastaneleri 60 saniyede doğrulayın.",
+    "ctaPrimary": "Haritada Ülkenizi Seçin",
+    "ctaSecondary": "Aktif Uyarıları ve Gerçekleri Görün",
+    "statYieldLabel": "2026 İlk Yarı Kişi Başı Gelir",
+    "statYieldSub": "Yüksek katma değerli klinik geçiş (2024: ~2.007$ → 2026 H1: 2.600$)",
+    "statJciLabel": "Canlı JCI Akredite Kurum",
+    "statJciSub": "8 Aralık 2026 canlı kayıt + 31 Aralık 2026 zorunlu TÜSKA eşiği",
+    "statSupportLabel": "7/24 Çok Dilli Destek",
+    "statSupportSub": "6 dilde resmî HealthTürkiye Uluslararası Hasta Destek Hattı"
+  },
+  "map": {
+    "eyebrow": "İnteraktif Koridor Haritası",
+    "title": "Hangi Ülkeden Seyahat Ediyorsunuz?",
+    "subtitle": "Haritada bir çıkış merkezi seçerek İstanbul ve Ankara direkt uçuş sürelerini, vize kurallarını ve ülkenize özel maliyet karşılaştırmasını anında görün.",
+    "flightTime": "İstanbul Direkt Uçuş",
+    "ankaraDirect": "Ankara (ESB) Direkt Uçuş",
+    "visaRule": "Giriş ve Vize Kuralı",
+    "scoreBadge": "Koridor Güç Puanı",
+    "btnCalc": "Bu Ülkeden Maliyet Hesapla ↓",
+    "btnDossier": "Detaylı Ülke Dosyası →"
+  },
+  "calc": {
+    "eyebrow": "Gerçekçi Seyahat + Tedavi Maliyet Hesaplayıcı",
+    "title": "Uçuş ve Otel Dahil Net Maliyetleri Karşılaştırın",
+    "subtitle": "Klinik reklamlarının aksine gidiş-dönüş uçak bileti ve taburcu sonrası konaklama payını Türkiye paketine ekliyoruz; yerel fiyatın daha ucuz olduğu veya verinin sınırlı olduğu pazarları açıkça gösteriyoruz.",
+    "countryLabel": "Kaynak Ülke",
+    "procLabel": "Klinik İşlem Seçin",
+    "thyLabel": "THY %10 Resmî HealthTürkiye İndirimini Uygula",
+    "thySub": "HealthTürkiye portalı üzerinden sözleşmeli resmî kurumlarca kaydedilen hastalar için geçerlidir",
+    "homeLabel": "Ülke İçi Özel Tedavi Aralığı",
+    "trLabel": "Türkiye Her Şey Dahil (İşlem + Uçuş + Konaklama)",
+    "savingsPos": "Türkiye'de Tahmini Net Tasarruf",
+    "savingsNeg": "Negatif Arbitraj (Yerel / Rakip Daha Ekonomik)",
+    "savingsEven": "Ulaşım ve Konaklama Sonrası Başa Baş",
+    "disclaimerBtn": "Fiyat Kaynakları, Onkoloji Notu ve Yasal Uyarı"
+  },
+  "game": {
+    "eyebrow": "İnteraktif 60 Saniyelik Güvenlik Testi",
+    "title": "Sahte Klinik Teklifindeki 3 Kırmızı Bayrağı Yakalayabilir misiniz?",
+    "subtitle": "Sosyal medya reklamlarına veya WhatsApp mesajlarına güvenmeden önce, aşağıdaki örnek mesajdaki 3 şüpheli ifadeye tıklayın ve Türk mevzuatının ne dediğini görün.",
+    "progress": "Bulunan Kırmızı Bayrak",
+    "complete": "3 kırmızı bayrağın tamamını yakaladınız! Ödeme öncesi her zaman SHGM, HealthTürkiye ve TÜSKA/JCI kayıtlarını kontrol edin.",
+    "msgSender": "Doğrulanmamış WhatsApp Aracısı · \"İstanbul VIP Estetik & Saç\"",
+    "lines": [
+      {
+        "id": "l1",
+        "text": "\"Bugün rezervasyon yapın, 5.000 greft saç ekimi + 5 yıldızlı otel her şey dahil sadece 890 €!\"",
+        "isScam": true,
+        "explain": "1. Kırmızı Bayrak (Gerçek Dışı Fiyat): 3.000+ greft için 1.000–1.200 € altı teklifler, genellikle Yetki Belgesi olmayan merdiven altı teknisyen merkezlerinin en belirgin işaretidir."
+      },
+      {
+        "id": "l2",
+        "text": "\"Şehrinizden İstanbul'a 4 saatin altında direkt uçuşlar mevcut.\"",
+        "isScam": false,
+        "explain": "Doğru bilgi: İstanbul Havalimanı (IST) ve Sabiha Gökçen (SAW), Avrupa, Orta Doğu ve Avrasya'dan yoğun direkt uçuş ağına sahiptir."
+      },
+      {
+        "id": "l3",
+        "text": "\"Maliyeti dert etmeyin — İngiltere GHIC / Almanya GKV sigortanız dönüşte %100 geri öder!\"",
+        "isScam": true,
+        "explain": "2. Kırmızı Bayrak (Sahte Sigorta Vaadi): Türkiye AB 2011/24/EU Yönergesi ve GHIC/S2 dışındadır. Planlı estetik veya diş tedavileri kamu sigortalarınca rutin olarak karşılanmaz."
+      },
+      {
+        "id": "l4",
+        "text": "\"Hemen kişisel hesabıma nakit kapora gönderin — önceden doktor veya hastane adına gerek yok.\"",
+        "isScam": true,
+        "explain": "3. Kırmızı Bayrak (Kayıtsız Aracı Kaporası): Yetkisiz kişilere nakit göndermeyin. 32882 sayılı Yönetmelik gereği yasal hastane (SHGM), yetkili aracı (HealthTürkiye) ve hekim bilgisi önceden doğrulanmalıdır."
+      }
+    ]
+  },
+  "safety": {
+    "eyebrow": "Doğrulama, Hasta Hakları & Dezenformasyonla Mücadele",
+    "title": "Aktif Uyarılar ve Resmî Mevzuat Gerçekleri",
+    "subtitle": "Aktif aracı dolandırıcılıklarını ve internette dolaşan yanlış iddiaları şeffaf biçimde yayımlıyoruz; böylece ziyaretçiler yetkili Türk hastanelerini kayıtsız yapılardan kolayca ayırt edebilir.",
+    "alertsTitle": "Aktif Dezenformasyon ve Dolandırıcılık Uyarıları",
+    "firewallTitle": "Etik Taahhüdümüz: Gerçek Hasta Şikâyetleri Asla 'Dezenformasyon' Sayılmaz",
+    "firewallBody": "Yetkili veya yetkisiz bir merkezde yaşanan gerçek tıbbi zarar veya kayıt ihlali şikâyetleri 24 saat içinde Sağlık Bakanlığı denetim birimlerine iletilir. Yalnızca kayıtsız dolandırıcılık, genelleştirici karalama ve mevzuata açıkça aykırı yalan iddialar dezenformasyon olarak işaretlenir.",
+    "mythTitle": "Yanlış İddia ve Resmî Mevzuat Gerçeği (İncelemek İçin Tıklayın)",
+    "mythLabel": "Dolaşımdaki İddia / Söylenti",
+    "lawLabel": "Doğrulanmış Resmî Mevzuat (15 Aralık 2026)",
+    "copyBtn": "Doğrulamayı Kopyala"
+  },
+  "news": {
+    "eyebrow": "Otomatik Çok Kaynaklı Medya Akışı",
+    "title": "Canlı Türkiye ve Uluslararası Sağlık Turizmi Haber Merkezi",
+    "subtitle": "GitHub Actions arka plan servisi ile her 3 saatte bir Anadolu Ajansı, resmî duyurular, GOV.UK FCDO, BBC, Tagesschau ve uluslararası sağlık basınından otomatik güncellenir.",
+    "laneAll": "Tüm Kaynaklar",
+    "laneTr": "Türkiye & Resmî Gelişmeler",
+    "laneIntl": "Uluslararası Basın Takibi",
+    "readMore": "Kaynağa Git ↗"
+  },
+  "analyst": {
+    "eyebrow": "USHAŞ, Hastaneler ve Politika Analistleri İçin",
+    "title": "Rakamlar Ne Anlama Geliyor? 15 Ülkelik Koridor Endeksi",
+    "subtitle": "Dünya Bankası, Eurostat, NHS ve Bakanlık açık verileriyle hesaplanan 0–100 şeffaf puanlama sistemi — her sütunun neyi ölçtüğü yalın dille açıklanmıştır.",
+    "pillarATitle": "%40 · Hastalar Neden Seyahat Ediyor?",
+    "pillarADesc": "Klinik talep gücünü ölçer: bekleme listeleri, kişi başı sağlık harcaması, 65+ yaş oranı, cepten harcama (OOP) ve diyabet/kronik yük.",
+    "pillarBTitle": "%35 · Maliyet Avantajı & Ulaşım Kolaylığı",
+    "pillarBDesc": "Uçuş ve otel sonrası net fiyat avantajını, İstanbul/Ankara direkt uçuş sıklığını ve vizesiz giriş kolaylığını ölçer.",
+    "pillarCTitle": "%25 · Anlaşmalar, Ödeme & Teşvik Hazırlığı",
+    "pillarCDesc": "Aktif ikili Sağlık MoU'larını, devlet sevk kurullarını, banka kartı altyapısını ve 10962 sayılı Karar EK-53 (%70) desteğini ölçer.",
+    "oppTitle": "Çift Yönlü Fırsatlar & 10962 Sayılı Karar (EK-53)",
+    "inboundBtn": "Gelen Hasta (Inbound → Türkiye)",
+    "outboundBtn": "Yurt Dışı Açılım (Outbound → Hedef Pazarlar)",
+    "radarTitle": "Analist 5 Dilli Canlı GDELT Tarama Masası"
+  },
+  "verifyModal": {
+    "title": "Herhangi Bir Türk Hastanesini veya Aracı Kuruluşu 90 Saniyede Doğrulayın",
+    "step1": "1. Tesis Yetki Belgesi Kontrolü (SHGM)",
+    "step2": "2. Yetkili Aracı Kuruluş Kontrolü (HealthTürkiye)",
+    "step3": "3. Akreditasyon Kontrolü (TÜSKA / Canlı JCI)"
+  }
+}

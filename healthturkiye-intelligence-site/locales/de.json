@@ -1,0 +1,128 @@
+{
+  "dir": "ltr",
+  "langName": "Deutsch",
+  "defaultCountry": "DEU",
+  "govBar": "Gesundheitsministerium der Republik Türkiye · Offizielles HealthTürkiye Intelligenz-Portal",
+  "nav": {
+    "explore": "Reise planen",
+    "safety": "Faktencheck & Warnungen",
+    "news": "Live-Newsroom",
+    "analyst": "Strategie & Index",
+    "verifyCta": "Klinik prüfen"
+  },
+  "hero": {
+    "eyebrow": "Heart of Health · Geprüfter Patienten-Leitfaden",
+    "title": "Spitzenmedizin in der Türkei — Transparent, Geprüft & Rechtssicher.",
+    "lead": "Prüfen Sie Direktflüge aus Ihrer Stadt, berechnen Sie ehrliche Gesamtkosten inklusive Flug und Hotel, entdecken Sie aktive Betrugswarnungen und prüfen Sie jede Kliniklizenz in 60 Sekunden.",
+    "ctaPrimary": "Land auf der Karte wählen",
+    "ctaSecondary": "Aktive Warnungen ansehen",
+    "statYieldLabel": "H1 2026 Ø Wertschöpfung",
+    "statYieldSub": "Fokus auf komplexe Spitzenmedizin (2.007 $ in 2024 → 2.600 $ in H1 2026)",
+    "statJciLabel": "JCI-akkreditierte Zentren",
+    "statJciSub": "Live-Registerprüfung (8. Dez. 2026) + Pflicht-TÜSKA-Frist 31. Dez. 2026",
+    "statSupportLabel": "24/7 Patienten-Hotline",
+    "statSupportSub": "Offizieller HealthTürkiye-Support in 6 Sprachen inkl. Deutsch"
+  },
+  "map": {
+    "eyebrow": "Interaktiver Korridor-Explorer",
+    "title": "Von wo aus reisen Sie an?",
+    "subtitle": "Klicken Sie auf ein Abflugland auf der Karte, um Nonstop-Flüge nach Istanbul & Ankara, Visaregeln und realistische Gesamtkosten zu sehen.",
+    "flightTime": "Nonstop-Flug nach Istanbul",
+    "ankaraDirect": "Direktflug nach Ankara (ESB)",
+    "visaRule": "Einreise & Visaregel",
+    "scoreBadge": "Korridor-Stärke",
+    "btnCalc": "Kosten für dieses Land berechnen ↓",
+    "btnDossier": "Vollständiges Länderdossier →"
+  },
+  "calc": {
+    "eyebrow": "Ehrlicher Reise- & Behandlungskosten-Rechner",
+    "title": "Reale Gesamtkosten — Inklusive Flug & Hotelaufenthalt",
+    "subtitle": "Anders als reine Werbepreise addieren wir Hin- und Rückflüge sowie Hotelpuffer zur Behandlung und weisen Datenlücken sowie negative Preisdifferenzen offen aus.",
+    "countryLabel": "Herkunftsland",
+    "procLabel": "Behandlung auswählen",
+    "thyLabel": "THY 10% offizieller HealthTürkiye-Rabatt",
+    "thySub": "Für Patienten, die über vertraglich gebundene offizielle Stellen bei HealthTürkiye registriert sind",
+    "homeLabel": "Privater Selbstzahler-Bereich im Heimatland",
+    "trLabel": "Türkei Gesamt (Eingriff + Flüge + Hotel)",
+    "savingsPos": "Geschätzte Netto-Ersparnis in der Türkei",
+    "savingsNeg": "Keine Ersparnis (Heimatland / Wettbewerb günstiger)",
+    "savingsEven": "Nahezu kostengleich nach Flug & Hotel",
+    "disclaimerBtn": "Preisquellen, Onkologie-Hinweis & Rechtlicher Haftungsausschluss"
+  },
+  "game": {
+    "eyebrow": "Interaktiver 60-Sekunden-Sicherheitscheck",
+    "title": "Erkennen Sie die 3 Warnsignale in einem unseriösen Klinikangebot?",
+    "subtitle": "Tippen Sie auf die 3 verdächtigen Aussagen in dieser realistischen WhatsApp-Nachricht, um zu erfahren, was türkisches Recht wirklich vorschreibt.",
+    "progress": "Erkannte Warnsignale",
+    "complete": "Alle 3 Warnsignale erkannt! Prüfen Sie Kliniken immer direkt über SHGM, HealthTürkiye und TÜSKA/JCI.",
+    "msgSender": "Ungeprüfter WhatsApp-Vermittler · \"Istanbul VIP Dental & Hair\"",
+    "lines": [
+      {
+        "id": "l1",
+        "text": "\"Heute buchen: 5.000 Grafts Haartransplantation + 5-Sterne-Hotel alles inklusive für nur 890 €!\"",
+        "isScam": true,
+        "explain": "Warnsignal #1 (Unrealistischer Preis): Angebote unter 1.000–1.200 € für 3.000+ Grafts deuten stark auf nicht lizenzierte Techniker-Kliniken ohne Yetki Belgesi hin."
+      },
+      {
+        "id": "l2",
+        "text": "\"Direktflüge aus Deutschland, Österreich und der Schweiz erreichen Istanbul in rund 3 Stunden.\"",
+        "isScam": false,
+        "explain": "Korrekt: Zwischen DACH-Flughäfen und Istanbul/Ankara bestehen tägliche Nonstop-Verbindungen."
+      },
+      {
+        "id": "l3",
+        "text": "\"Keine Sorge — Ihre deutsche GKV oder britische GHIC erstattet die geplante OP danach zu 100%!\"",
+        "isScam": true,
+        "explain": "Warnsignal #2 (Falsches Kassenversprechen): Die Türkei liegt außerhalb der EU-Richtlinie 2011/24/EU. Die gesetzliche GKV (§13 Abs. 4 SGB V) zahlt nicht für geplante Behandlungen in der Türkei (T/A 11 nur für Notfälle ≤24h)."
+      },
+      {
+        "id": "l4",
+        "text": "\"Überweisen Sie heute bar eine Anzahlung an mein Privatkonto — Arzt- oder Klinikname folgen später.\"",
+        "isScam": true,
+        "explain": "Warnsignal #3 (Unregistrierte Anzahlung): Senden Sie niemals Geld an anonyme Vermittler. Prüfen Sie vorab Klinik (SHGM), Agentur (HealthTürkiye) und den namentlich genannten Facharzt."
+      }
+    ]
+  },
+  "safety": {
+    "eyebrow": "Faktencheck, Patientenschutz & Betrugsabwehr",
+    "title": "Aktive Warnungen & Geprüftes Türkisches Gesundheitsrecht",
+    "subtitle": "Wir veröffentlichen aktive Betrugsmaschen und widerlegen Falschmeldungen mit direkten Links zu staatlichen Registern — für volle Transparenz vor Ihrer Reise.",
+    "alertsTitle": "Aktive Desinformations- & Betrugswarnungen",
+    "firewallTitle": "Ethischer Grundsatz: Echte Patientenbeschwerden sind niemals 'Desinformation'",
+    "firewallBody": "Plausible Beschwerden über Behandlungsfehler oder zurückgehaltene Akten werden innerhalb von 24 Stunden an die Aufsichtsbehörde des Gesundheitsministeriums weitergeleitet — niemals als Fake News abgetan.",
+    "mythTitle": "Mythos vs. Geprüftes Türkisches Recht (Zum Aufklappen klicken)",
+    "mythLabel": "Verbreitete Behauptung / Gerücht",
+    "lawLabel": "Geprüfte Rechtslage (15. Dez. 2026)",
+    "copyBtn": "Faktencheck kopieren"
+  },
+  "news": {
+    "eyebrow": "Automatisierter Multi-Quellen-Feed",
+    "title": "Live-Newsroom: Türkische & Internationale Gesundheitspresse",
+    "subtitle": "Alle 3 Stunden automatisch aktualisiert über offizielle Quellen, Anadolu Ajansı, Tagesschau, Deutsches Ärzteblatt, GOV.UK FCDO und internationale Medien.",
+    "laneAll": "Alle Quellen",
+    "laneTr": "Türkiye & Offizielle Meldungen",
+    "laneIntl": "Internationale Presse",
+    "readMore": "Zur Quelle ↗"
+  },
+  "analyst": {
+    "eyebrow": "Für USHAŞ, Kliniken & Gesundheitspolitik",
+    "title": "Was die Zahlen bedeuten: 15-Länder-Korridor-Index",
+    "subtitle": "Transparenter 0–100-Index aus offenen Weltbank-, Eurostat-, NHS- und Ministeriumsdaten — klar erklärt ohne Blackbox-Formeln.",
+    "pillarATitle": "40% · Warum Patienten reisen",
+    "pillarADesc": "Misst klinischen Bedarf: Wartezeiten, Gesundheitsausgaben pro Kopf, Alterung (65+), Eigenanteil (OOP) und chronische Krankheitslast.",
+    "pillarBTitle": "35% · Preisvorteil & Erreichbarkeit",
+    "pillarBDesc": "Misst reale Netto-Ersparnis nach Flug/Hotel, Nonstop-Verbindungen nach IST/SAW/ESB und visafreie Einreise (Personalausweis).",
+    "pillarCTitle": "25% · Abkommen & Zahlungsbereitschaft",
+    "pillarCDesc": "Misst bilaterale Gesundheits-MoUs, staatliche Überweisungsstellen, funktionierende Zahlungswege und Dekret Nr. 10962 EK-53.",
+    "oppTitle": "Zweiseitige Strategien & Dekret Nr. 10962 (EK-53)",
+    "inboundBtn": "Inbound: Patienten → Türkei",
+    "outboundBtn": "Outbound: Türkische Anbieter → Ausland",
+    "radarTitle": "Analysten 5-Sprachen-GDELT-Scanner"
+  },
+  "verifyModal": {
+    "title": "Jede türkische Klinik oder Agentur in 90 Sekunden prüfen",
+    "step1": "1. Kliniklizenz prüfen (SHGM Yetki Belgesi)",
+    "step2": "2. Vermittler-Lizenz prüfen (HealthTürkiye)",
+    "step3": "3. Akkreditierung prüfen (TÜSKA / Live-JCI)"
+  }
+}
