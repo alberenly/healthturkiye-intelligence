@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T18:28:57Z",
+  "generatedAt": "2026-12-17T21:29:20Z",
   "liveSynced": true,
   "activeAlerts": [
     {
@@ -101,7 +101,7 @@
     },
     "FA": {
       "articleCount": 0,
-      "status": "baseline",
+      "status": "calm",
       "latestArticles": []
     }
   }
