@@ -1,61 +1,331 @@
 {
-  "generatedAt": "2026-12-17T07:00:00Z",
-  "liveSynced": false,
-  "note": "Starter institutional headlines verified from the Dec 15, 2026 report. Click 'Run workflow' in GitHub Actions to populate live RSS streams automatically every 3 hours.",
+  "generatedAt": "2026-12-17T08:38:48Z",
+  "liveSynced": true,
+  "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
     {
-      "title": "Mandatory TÜSKA Accreditation & MoH Certification Cutoff Takes Effect December 31, 2026",
-      "source": "T.C. Sağlık Bakanlığı / TÜSKA",
-      "url": "https://tuska.tuseb.gov.tr/en/accredited-organizations",
-      "published": "2026-12-15",
-      "lang": "EN",
-      "lane": "turkiye",
-      "summary": "All authorized hospitals, medical centers, laboratories, and dialysis centers must obtain ISQua-accredited TÜSKA accreditation; outpatient/dental clinics must pass 32-criterion MoH certification (≥80%)."
-    },
-    {
-      "title": "10962 Sayılı Hizmet İhracatı Kararı ile 20 Hedef Ülkede %70 Destek Dönemi",
-      "source": "T.C. Ticaret Bakanlığı (UHTGM)",
-      "url": "https://uhtgm.ticaret.gov.tr/duyurular/10962-sayili-hizmet-ihracatinin-tanimlanmasi-siniflandirilmasi-ve-hizmet-sektorlerinin-desteklenmesi-hakkinda-karar-yayimlanarak-yururluge-girdi",
-      "published": "2026-12-15",
+      "title": "Sağlık Bakanı Memişoğlu'ndan \"organ bağışı\" paylaşımı",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/saglik-bakani-memisoglundan-organ-bagisi-paylasimi/3918820",
+      "published": "Sun, 26 Apr 2026 22:33:04",
       "lang": "TR",
       "lane": "turkiye",
-      "summary": "EK-53 listesinde yer alan 20 hedef ülkede yurt dışı birim, istihdam ve tanıtım destekleri %70 oranında uygulanıyor; DYS başvuruları için Yetki Belgesi ve HİB üyeliği zorunlu."
+      "summary": "Sağlık Bakanı Kemal Memişoğlu, organ bağışı süreçlerinin dijitalleştiği günden bugüne 105 bin vatandaşın dijital vasiyetini oluşturarak bu iyilik hareketine katıldığını bildirdi."
     },
     {
-      "title": "Independent JCI Live Directory Audit Confirms 43 Accredited Organizations in Türkiye",
-      "source": "Joint Commission International (Live Directory)",
-      "url": "https://www.jointcommissioninternational.org/who-we-are/accredited-organizations/",
-      "published": "2026-12-08",
+      "title": "Dünya Sağlık Örgütüne göre, 2024'te sıtma nedeniyle 610 bin kişi hayatını kaybetti",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/dunya-saglik-orgutune-gore-2024te-sitma-nedeniyle-610-bin-kisi-hayatini-kaybetti/3917578",
+      "published": "Sat, 25 Apr 2026 11:11:09",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Dünya Sağlık Örgütü (DSÖ) verilerine göre, 2024'te dünya genelinde 282 milyon sıtma vakası görülürken, hastalık nedeniyle 610 bin kişi hayatını kaybetti."
+    },
+    {
+      "title": "Sağlık Bakanı Memişoğlu'ndan İran'a gönderilen tıbbi malzeme yardımına ilişkin paylaşım",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/saglik-bakani-memisoglundan-irana-gonderilen-tibbi-malzeme-yardimina-iliskin-paylasim/3914998",
+      "published": "Wed, 22 Apr 2026 19:05:28",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
+    },
+    {
+      "title": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu - www.turizmdays.com",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzN2SXBBS21RWXNKWlVob0pXcjdiTEdVUENOd245bmVhNUJmYVp6LWluRmM1aGJBbkZQU04tNmVfdmZmaTBCYXBWSk00S01QVlhqS1piQjMyMkpkYVRIcU5jMGhuRkVnUG5XN1VuLTVQQWpDb3NmNHRPaXZDeUlEQzJDNmt0dw?oc=5",
+      "published": "Tue, 15 Dec 2026 23:13:17",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu &nbsp;&nbsp; www.turizmdays.com"
+    },
+    {
+      "title": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı - Akdeniz Gerçek",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFRWRVFjT2JPZHNFeTJjeWtiZ3BCbzRIdTcxVlFmNGRSb1BNS2RfTzdOaWl5MjZKSUNtN1lsbkRpaXVJYUFXT2xsUzdZT0REZ0p1MndFX3N3RzZoNzBXME5pUG1PcnhhcVc4M3ROMlNwTHdGRGZlVjBLalVjdVkzcVMyUTJVMl8zRHlMVEZFdnp3VHhMV0lJbzJiX0o2cWtHeVFHSEI4UXpaOE5RYkg2amhHS0hfNTJ3cExUd0lQc2xOdlVEakdBWQ?oc=5",
+      "published": "Sun, 13 Dec 2026 08:27:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı &nbsp;&nbsp; Akdeniz Gerçek"
+    },
+    {
+      "title": "Kemer Devlet Hastanesi uluslararası sağlık turizmine açılıyor - Kemer Gözcü Gazetesi",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdi15MkFDVThROFhUV1FtRVEwdTNfcVFOVmNHMkhIT1JWS1FQdjF6QUNwWFJpT3VINFF6TzdHZnJoN2MwS1IzS2tBaDVKT21YdW42VG5zdVJCY3VpNm9Jblc2eGtPMkdvV0dNTDgtZlU1Y0sxc1lmMms1V3c3Y3NiTGN4aHZCaEFvRTk0WFM0VUdRQ3JQNkd3cHlDWU56aWppb1FiWUFEbWc?oc=5",
+      "published": "Mon, 14 Dec 2026 01:08:12",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Kemer Devlet Hastanesi uluslararası sağlık turizmine açılıyor &nbsp;&nbsp; Kemer Gözcü Gazetesi"
+    },
+    {
+      "title": "Kemer, sağlık turizminde uluslararası adım attı - MİA Haber",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ25PLWF3X2N5VXVGcm5vSVMtVU1LUElHV3hWS2xXeDUxREVqeU9vYnV4bkJIRllQTFZzbUI4ZjFOZjI0eXEwcEhINUplRC1MRWhCejg2Q3lhV1NRM2NDcENSWnBfR1MtdWx6NEtQdDM1YTh3cFV1TkhTM0RzWWxkNGc2a0UyaW5mOFlv?oc=5",
+      "published": "Sun, 13 Dec 2026 13:00:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Kemer, sağlık turizminde uluslararası adım attı &nbsp;&nbsp; MİA Haber"
+    },
+    {
+      "title": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı - Kocaeli Ticaret Odası",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXM4c044MHJqemo0NWVXY2M5WFFFQmdzX1FaQUFqVmdzZW0xdzFNQ1NneFZ6VmJ2dXRDYk51Z2tla1Y3TmVnSjJpdFFsTlJHODZ1dmtGTzlvNmRMRXd3bkZIVko3ZEhyX1dNeGR6UzNwYml6QXYtaXM3Ry1aeEdWSmFBVEVlRFlQYmtlemxfc2dMd0trc0xBbThEOG91Q2VDR0QyQmt3?oc=5",
+      "published": "Wed, 09 Dec 2026 11:08:50",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı &nbsp;&nbsp; Kocaeli Ticaret Odası"
+    },
+    {
+      "title": "Ali Gümüşhan’dan Afyonkarahisar turizmi için önemli mesajlar! - Gazete3",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenpVR3hjd3JUcjk2bG4xenlTMXlLTG9RcVlzMktiR0YtQmZwMDNSdm1ndHo4am82WUEzRGxFNHdZc1ZCbE9fWC1ZTDlSUVZGT3RCX0JrS1JFLWFMQk80cHN2c0V4MVNETEh0TjNYcFkzalVRNkFHTzJkR2tnU0dLejJVUzY5ajRldjJ0WDFXYmhZVFhnVnNMRGozaXA5cGV4TkEyaHQtem12YkVTY2I2SVFic2JvRVh2ODNhU0duUWFTakZKVzhEcjNPM3pSUlpIVDFmTFBoZ2lWdw?oc=5",
+      "published": "Wed, 16 Dec 2026 07:13:04",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Ali Gümüşhan’dan Afyonkarahisar turizmi için önemli mesajlar! &nbsp;&nbsp; Gazete3"
+    },
+    {
+      "title": "Mansour Bahrami Saç Ekimi İçin Türkiye’de - Akdeniz Gazetesi",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93bDRoQk94SkdaaXBfTjdtY3NTSzg4ZmJpTnlPb3JpRzdOZjlnYjFHYmNzRXlJZm9CWVNXdU1PY3J2OHB5dVY0S2JLQkpUWHM2WUUyQXJYVURUU21MNkdFaEJlR2JKbjQzR1B6UlRtX3FzMFg2TjNfOVRqazc?oc=5",
+      "published": "Fri, 11 Dec 2026 02:30:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Mansour Bahrami Saç Ekimi İçin Türkiye’de &nbsp;&nbsp; Akdeniz Gazetesi"
+    },
+    {
+      "title": "Spoint Construction, sağlık ve turizmde 67 projeye imza attı - Ekonomim",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjYwejVERUVSQjEtNUowTmV1Nlh4WlZKMW40V1pkb05lLVdyWXl3ZmxiTXYtOWdhVzJpWFB2U3J4ZW1UUm4xUXhkak95cVl6eDVoUU45RmJYdWwtcXUwYmRHdjJ2X0JDeV84WmtYSnczTHdlVWN5WllzUDNLTEpRaHRod2s1OWlnTFdpRy1MNDJXbFBHYlU0aFd0eEt1YlpldEFoMUxQcDAxQTQ?oc=5",
+      "published": "Thu, 10 Dec 2026 09:45:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Spoint Construction, sağlık ve turizmde 67 projeye imza attı &nbsp;&nbsp; Ekonomim"
+    },
+    {
+      "title": "Ecuador",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/ecuador",
+      "published": "2026-12-16T16:47:27+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Verified live count includes 38 hospitals (33 Hospital Program + 5 Academic Medical Center Hospital Program), 3 ambulatory centers, 1 laboratory, and 1 telehealth certification."
+      "summary": "Updated information about the state of emergency ('Warnings and insurance' page)."
     },
     {
-      "title": "UK FCDO Health Travel Advice for Türkiye Links Directly to Official HealthTürkiye Portal",
-      "source": "GOV.UK Foreign, Commonwealth & Development Office",
-      "url": "https://www.gov.uk/foreign-travel-advice/turkey/health",
-      "published": "2026-12-15",
+      "title": "Panama",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/panama",
+      "published": "2026-12-16T16:19:55+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Official UK guidance advises patients traveling to Türkiye to verify facility authorization via HealthTürkiye and confirms GHIC/S2 schemes do not cover planned elective treatment."
+      "summary": "Removal of information about an earthquake in Panama ('Warnings and insurance' page)."
     },
     {
-      "title": "Auswärtiges Amt & EU-Patienten: Gesetzliche GKV übernimmt keine geplanten Behandlungen außerhalb der EU",
-      "source": "EU-Patienten.de / Auswärtiges Amt",
-      "url": "https://www.eu-patienten.de",
-      "published": "2026-12-15",
+      "title": "South Africa",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/south-africa",
+      "published": "2026-12-16T11:10:00+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about electricity and water (‘Safety and security’ page)."
+    },
+    {
+      "title": "Lebanon",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
+      "published": "2026-12-15T15:54:55+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh, Bachoura, Mazra’a, Zekak al Blat, Jnah, Bir Hassan and areas of route 51. Addit"
+    },
+    {
+      "title": "Saudi Arabia",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+      "published": "2026-12-15T12:36:19+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about regional tensions (‘Warnings and insurance’ page)"
+    },
+    {
+      "title": "Chad",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/chad",
+      "published": "2026-12-14T16:38:42+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "FCDO now advises against all travel to within 80km of Chad’s northern border with Libya. FCDO now advises against all but essential travel to Borkou, Ennedi Ouest and Ennedi Est Provinces (‘Warnings and insurance’ page)."
+    },
+    {
+      "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
+      "published": "Sat, 30 Sep 2017 16:56:55",
       "lang": "DE",
       "lane": "international",
-      "summary": "Clarifies §13 Abs. 4 SGB V rules and notes Germany's bilateral T/A 11 agreement covers acute unplanned emergencies required within 24 hours only."
+      "summary": "Phishing-Radar: Aktuelle Warnungen &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "منصة الإحالة الطبية الموحدة ومكاتب التنسيق الرسمية للعلاج بالخارج",
-      "source": "GCC–Türkiye Bilateral Health Cooperation",
-      "url": "https://www.moh.gov.sa/en/eservices/cards/pages/treatment-requests-system.aspx",
-      "published": "2026-12-15",
+      "title": "Achtung beim Kauf: Verbraucherwarnungen zu Nahrungsergänzungsmitteln - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORktZbS1UYVIzUnBWSmJDanpDRUtORTJfLTBQbDdZdDUxcGYwclNvR09QSGxyOVc0ZnZhTnNEalB0dWVnRFN5Njc0T21LSk0zQlIzenk4bWhhOHJyWVE5Z0pmVXZIdmMxRWxiWG9wM3IwbGpadkF2MFBRbnZPbjVQNGRDX2w5a21WN3Q4cnFpaVJEd2VSQ25jZzhJRHh1UTJDOFlSMGl2Z0JtZVVYY05PaVdfekp1aDBsN3l1TUFsdG5qTWIyWWI4WG1PWk1ndG5ldG54Z0x0U3R1by0yY2xJZnZxaTlfN2x1Mk9v?oc=5",
+      "published": "Thu, 10 Dec 2026 08:00:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Achtung beim Kauf: Verbraucherwarnungen zu Nahrungsergänzungsmitteln &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzhXV0t1cUhmWExDZmhTa0prV1VuTWVpYXNJLUpYWWItajM2VjBaNFNFNmNIdEs0aHhxcHZBZndwbHZHWkQxNDBpRkxWdVBYbU8zU1piOEV3UkxiZFpPenV4S19sdjd6cGZ1OEpkdmk1dm02c1dqQ2JPRjctbHZvTXJ3SkVpQ2ROeUtPR2pzRExsbHNMQmtTMGdZVzRuWmE2ZmF4dktLcXdVbG9ocERVT09tcWp3Y19qUFBTdWY3bElMZ3ZxS2ZkX01HcFdMbXpJR2hlaE9pV2J2bzBxa1dqVjVFTQ?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
+      "published": "Tue, 14 Oct 2025 07:00:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "Komplikationen bei Behandlungen im Ausland - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtiQ2tSbEp6Q09SRHRhY0RwX0U5VkhMVVFydFZkck1MY3hyUHhxT1Jxb0R6cE9VVDFxR2lELWdEMndjRkgwbEdMMGdaeGl4VmVwUEtWbllUdnRYWHRXMm01c0dOcmtpTnQ3d3Y5SzFTc1RReUl2VWswczdnTVdwZkRHREIweHRDUHdxcllyZW1QRTg2UTVWa21BU1MtUnZpMDZKcTRaSWRnc0tVZEZ4RTZIUzFKS0lLbU5JQVo0QXZuSXVLSjhGNmpyODI?oc=5",
+      "published": "Tue, 09 Jun 2026 12:41:20",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
+      "published": "Tue, 09 Jun 2026 14:17:13",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "ارتفاع أسعار الوقود ينعش سوق الدراجات الكهربائية في مصر - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPM2s5elJEQmdvZzBJZ2FSZVV6YUpEa3ktWWhXeTJNVjlIZGtSN3ZxNnF4V3ZlV1ZNZHpma2RhMUJ3LU56bFFjYWRGeWJHc093MkpsTjI4OUdHaUstYmhlU3JtUFdZcXdGMWN3TlY5S2ljVEVwY190TW5VMl9naGRTSEdQMmJCSDFIMl82UlFiLTJZMFZGb0ZxTjE5aFdPalJKdWVENW5jV09hdVlXTUlkcWJCQk12TXdtVGdta3Zfdy1vTklMTlhDaVN4M3VBWVhUOHRvT0hERUhFREwybm5zcFhRZkRYd2xqWDFtdFRfTUR1SnN2bFZTU3VqYlBkdjB4WnA2cGlod0dQSktKNGNBazQ5c3BUZnY4RjN4UHMyaw?oc=5",
+      "published": "Wed, 16 Dec 2026 12:15:03",
       "lang": "AR",
       "lane": "international",
-      "summary": "Official state referral pathways for Gulf patients require verified Ministry of Health channels and licensed HealthTürkiye facilities rather than unverified social-media brokers."
+      "summary": "ارتفاع أسعار الوقود ينعش سوق الدراجات الكهربائية في مصر &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "10 أرقام اقتصادية مهمة في 2026.. تعرف عليها - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNTVFDWVVkZ3Z5d0p6TTBTbXp3Z2pHdlVQTEFYRlM3bDZtelhWajFLMjdUNV84cTJXQXVQeDRUUC1XUkJWUXJnMVI4Qi0wYl9TTVRGMUNUNTBad3h4NzZyNUJYQ3o1ZVB5c2J3U0p6bnJndFlDMFQtd285TEVaVWxXMUVvdUFlcF9uZ2JqaURDMjhtbVd1bVNfclZvWlVldHRmZkVJWWdOWGRSQzNyZ1VyVFl0SEI0NHZ0UDRYRk8wT2JUdFJHWTNrT1VBT2VHM1JBX0xFd256dG81S2xWNUlLWWxKSXIyRWRNTzZndmtJMGM2U1l4ZnFTOGFIZXByZHVEYzZ1eWFqS3R5T0E1QTdYbnBnbGFEUEdSWG9ZVVA0SDl1Y0c3LS1BRG81emNSeUVpQ2pUUUF0YlE3STktWGxSQ2dwVWxDT2RkTDQzNA?oc=5",
+      "published": "Wed, 16 Dec 2026 17:00:32",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "10 أرقام اقتصادية مهمة في 2026.. تعرف عليها &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "أستراليا تبيع 45% من احتياطيها من الذهب.. هل تتبعها بنوك مركزية أخرى؟ - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOZUFIXzkzU3pod0lQV0hsT3BjVFNPRi1Kb1NSeV9EdVR1RW9rLWlSV25JWlFnLVZzQ0duOWNQdThPUXczUWk2SnNTQVRQSi1YUFowQlkxeWJvNjFMMVA3eDlETDhVSXJHaTRNaG9zU2dZTUozR1M3MVY4X0FBYVlscjJEeC1lZ1FmTi1lLTNoYktwT1Z1MWg3OXBZNnZJVGk0RkhZOUV2UE9mRm0yeE1QLXNReEt1MTJhbHBwREdfVWNTZlBnX2RzSVoxTzZvVW1hampRcmJqRlgxb1I3T2hmZXE1MURwNEJfSEJESnF5SWU0bTRqNU5zblVhREZrMlhNZjN4Q014c3BRR0N6N2ZaTzBJdWpVajlqOHFpYWdTalJLWHBMaGlYeEpybGhTNkY3Ykw4Ym1IVHg5Mkh4TzdrZlFOckltLVNEUl9KMUlHUXlrVTJWY0E?oc=5",
+      "published": "Wed, 16 Dec 2026 16:57:52",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "أستراليا تبيع 45% من احتياطيها من الذهب.. هل تتبعها بنوك مركزية أخرى؟ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "\"صُنع في أوروبا\".. مشروع قانون يهدد مكاسب صناعة السيارات بالمغرب وتونس - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPbTdxQ1hDRnBlSlM4em5NVF8tLTVXekw2UjBIUldVYXlac3B6aGtZRVA5bWh2akVvWlhNQmFQcGF0dDN2ZXFvVEd0YURxWVF1eW84SUdzRnpmM2xMc21GcWZ3VzZIVWVfWVVpVE9CcmgtckhRdldyUlloemFWc2FId29TMjRuSkJvRmIxTldacVliUzlBd0pySm1wbEJrZEhHMzJpSkNtZUhRR0NYN3ljd2pmOUptX0dadndYZEw2aTdEMFg0ZWM1SFEwMXpqUVJSM2NLSjA2c1lPbEVXSDdoRlpuMlNOUC15SnJDV24xTUFBYTZDemU3OG9mYmQzcFVDSmg0Nm1XVUc0cHhHUElBYl8yZkpjeFd2dTRydWNFb1NlSGprY1ZYQWUtc09zSnRINkNWVTIySnd5NGo0R2xFR2ZTU1lLX0ozM2wya0hka2RoQmc?oc=5",
+      "published": "Wed, 16 Dec 2026 22:05:30",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "\"صُنع في أوروبا\".. مشروع قانون يهدد مكاسب صناعة السيارات بالمغرب وتونس &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "الصين والبرازيل تبحثان التعاون في الذكاء الاصطناعي والمعادن النادرة - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPQTJUT3JuZ1lFLWcycHMzQk9PWGFFSWZWMjN6Tmo5Q0RCbmRTRDR5ZngtSlo2d1lYTW9OemcwV0VIcXQ2VzJNSENNWnU2QU8wYXptbnF3UlhvN2lJcWVfc2RzUTNTd0Q5ZVotNlU2RnVlQVVPV1hhWG1iWG8tYWFhVTYtYlRHcHRUMmYwanZvakhZRE1lWWoteUY0WlNkRkU5RHV3eHNjV3JQbDdTQ0NTYThEMW54N0wxY1dFbDJCM2tEY2Y1aWkyV0pKX05CSWVBcXowdWx6VWNDMlV1QzJPazdvMUc4MFR2ZzFVaU1xaE9PZ3NQQVBWYWdBT056cGVHR3N0M25SZ1VEV2xRcl9DYjc1NjFybmd4MzVXSFVzUmpRYmU2WmZGSExMQ2U5OFJhTVlwM2R6VXJRcHFSNnYzeXlqTmNZbHZ1N0trSkxrWU54UQ?oc=5",
+      "published": "Wed, 16 Dec 2026 09:49:51",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "الصين والبرازيل تبحثان التعاون في الذكاء الاصطناعي والمعادن النادرة &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "شركة أغذية أسترالية كبرى توقف التسوق الإلكتروني حتى 2027 - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcHRqbTJVMVl6Wm9sS2h5alhrbWJPOTI0QWpEYkY1V0txQnRwQ1pMVDFkOHc0blBSZ0dlSWZpem5oWWlKbmhNWlRPNnY5RXpnNWNGMnJBVzZBQ1MwaENtUWs2ellHSXVoa2tPRG40RVpleUNZRWZvRlY0a0ZKWlo5OVVuMjBhNTF6ZEVjX1g2VzFEVWxYdGFvOUUxVzhwY19HTTdtYlpNamRPR21XQ2oyR2RmeTB3YXZrNVJRd3pYQ3lRWWVwclA1aVh5ai1lTzh4SzlySVJqZGh5X01lTUNiUjNlZVNoelJDdWs3SjloczA3dkl3aEh1VEx5NktrM3pueVdycGJsUWR0U1R3YnpCazEwUXcyMER4MHdrWURkdDdHeXZVZlhXUnhLNlc3bnZsOFd1ZHdjc3l6VXJ2X3NkVU4xWEI1MXJzSEtBWEpRc1h5WmlTUHpaeUFn?oc=5",
+      "published": "Wed, 16 Dec 2026 10:41:16",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "شركة أغذية أسترالية كبرى توقف التسوق الإلكتروني حتى 2027 &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wSkdFSTZ3T0Q0UW9vRjFoTXplZlZudm51VVk4TmFIanNBdDl3cVlfeDBYRzlOcWhSVmwzVUtUMXlMUW05eS1GOUR3cGFHdkNMZ2hFeVp6UlZHMHBzNU1EWk1xdlZoZ9IBcEFVX3lxTE5vNnl0MGJlQ0xreV9KanNnbUphcUxBSlpIclk0bkVvVGNqcnZiZjJxbDRSeHdiYXNROWZIUkhLVTVtbjBHVUNRODBySFBKcnFZcV9QOE81WFIweTVDUXk5VHIyRjQtYjNLV1p1cWhYTGs?oc=5",
+      "published": "Sat, 12 Dec 2026 18:44:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Трамп заявил о достижении договоренности с Турцией по С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CMFlrVXhtZl9DaXJUX0lIZTc4azY5RmRPLUplQU92bVJkR2t0dHI4TGhtaVNKTWtzNHhYcmlPMVhSRTBoeThqNHB0OTFkNy1iSXp2LVdKOEhIa2xHSFNRY1JXZHM5X2N5WUZOSWN6amvSAXtBVV95cUxNbDBqMkZ2N1VBbFZRSVg0T1VHaUcwbnV6U3VMSDkwMDJjN3hPeWRlZnA1dHlnS3psX0tlOENOWktVT1FYWVZwNFNZUTBUeVFvTVAwY01YQlZ2Y1d5UEhycGhGS3g5empyc2p5WWdmeFBJQkVvZHVRVS1za0U?oc=5",
+      "published": "Mon, 14 Dec 2026 09:59:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Возможный покупатель российских С-400 у Турции опроверг планы закупки - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2VUljZkY4c2NVTHZGZ21wMjZlajhUTjNVamJXSUV5NUZ3RW1rWHR6bUcyVmZsRHRsc1Q2cHl6eHRqT1l3NEhYY0w1MG9NdUJ3QlRscElGNFY4dnFQTkMxcDF1dXd0MzdEWFpuMGV6TlNCN3Rua0tBMWd0MNIBe0FVX3lxTFB2VUljZkY4c2NVTHZGZ21wMjZlajhUTjNVamJXSUV5NUZ3RW1rWHR6bUcyVmZsRHRsc1Q2cHl6eHRqT1l3NEhYY0w1MG9NdUJ3QlRscElGNFY4dnFQTkMxcDF1dXd0MzdEWFpuMGV6TlNCN3Rua0tBMWd0MA?oc=5",
+      "published": "Tue, 15 Dec 2026 06:21:27",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Возможный покупатель российских С-400 у Турции опроверг планы закупки &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Трамп заявил о достижении договоренности с Турцией по С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMGoyRnY3VUFsVlFJWDRPVUdpRzBudXpTdUxIOTAwMmM3eE95ZGVmcDV0eWdLemxfS2U4Q05aS1VPUVhZVnA0U1lRMFR5UW9NUDBjTVhCVnZjV3lQSHJwaEZLeDl6anJzanlZZ2Z4UElCRW9kdVFVLXNrRdIBe0FVX3lxTE1sMGoyRnY3VUFsVlFJWDRPVUdpRzBudXpTdUxIOTAwMmM3eE95ZGVmcDV0eWdLemxfS2U4Q05aS1VPUVhZVnA0U1lRMFR5UW9NUDBjTVhCVnZjV3lQSHJwaEZLeDl6anJzanlZZ2Z4UElCRW9kdVFVLXNrRQ?oc=5",
+      "published": "Mon, 14 Dec 2026 20:20:47",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZXhEWmFmdWdKZ2o1OHV6SXk5NFRCSndrVkJEVlhUMkozUVpBN1dZVFJBMFNYTWhmdFoyUS03M25pWXRKWEY0UVd3NVRJRktQU3lKNFlCb3RhX3BabXlDa2s3eTlfOHlvR3pNZGFYck3SAXtBVV95cUxONzNRZnVzTG1jekg4OHJhNVc4WU1aVWZXclVLQnBKYzNMdHhyeGhDZGpiWFAzdjl5cUEtMXA4UE9QREcxZW9hZXVaY1ltR1FDLWVXam9nejVtdUY3TkdYZnNUdk9Ob0xSWnUwNm5FaWVvZmF2eDlFdDFJa1k?oc=5",
+      "published": "Wed, 16 Dec 2026 04:20:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Песков сообщил о контактах России и Турции по вопросу С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DNXFXMTdhcjE4bnE2MkdkX2NKNkNoNHJUMkZFOWtMeHBEWl9GcjN4Zld1MTBCTUhlelVNZ2ZwakFlMlZJOTRpaWE5UmpLTm5ya0dYNEp3TlFPZDU0bEJKSlJ2UzNwVkpVUjZzaU9pNkfSAXBBVV95cUxNQzVxVzE3YXIxOG5xNjJHZF9jSjZDaDRyVDJGRTlrTHhwRFpfRnIzeGZXdTEwQk1IZXpVTWdmcGpBZTJWSTk0aWlhOVJqS05ucmtHWDRKd05RT2Q1NGxCSkpSdlMzcFZKVVI2c2lPaTZH?oc=5",
+      "published": "Tue, 15 Dec 2026 10:14:02",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Песков сообщил о контактах России и Турции по вопросу С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "خیانت اوزجان دنیز به همسر ایرانی‌اش؟",
+      "source": "Tabnak All News (~194 posts/day)",
+      "url": "https://tabnak.ir/fa/news/4208835/%D8%AE%DB%8C%D8%A7%D9%86%D8%AA-%D8%A7%D9%88%D8%B2%D8%AC%D8%A7%D9%86-%D8%AF%D9%86%DB%8C%D8%B2-%D8%A8%D9%87-%D9%87%D9%85%D8%B3%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D8%B4",
+      "published": "Thu, 17 Dec 2026 08:00:53",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "انتشار خبری درباره خرید یک ویلای لوکس به ارزش ۳ میلیون دلار برای همسر سابق اوزجان دنیز، خواننده و بازیگر سرشناس ترکیه، به یکی از سوژه‌های داغ رسانه‌های ترکیه تبدیل شده است."
     }
   ]
 }
