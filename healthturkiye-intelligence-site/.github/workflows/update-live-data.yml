@@ -2,7 +2,6 @@ name: Update HealthTürkiye Live Intelligence Feeds
 
 on:
   schedule:
-    # Runs every 3 hours (240 runs/month — well within Cloudflare Pages 500 free builds/month)
     - cron: '0 */3 * * *'
   workflow_dispatch:
 
