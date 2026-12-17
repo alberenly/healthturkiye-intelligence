@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:30:31Z",
+  "generatedAt": "2026-12-17T18:27:40Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -49,15 +49,6 @@
       "summary": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı &nbsp;&nbsp; Akdeniz Gerçek"
     },
     {
-      "title": "İnegöl Devlet Hastanesi sağlık turizmi eğitimine katıldı - Okur Gazetesi",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTmFwcmNEZUo1NTZDcnJ1d01FNVJXc2hJcjlFX3B6TlIyMmwxZ1JnU0d1WU5NcHZQa1NPZ3I2dGo3STBQQ0xXWEk4UDBqeG43SUR2ZEgxQ0JUSjNCenpmNmw2dlFhSnhqRVhoVjBURFAtaFR4dEhQTjRDRTZSNE8wMXN2V18yWndtS3NDYlFzTl9Md3dEMjlsOTVsbUQ?oc=5",
-      "published": "Fri, 04 Dec 2026 17:21:24",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "İnegöl Devlet Hastanesi sağlık turizmi eğitimine katıldı &nbsp;&nbsp; Okur Gazetesi"
-    },
-    {
       "title": "Kemer Devlet Hastanesi uluslararası sağlık turizmine açılıyor - Kemer Gözcü Gazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdi15MkFDVThROFhUV1FtRVEwdTNfcVFOVmNHMkhIT1JWS1FQdjF6QUNwWFJpT3VINFF6TzdHZnJoN2MwS1IzS2tBaDVKT21YdW42VG5zdVJCY3VpNm9Jblc2eGtPMkdvV0dNTDgtZlU1Y0sxc1lmMms1V3c3Y3NiTGN4aHZCaEFvRTk0WFM0VUdRQ3JQNkd3cHlDWU56aWppb1FiWUFEbWc?oc=5",
@@ -85,6 +76,15 @@
       "summary": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı &nbsp;&nbsp; Kocaeli Ticaret Odası"
     },
     {
+      "title": "TÜRKİYE'NİN PETROLÜ TOPRAĞIN ALTINDA - TUGAY TOYDEMİR - Antalya Son Haber",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc21iVTN5dkFsU0xia0tfQnFYMndXNW9HdVFVZ1VMekoxa2o0cXhUVHNZbEU3aEZXRUJvM2F3SUtOZlJfYVdVRmFOQjZhNVdxRVROQ0dpcVl6YWEydTJZdGd4RmpxbTZhdVpPVkJIaTVIbFg1amtlV2FNeVJQa0JVQlIta2E?oc=5",
+      "published": "Thu, 17 Dec 2026 08:56:29",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "TÜRKİYE'NİN PETROLÜ TOPRAĞIN ALTINDA - TUGAY TOYDEMİR &nbsp;&nbsp; Antalya Son Haber"
+    },
+    {
       "title": "Ali Gümüşhan’dan Afyonkarahisar turizmi için önemli mesajlar! - Gazete3",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenpVR3hjd3JUcjk2bG4xenlTMXlLTG9RcVlzMktiR0YtQmZwMDNSdm1ndHo4am82WUEzRGxFNHdZc1ZCbE9fWC1ZTDlSUVZGT3RCX0JrS1JFLWFMQk80cHN2c0V4MVNETEh0TjNYcFkzalVRNkFHTzJkR2tnU0dLejJVUzY5ajRldjJ0WDFXYmhZVFhnVnNMRGozaXA5cGV4TkEyaHQtem12YkVTY2I2SVFic2JvRVh2ODNhU0duUWFTakZKVzhEcjNPM3pSUlpIVDFmTFBoZ2lWdw?oc=5",
@@ -94,13 +94,31 @@
       "summary": "Ali Gümüşhan’dan Afyonkarahisar turizmi için önemli mesajlar! &nbsp;&nbsp; Gazete3"
     },
     {
-      "title": "Dr. Cinik: Tenis efsanesi Mansour Bahrami, saç ekimi için bizi tercih etti - DHA | Demirören Haber Ajansı",
+      "title": "Mansour Bahrami Saç Ekimi İçin Türkiye’de - Akdeniz Gazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVljRzRSbElOV0RjNWlLNHU1X2ktSFhmTFRYRFJsQUhueFJCekRqZ05XS25SZVU0UkhfUDE1cFJlUF90bnJTWXRCS0lFOHo2ZmRVRnFSWnNVeDJoWGZTR3pMMDdibFdYbDI4bTROdnZ4SjVmWVJib0tkRGZCNjBKZFZrZnJTQm9wWHloN0FBQ0VqcGlTYW9SNi1GeE1wckxMVWZ3MjZuNWNOeXMwSUgwMVgzekRfUQ?oc=5",
-      "published": "Mon, 07 Dec 2026 10:01:00",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93bDRoQk94SkdaaXBfTjdtY3NTSzg4ZmJpTnlPb3JpRzdOZjlnYjFHYmNzRXlJZm9CWVNXdU1PY3J2OHB5dVY0S2JLQkpUWHM2WUUyQXJYVURUU21MNkdFaEJlR2JKbjQzR1B6UlRtX3FzMFg2TjNfOVRqazc?oc=5",
+      "published": "Fri, 11 Dec 2026 02:30:00",
       "lang": "TR",
       "lane": "turkiye",
-      "summary": "Dr. Cinik: Tenis efsanesi Mansour Bahrami, saç ekimi için bizi tercih etti &nbsp;&nbsp; DHA | Demirören Haber Ajansı"
+      "summary": "Mansour Bahrami Saç Ekimi İçin Türkiye’de &nbsp;&nbsp; Akdeniz Gazetesi"
+    },
+    {
+      "title": "Japan",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/japan",
+      "published": "2026-12-17T16:49:38+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about the legal system in Japan, alcohol and smoking in public places ('Safety and security' page)."
+    },
+    {
+      "title": "Paraguay",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/paraguay",
+      "published": "2026-12-17T16:07:34+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "New information about possible severe weather due to El Nino, from late 2026 to April 2027 ('Safety and security' page)."
     },
     {
       "title": "Nigeria",
@@ -139,24 +157,6 @@
       "summary": "Updated information about electricity and water (‘Safety and security’ page)."
     },
     {
-      "title": "Lebanon",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
-      "published": "2026-12-15T15:54:55+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh, Bachoura, Mazra’a, Zekak al Blat, Jnah, Bir Hassan and areas of route 51. Addit"
-    },
-    {
-      "title": "Saudi Arabia",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-      "published": "2026-12-15T12:36:19+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about regional tensions (‘Warnings and insurance’ page)"
-    },
-    {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
@@ -166,13 +166,13 @@
       "summary": "Phishing-Radar: Aktuelle Warnungen &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Achtung beim Kauf: Verbraucherwarnungen zu Nahrungsergänzungsmitteln - Verbraucherzentrale",
+      "title": "Betrügerische Vermittler von Festgeld-Angeboten - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORktZbS1UYVIzUnBWSmJDanpDRUtORTJfLTBQbDdZdDUxcGYwclNvR09QSGxyOVc0ZnZhTnNEalB0dWVnRFN5Njc0T21LSk0zQlIzenk4bWhhOHJyWVE5Z0pmVXZIdmMxRWxiWG9wM3IwbGpadkF2MFBRbnZPbjVQNGRDX2w5a21WN3Q4cnFpaVJEd2VSQ25jZzhJRHh1UTJDOFlSMGl2Z0JtZVVYY05PaVdfekp1aDBsN3l1TUFsdG5qTWIyWWI4WG1PWk1ndG5ldG54Z0x0U3R1by0yY2xJZnZxaTlfN2x1Mk9v?oc=5",
-      "published": "Thu, 10 Dec 2026 08:00:00",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ1ZUWXAxVnNxM1hXTjN3Ry04RmEyNDhJM2VJdkNkZ3BlRElfaHFLR0NveTB4cVFhWE1zVjBNV01jT0RoZGNmUTVsRV9DbDJPZGhqTFlwdTNHOTdnVkFGNEVWRzE5VnJvazFFMUxzWFkteFh2QXFKSW5IUENfQ0RkQ2FhamYyWGp1ZFNhTjJfU3FiNE92SXd6aEJZQXQ0YXM?oc=5",
+      "published": "Wed, 14 Oct 2026 07:00:00",
       "lang": "DE",
       "lane": "international",
-      "summary": "Achtung beim Kauf: Verbraucherwarnungen zu Nahrungsergänzungsmitteln &nbsp;&nbsp; Verbraucherzentrale"
+      "summary": "Betrügerische Vermittler von Festgeld-Angeboten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
       "title": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide - Verbraucherzentrale",
@@ -211,15 +211,6 @@
       "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "10 أرقام اقتصادية مهمة في 2026.. تعرف عليها - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNTVFDWVVkZ3Z5d0p6TTBTbXp3Z2pHdlVQTEFYRlM3bDZtelhWajFLMjdUNV84cTJXQXVQeDRUUC1XUkJWUXJnMVI4Qi0wYl9TTVRGMUNUNTBad3h4NzZyNUJYQ3o1ZVB5c2J3U0p6bnJndFlDMFQtd285TEVaVWxXMUVvdUFlcF9uZ2JqaURDMjhtbVd1bVNfclZvWlVldHRmZkVJWWdOWGRSQzNyZ1VyVFl0SEI0NHZ0UDRYRk8wT2JUdFJHWTNrT1VBT2VHM1JBX0xFd256dG81S2xWNUlLWWxKSXIyRWRNTzZndmtJMGM2U1l4ZnFTOGFIZXByZHVEYzZ1eWFqS3R5T0E1QTdYbnBnbGFEUEdSWG9ZVVA0SDl1Y0c3LS1BRG81emNSeUVpQ2pUUUF0YlE3STktWGxSQ2dwVWxDT2RkTDQzNA?oc=5",
-      "published": "Wed, 16 Dec 2026 17:00:32",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "10 أرقام اقتصادية مهمة في 2026.. تعرف عليها &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "19 عاما من المفاوضات.. ماذا يحقق توقيع اتفاقية التجارة \"التاريخي\" لأوروبا والهند؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQlJLZ3B0RGM1N1k1UEpUT0xjVDF4ZDlKWGRZVnRkMHh5LUtuZXhLR2s1TkNGTzhleGNCbVRwR3VQOWJWeTBvODFWQndSVjhud2wyWmhjTVA0WERIdkZ2TTlFTF9BVTV6Rzd3eEhtS0J1a3F4SHJoS3QxSnpDdEZsQl9lLXVsNXlMU0hoaFd3SUl2WnZCUVFHLUpVaUc4Z2txOWI1UHRwWlNrN21kZmFNVGxhRkF0OUJ5QVNqSFVWR2RnanFONV9BUkJXOU5wMjNQYzhacnNKNi1rcFNGZHRoRW9yWGFUdTljR1dySTRfcmwxVnBwRnBYZ0ZfaGxwQWtFelpHYlJmVUNQVXViOXNyWm1RdVoycjJvY2x0MXl4allzMU9CSE1Iam9tMTJtVzZTb2hobTRTS0prZXU1X3pzZ000RTFOdw?oc=5",
@@ -247,28 +238,37 @@
       "summary": "\"صُنع في أوروبا\".. مشروع قانون يهدد مكاسب صناعة السيارات بالمغرب وتونس &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "أستراليا تبيع 45% من احتياطيها من الذهب.. هل تتبعها بنوك مركزية أخرى؟ - الجزيرة نت",
+      "title": "الصين تدخل 2027 بأوراق ضغط أقوى مع استمرار التوترات التجارية مع الولايات المتحدة - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOZUFIXzkzU3pod0lQV0hsT3BjVFNPRi1Kb1NSeV9EdVR1RW9rLWlSV25JWlFnLVZzQ0duOWNQdThPUXczUWk2SnNTQVRQSi1YUFowQlkxeWJvNjFMMVA3eDlETDhVSXJHaTRNaG9zU2dZTUozR1M3MVY4X0FBYVlscjJEeC1lZ1FmTi1lLTNoYktwT1Z1MWg3OXBZNnZJVGk0RkhZOUV2UE9mRm0yeE1QLXNReEt1MTJhbHBwREdfVWNTZlBnX2RzSVoxTzZvVW1hampRcmJqRlgxb1I3T2hmZXE1MURwNEJfSEJESnF5SWU0bTRqNU5zblVhREZrMlhNZjN4Q014c3BRR0N6N2ZaTzBJdWpVajlqOHFpYWdTalJLWHBMaGlYeEpybGhTNkY3Ykw4Ym1IVHg5Mkh4TzdrZlFOckltLVNEUl9KMUlHUXlrVTJWY0E?oc=5",
-      "published": "Wed, 16 Dec 2026 16:57:52",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPTXV0Z1dPbFRBci1XX01kX1JOamp0VkpiWkpJS0FJeTRNcUFVRjVuamJQOFQ4Q0VtYUl1aUhlRFJqNTFIYnZUdlctLUhvZTRJTXA5aDRhRkg1RDYwUnVIaHlNbi1QbGx2TE1hYnhGWXMyOWxRRUhpQ0xzdjQxUEFLekE1UjlRRy0zbVRfRHBpVkJTMXdrUGh3dHI2RmxMNC1qZENEQW1UU0UxTDdnWkk1WnpiTENadWhNQzM2OUVScUh6Wi1aYjhVOTNyYU1ZRFBwbUJ3Wmtob3o2S0lPSVlZZXliZ1hTVlNBakFWMzhBQUpiZ2tXaTVUS2NRRENlSDFxSUhyYU9jRlp3WmJEYmVDelgzM21lQlppWHA5ZjNoSlF4TUE2Nm16dUUtZHAyWmpRQjBzd0tfVUVTOXpjZmtmUUhiN2tvc1FwemxsUF9CYWZ5bURNQmRIWGl2elJXeVNxelE?oc=5",
+      "published": "Wed, 16 Dec 2026 19:25:44",
       "lang": "AR",
       "lane": "international",
-      "summary": "أستراليا تبيع 45% من احتياطيها من الذهب.. هل تتبعها بنوك مركزية أخرى؟ &nbsp;&nbsp; الجزيرة نت"
+      "summary": "الصين تدخل 2027 بأوراق ضغط أقوى مع استمرار التوترات التجارية مع الولايات المتحدة &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "فائض القهوة العالمي يرتفع في 2026 ويتراجع خلال 2027 - الجزيرة نت",
+      "title": "النفط يرتفع بأكثر من 2% مع تصاعد مخاوف الإمدادات - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQVnNGMlBENHE5MEsxV2t0MGJzSnAwbkNFQXdCUWJlTHdlM0tIYTI1V1dYZnYzMmxrUmVnRFA0YkpxMnV3RTFnZ2gxcEl2YUNSVXlCQWFZVWR4LUtFSDRhOVFvZ1lwSEM1c293R3ZmSjJJQWhiaHktSi1jQW1NX0dUYUlxNWticmhoZFhNbU9xR1dEdVpKaEVkN0FjM3AtdXlkZzNFYWF1RFltenRGRDNWNWg3TC1Lak4tbzluWWdqb3BGZmFKOG42ZVBMTDF4bGk5YjM3SElvNVZNaU4xbFRscWdMX3NmQWRTdzFqV3cwSlhqWV9GZEZKZk5zX1JxMEgwb3p1czBUUkNwZ1Y3SnhnUEFjUkxfOFBvNzdudHNkajZsb2xkN3U3N0FLS3lRVEZrSnpObTluS1lJSk9VazlBZmN2QUtBRFBYMEQ1N3Jad3RJYkhkdGJRQnVkaVVwWTVK?oc=5",
-      "published": "Wed, 16 Dec 2026 15:42:22",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPLXoyMGItSS1CczYzZVZPRTFzYkNYNmphNnZSdndmOFN3STBMbGJkcW1CTUdoYllRWXF4SllVWlpzUFZBZFktcUFjcjdwOUE0TE80dUw4RWhaZVE1eWJMaFpIN0VweU1FVkU4akxvbkdXb1hhZG8xOXJHSUlxWnFWeWowdHotam5XRXJhcEZaMEhwU25EYV9jYzVBVzVyS2Q3YTFmNHpFcUYta2daTWpkcUIzNXlzbC0tdEhJMjNQMXZkdzNJMnRDUFl0N0Y5RkdWS0FBcFNCc3VOY0VlaEZMeHA5dFZOeUpJd3ZzTXp2QXBOTnFlU2Z0Y21wSVd6TkV1ZWtvY2F3Wlk0ejhIVGJjSF9kZS03RXluMVFqb2wyMGNqMUxkZVo4UHpwdFRsNGJtMjdLSFdNby1Oc1JIV1Z5RzJwMFV2Yk5ObTJZbGVn?oc=5",
+      "published": "Thu, 17 Dec 2026 07:11:26",
       "lang": "AR",
       "lane": "international",
-      "summary": "فائض القهوة العالمي يرتفع في 2026 ويتراجع خلال 2027 &nbsp;&nbsp; الجزيرة نت"
+      "summary": "النفط يرتفع بأكثر من 2% مع تصاعد مخاوف الإمدادات &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "حرب إيران ترفع الطلب العالمي على الفحم لمستوى قياسي - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQd1pUdHdnN2JlSjVTZlF1ellkem5wY3EyME94WV8yRHNid2ZKQ3ZhZ0pMMnM0YWVILWdmTlFDSkNnc01qQXB0MG15aFZUbUhlQWY4emo3Mi1wYVRSVURNN1c0Y0Vhczg3QVZrbGNUY0k5ZDR0MTNVRUMteTRISW9oWGFtR2d6cWo3OUt0TWZpM1lpZHJvWDJyMkVQRGJHT2N2blhaQnhfdmYyeUg5eWI1NTBRck1mblRrem5OSzhqU2R1UUU1U0RnZTRYU2tLWkdmTjl5ZzctTnd4akN3elJxSkZiZWxtSlRmMkoxQTAxcU9GSDlZMVN5TmVXYS1xYjI5LUl6U2JQVUpTR1RSenRBelNfckVvMkx4WlhrQXl0YVVySWFwYTJrTEpCRk5KX1ZNQy03VTJkaE5tS280b1VmWDNKMEx3TTdTa3BQLWZ0dzZlYXFKTG44NWFrR1g0MHMyZVVV?oc=5",
+      "published": "Thu, 17 Dec 2026 07:15:49",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "حرب إيران ترفع الطلب العالمي على الفحم لمستوى قياسي &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wSkdFSTZ3T0Q0UW9vRjFoTXplZlZudm51VVk4TmFIanNBdDl3cVlfeDBYRzlOcWhSVmwzVUtUMXlMUW05eS1GOUR3cGFHdkNMZ2hFeVp6UlZHMHBzNU1EWk1xdlZoZ9IBcEFVX3lxTE5vNnl0MGJlQ0xreV9KanNnbUphcUxBSlpIclk0bkVvVGNqcnZiZjJxbDRSeHdiYXNROWZIUkhLVTVtbjBHVUNRODBySFBKcnFZcV9QOE81WFIweTVDUXk5VHIyRjQtYjNLV1p1cWhYTGs?oc=5",
-      "published": "Sat, 12 Dec 2026 18:44:00",
+      "published": "Sun, 13 Dec 2026 05:44:08",
       "lang": "RU",
       "lane": "international",
       "summary": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции &nbsp;&nbsp; РБК"
@@ -278,15 +278,6 @@
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CMFlrVXhtZl9DaXJUX0lIZTc4azY5RmRPLUplQU92bVJkR2t0dHI4TGhtaVNKTWtzNHhYcmlPMVhSRTBoeThqNHB0OTFkNy1iSXp2LVdKOEhIa2xHSFNRY1JXZHM5X2N5WUZOSWN6amvSAXtBVV95cUxNbDBqMkZ2N1VBbFZRSVg0T1VHaUcwbnV6U3VMSDkwMDJjN3hPeWRlZnA1dHlnS3psX0tlOENOWktVT1FYWVZwNFNZUTBUeVFvTVAwY01YQlZ2Y1d5UEhycGhGS3g5empyc2p5WWdmeFBJQkVvZHVRVS1za0U?oc=5",
       "published": "Mon, 14 Dec 2026 09:59:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "Трамп заявил о достижении договоренности с Турцией по С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMGoyRnY3VUFsVlFJWDRPVUdpRzBudXpTdUxIOTAwMmM3eE95ZGVmcDV0eWdLemxfS2U4Q05aS1VPUVhZVnA0U1lRMFR5UW9NUDBjTVhCVnZjV3lQSHJwaEZLeDl6anJzanlZZ2Z4UElCRW9kdVFVLXNrRdIBe0FVX3lxTE1sMGoyRnY3VUFsVlFJWDRPVUdpRzBudXpTdUxIOTAwMmM3eE95ZGVmcDV0eWdLemxfS2U4Q05aS1VPUVhZVnA0U1lRMFR5UW9NUDBjTVhCVnZjV3lQSHJwaEZLeDl6anJzanlZZ2Z4UElCRW9kdVFVLXNrRQ?oc=5",
-      "published": "Mon, 14 Dec 2026 20:20:47",
       "lang": "RU",
       "lane": "international",
       "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
@@ -317,6 +308,24 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Песков сообщил о контактах России и Турции по вопросу С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "В Турции начались аресты блогеров за рекламу Polymarket - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByWkpkb19OY2tGWjJJX1Zzb2lNY2VmaXRiRjhWX0RfSlFWOWhRQ1VqQnpZM0QxellZaWVNdVNZMlJ0dXMtOWxQRnZPRnk5bjNoa2JTRVBodjVUY1BGVHdHT1VzNjVmQdIBZkFVX3lxTFByWkpkb19OY2tGWjJJX1Zzb2lNY2VmaXRiRjhWX0RfSlFWOWhRQ1VqQnpZM0QxellZaWVNdVNZMlJ0dXMtOWxQRnZPRnk5bjNoa2JTRVBodjVUY1BGVHdHT1VzNjVmQQ?oc=5",
+      "published": "Wed, 16 Dec 2026 15:05:30",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "В Турции начались аресты блогеров за рекламу Polymarket &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "دومین برد شاگردان عطایی در والیبال باشگاه‌های جهان/فولاد به دور دوم رسید",
+      "source": "ISNA Persian",
+      "url": "https://www.isna.ir/news/1405092618406/%D8%AF%D9%88%D9%85%DB%8C%D9%86-%D8%A8%D8%B1%D8%AF-%D8%B4%D8%A7%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D8%B9%D8%B7%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D9%88%D8%A7%D9%84%DB%8C%D8%A8%D8%A7%D9%84-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D8%A8%D9%87-%D8%AF%D9%88%D8%B1",
+      "published": "Thu, 17 Dec 2026 17:38:52",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "تیم والیبال فولاد سیرجان ایرانیان با پیروزی مقابل نماینده ترکیه به دور دوم جام باشگاه‌های جهان صعود کرد."
     }
   ]
 }
