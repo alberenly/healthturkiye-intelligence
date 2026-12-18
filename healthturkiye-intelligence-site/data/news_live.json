@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:37:13Z",
+  "generatedAt": "2026-12-18T12:34:21Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -31,6 +31,15 @@
       "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
     },
     {
+      "title": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" - www.turizmdays.com",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1c4ZHdvek83S0p3OTBEcXdzcF9icVpWa1FFWGRWM3VZSzdCbFBfNjkwTnAzQzhMNTEzX2o1YVJxTExnaVBOMUFfSVBfQnVReml5NFpwRWs2eXJUMWdmMDRydjZnZk1fY1hGc24zZnFhMUd6bm9NVmRuZVM3bGVKSTVrNTJoZl9uTDIwZHRiNXl1MVFIZ3pCaEVmRU5RTDA?oc=5",
+      "published": "Fri, 11 Dec 2026 02:25:07",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" &nbsp;&nbsp; www.turizmdays.com"
+    },
+    {
       "title": "Bursa Şehir Hastanesi’nde sağlık turizmi eğitimi - Olay Gazetesi Bursa - Olay Gazetesi Bursa",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3NXbTd0ZmI2eElpTWlzNWRUdmpXR1p2Tm9POWE0OHFHbERLY1Q4QU9lSWFLTFBaTlNtNndfR3RBSS0xVkM3UzFLWjlaRWpkZXFQOXU4ZFM1bDJaM3h2OUwtdnJ3VTlSZEtRSFkxWHlEazNHbmJBaTVqT3BMM3UxeTdFUy1Jd9IBjgFBVV95cUxOdDBXelZ4OGlseGxNbEFFWENJWHAtMXR6X0ZOUDRYWnlfRVJ6NzZ2NkcwZmdlSVBwdklBNnF4NWtwV0JTOWhhQkFnc00xVzNUbTNSaS00V1AyWUZ1ZWhjUnM0X1V1YWRTX0NaUTZSQWV6elRnWmw3YUh3Q0lzd3ZXdEdkbk11VnByRHJWbEVR?oc=5",
@@ -56,15 +65,6 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı &nbsp;&nbsp; Akdeniz Gerçek"
-    },
-    {
-      "title": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu - www.turizmdays.com",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzN2SXBBS21RWXNKWlVob0pXcjdiTEdVUENOd245bmVhNUJmYVp6LWluRmM1aGJBbkZQU04tNmVfdmZmaTBCYXBWSk00S01QVlhqS1piQjMyMkpkYVRIcU5jMGhuRkVnUG5XN1VuLTVQQWpDb3NmNHRPaXZDeUlEQzJDNmt0dw?oc=5",
-      "published": "Tue, 15 Dec 2026 23:13:17",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu &nbsp;&nbsp; www.turizmdays.com"
     },
     {
       "title": "İnegöl Devlet Hastanesi sağlık turizmi eğitimine katıldı - Okur Gazetesi",
@@ -101,6 +101,15 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı &nbsp;&nbsp; Kocaeli Ticaret Odası"
+    },
+    {
+      "title": "France",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/france",
+      "published": "2026-12-18T12:13:57+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Addition of information about travel delays during busy periods(‘Safety and security’ page)."
     },
     {
       "title": "Japan",
@@ -146,15 +155,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "Removal of information about an earthquake in Panama ('Warnings and insurance' page)."
-    },
-    {
-      "title": "South Africa",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/south-africa",
-      "published": "2026-12-16T11:10:00+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about electricity and water (‘Safety and security’ page)."
     },
     {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
@@ -211,22 +211,13 @@
       "summary": "Internationales Roaming: Bei WLAN und Mobilfunk Kostenfallen vermeiden &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "تركيا والبحرين تستهدفان رفع التبادل التجاري إلى مليار دولار",
-      "source": "Al Jazeera Arabic",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/18/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d9%88%d8%a7%d9%84%d8%a8%d8%ad%d8%b1%d9%8a%d9%86-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81%d8%a7%d9%86-%d8%b1%d9%81%d8%b9-%d8%a7%d9%84%d8%aa%d8%a8%d8%a7%d8%af%d9%84?traffic_source=rss",
-      "published": "Fri, 18 Dec 2026 07:19:42",
+      "title": "تركيا تتطلع لتوسيع شراكتها الدفاعية والصناعية مع السعودية",
+      "source": "Asharq Al-Awsat — Gulf",
+      "url": "https://aawsat.com/node/5354144",
+      "published": "Fri, 18 Dec 2026 11:55:13",
       "lang": "AR",
       "lane": "international",
-      "summary": "وقّع مجلس الأعمال التركي البحريني وغرفة تجارة وصناعة البحرين مذكرة تفاهم لرفع التبادل التجاري إلى مليار دولار، مقابل 303.5 ملايين دولار عام 2025، وتعزيز الاستثمارات المتبادلة."
-    },
-    {
-      "title": "19 عاما من المفاوضات.. ماذا يحقق توقيع اتفاقية التجارة \"التاريخي\" لأوروبا والهند؟ - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOQlJLZ3B0RGM1N1k1UEpUT0xjVDF4ZDlKWGRZVnRkMHh5LUtuZXhLR2s1TkNGTzhleGNCbVRwR3VQOWJWeTBvODFWQndSVjhud2wyWmhjTVA0WERIdkZ2TTlFTF9BVTV6Rzd3eEhtS0J1a3F4SHJoS3QxSnpDdEZsQl9lLXVsNXlMU0hoaFd3SUl2WnZCUVFHLUpVaUc4Z2txOWI1UHRwWlNrN21kZmFNVGxhRkF0OUJ5QVNqSFVWR2RnanFONV9BUkJXOU5wMjNQYzhacnNKNi1rcFNGZHRoRW9yWGFUdTljR1dySTRfcmwxVnBwRnBYZ0ZfaGxwQWtFelpHYlJmVUNQVXViOXNyWm1RdVoycjJvY2x0MXl4allzMU9CSE1Iam9tMTJtVzZTb2hobTRTS0prZXU1X3pzZ000RTFOdw?oc=5",
-      "published": "Thu, 17 Dec 2026 09:44:16",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "19 عاما من المفاوضات.. ماذا يحقق توقيع اتفاقية التجارة \"التاريخي\" لأوروبا والهند؟ &nbsp;&nbsp; الجزيرة نت"
+      "summary": "أكد مسؤول تركي رفيع أن بلاده تتابع عن كثب الأنشطة الجارية في إطار «حلف مكة الدفاعي»، بما فيها خطوات إضفاء الطابع المؤسسي عليه، وتواصل تقديم الدعم اللازم للرياض."
     },
     {
       "title": "المركزي الأوروبي يرفع الفائدة إلى 2.75% ويزيد توقعاته للتضخم في 2027 - الجزيرة نت",
@@ -238,24 +229,6 @@
       "summary": "المركزي الأوروبي يرفع الفائدة إلى 2.75% ويزيد توقعاته للتضخم في 2027 &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "\"فصل جديد لليورو\".. دي كوس رئيسا للمركزي الأوروبي - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOZmVVaWhyc1dkVFR0dGZSZDNaWElMaENYa254OThmbC1XbEsxa1JvT09HZGY3UDZyYTRDaE1seU03QmNYcnVvS2RHTF9ZbkREc1EtRFBYbmdqaFFpWm5FTUdlLWswZzNzeU5TUTRvdlREZXpGOFVQV1dSdExDTkJGRTVRVnpTTjA1NGp2MVotV0ZqcXJ5NThpTFZfdzZXVHIxLUItbTYzQ3BzVEdvSlpudFcwN1NtdTB6T2o4enlEZlRxSlFTaUVzbDRSdl9na29RZEg2czlnRndXU05nR2RnM1hQUFE4bE41ejFHVE45ZXB0TktoTGRnV0doSDdrVkxBOE1hRkZSejJJWnF3Q1daOTZnZ0tkcVVwMUxtdHlJOC1UQ0FnT0lmWlpvM0ZzWVN0WXBKYlV2M1pVbkRweENBUnRiUU1Ja0tFVFIxU0VCb0hHZw?oc=5",
-      "published": "Thu, 17 Dec 2026 09:37:49",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "\"فصل جديد لليورو\".. دي كوس رئيسا للمركزي الأوروبي &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "بيسنت: واشنطن لن تبيع الصين رقائق ذكاء اصطناعي أكثر تطورا من \"H200\" لإنفيديا - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPOE9OeWFaWktWZU5xeklsMHl2OW9rYzlFN1N4NzIwcWdVWTl1enFOVkJOSDUxSnBtMW9aZmtJazlyTG5vNHlPRlZ1aFppQUYzZVFxQzliYmhxc2RQcTNmVl9hR1FIeFd3c2RBREhqcXlCMDZMblg4bDJUZlZhUXR0U3JGYm1hcjJWVkdnYmVhSEMxQzQ4SGxIOGdFalpxMGtrNld5ekhvc0N4SnAyMENpRzBVUnUtTGxwY0lCcnBzTXBfNGFicTB4WW1wVlRiQzBIdl9iSFVOaVoyVDhFZGVqY3FZZWl1WC1uOVQ0RXZ1c08xNU5yMGtwWmd0Z1ZwVC1VVkxzSEVmdmhzZVJHN3BzUk9FNDFPUDZWQ251UERQSGp0MWdWTkh2aEgxY1NEUFladktJR2JhYmh6ck9UZ0doNEVXM29ja3FGM29fTWZTNWl0TTVlVVgxRTNOdw?oc=5",
-      "published": "Thu, 17 Dec 2026 17:29:38",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "بيسنت: واشنطن لن تبيع الصين رقائق ذكاء اصطناعي أكثر تطورا من \"H200\" لإنفيديا &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "مؤشرات متزايدة على التعافي الاقتصادي.. لماذا لا تنعكس على السوريين؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUXZmMkpjbmJPdW1iLWJuUS1ZMms4dnIwX3FoM2FXQlBzZng5Ri1uemRLbGVEazc3RjNiNEI0MGdOTXVVV2JSNXJFX1BRRTFZNnQzazR0RGJPYWlSTXZWVHM4YTJsTWY0b2l0TndNN2d6LUJmeklaMmIzWmxlY1FDS0ZPWndRRldyekxRbzhHc3RUaDBNWUZwV0xONVdVNUxkU3JXV1d3Ui1nZ2VVa2lFSUY4OFNKREttOWxfUEJmLTF2UGRXYnZYOWE0UGdudXdTWTlNdTcxTm9MazlHeXNhWUh6Y2NZX01DM3RYYzVzZXVXNWVsMzk5Mi02bmdvb2FDN05RVzVXUmVZZFFzdUtKdjJydFZSV3BTV1BFSTIxUkZKQjg4Z3Nya3daWUxNblhXSnB3czdqbmVNMFdJOHZyRUZONG5FNHplcWRUUmVDMzg1cU1zcDFTMm5rZ29jNXB3?oc=5",
@@ -263,6 +236,33 @@
       "lang": "AR",
       "lane": "international",
       "summary": "مؤشرات متزايدة على التعافي الاقتصادي.. لماذا لا تنعكس على السوريين؟ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "اقتصاد عربي - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TZUhMYTcxdkNuMnF3V3pMdkZPOWZtaktISHlUVzZkbm1RZVZsRjd1Ykd3bTFoMGxFMGxhMnBRTy1CZE9HbGROXzRWMGt2VndoeEY1WG45Wkg4TFM5Mnc?oc=5",
+      "published": "Thu, 17 Dec 2026 22:04:38",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "اقتصاد عربي &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "اقتصاد دولي - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PTEJZV0F2MUNwSVV3Y09GU28wNnFMVTN5ZldnWUxRVjA3OUNyNV9ZQTZRV3EzdlRKQ1NlVlYtd0RDNE9wcDZpR0F3d05RYkpxZXl0Q2pEQW0zdE1QT2Jr?oc=5",
+      "published": "Thu, 17 Dec 2026 18:18:45",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "اقتصاد دولي &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "النفط يقفز بأكثر من 3% مع تصاعد الهجمات على الناقلات - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOeEV6bEl0YmdaQ0dCWDB3eWNyU1NfOE5jbmU5TU51cnZ2MnpKaXJDN3RoQVROOVliNkczTVZkVEdCMHJ2cVo3OUVPaExkSlUtYmp5ZFFuM0lobEpGN0t2bk5QeGNJYmtpOXdabG5ad1luN3QzbUFMdnJOQlpDVGRKM2cwM0NxaTloVVVCZ3hZTXUwZXNZZ014ZUJyYmlld29Qakx1SHItRHZjalhYWm5lazlzOXhTa1BXc1E5ekMxd3JONjNneF94ZXIzOW9sTGF5Z0dJbHFyaDhxRUdyVnhrNDhDdnNueW02RmF6T3pWdVhhUmhPYXB2ZklpUUJsRXFBanBfWm4ycHNZUloyZThPVUpSaTJlZjUzV1drdE9GSVUzMlRCVkJaREpER0tuYVVwWjEtTTJjWUdndXEzLThqcFp2eF8waEdQZWhieGE4V01kZHVNdEE?oc=5",
+      "published": "Thu, 17 Dec 2026 20:32:41",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "النفط يقفز بأكثر من 3% مع تصاعد الهجمات على الناقلات &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
@@ -274,22 +274,13 @@
       "summary": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции &nbsp;&nbsp; РБК"
     },
     {
-      "title": "На Тайване выявили первый за 23 года случай заражения вирусом Зика - РБК",
+      "title": "Трамп заявил о достижении договоренности с Турцией по С-400 - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41NDdINWkwOFJXTHU0NjkxVHZPUjREa21pbF9NWExFSzFsRUxzUThQUWRuNUNGdWlTdFUxWFVHU01EQWhUUnI4TF9iZHdrd0tmay1iRG5vc2pVTkJ5bVI1anB6eUpFQdIBcEFVX3lxTE9nYWsyWTBSYjk1UnRDeGcxQUMxSWlrcHhrX1hGcktLNGtGeHVZc0hyT2pDSmtJdUU1eFk5Q1h3eEhrQXZ1WW9TNGxucXplbDVTNEYzbndGTUNscWw5elhTUy13MUxZaDlQTnZza01mWWU?oc=5",
-      "published": "Fri, 18 Dec 2026 04:48:01",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CMFlrVXhtZl9DaXJUX0lIZTc4azY5RmRPLUplQU92bVJkR2t0dHI4TGhtaVNKTWtzNHhYcmlPMVhSRTBoeThqNHB0OTFkNy1iSXp2LVdKOEhIa2xHSFNRY1JXZHM5X2N5WUZOSWN6amvSAXtBVV95cUxNbDBqMkZ2N1VBbFZRSVg0T1VHaUcwbnV6U3VMSDkwMDJjN3hPeWRlZnA1dHlnS3psX0tlOENOWktVT1FYWVZwNFNZUTBUeVFvTVAwY01YQlZ2Y1d5UEhycGhGS3g5empyc2p5WWdmeFBJQkVvZHVRVS1za0U?oc=5",
+      "published": "Mon, 14 Dec 2026 09:59:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "На Тайване выявили первый за 23 года случай заражения вирусом Зика &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "Выпуск медицинских изделий и оборудования на Вологодчине вырос на 34% - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRODNBeGlOZllaQ2ZsQUNfM2RFQWdvMkhIR29jV21aeWcwNW91cmlKZFVJZ01NWnNmX0JzekRvYkdzRVZmSG1CRUdkcWZDUGs1YjVwb281Vk0zSFIxOXRZRGtMVVJfN3JYdXNwbE05bS0wX2I20gF0QVVfeXFMUFE4M0F4aU5mWVpDZmxBQ18zZEVBZ28ySEhHb2NXbVp5ZzA1b3VyaUpkVUlnTU1ac2ZfQnN6RG9iR3NFVmZIbUJFR2RxZkNQazViNXBvbzVWTTNIUjE5dFlEa0xVUl83clh1c3BsTTltLTBfYjY?oc=5",
-      "published": "Mon, 14 Dec 2026 11:24:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Выпуск медицинских изделий и оборудования на Вологодчине вырос на 34% &nbsp;&nbsp; РБК"
+      "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
     },
     {
       "title": "Виртуальная карта Турции для россиян: как оформить и пользоваться - РБК Компании",
@@ -301,22 +292,31 @@
       "summary": "Виртуальная карта Турции для россиян: как оформить и пользоваться &nbsp;&nbsp; РБК Компании"
     },
     {
-      "title": "При землетрясении на северо-западе Китая погибли более десятка человек - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpcEJxbk5NdFJid1lFclVNTTlaLWsxOEZSN0hITmxrQ0JKTXoyTzE4VXgwSVhlZl8xaTlrSmNTSFVoa0x0dVpPT0t4dUJ3QkMzX0tUa1VVREpkU2lVeVRPcHpDbWFtUdIBcEFVX3lxTFByNDdEdlFfRC1HVTRRcjRSUEZYYlZSSTlVeGJKX2xnUnhUTFVPM3h3Y0hBSTVPb21RRjdoWGFaQkNlWGNuXzhVTzlDVkNvX3JBbHY0dnZlZWtrblIydnhLZUlLdnZrdmZUb2huaGlEcks?oc=5",
-      "published": "Sun, 13 Dec 2026 15:18:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "При землетрясении на северо-западе Китая погибли более десятка человек &nbsp;&nbsp; РБК"
-    },
-    {
       "title": "Трамп заявил о достижении договоренности с Турцией по С-400 - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CMFlrVXhtZl9DaXJUX0lIZTc4azY5RmRPLUplQU92bVJkR2t0dHI4TGhtaVNKTWtzNHhYcmlPMVhSRTBoeThqNHB0OTFkNy1iSXp2LVdKOEhIa2xHSFNRY1JXZHM5X2N5WUZOSWN6amvSAXtBVV95cUxNbDBqMkZ2N1VBbFZRSVg0T1VHaUcwbnV6U3VMSDkwMDJjN3hPeWRlZnA1dHlnS3psX0tlOENOWktVT1FYWVZwNFNZUTBUeVFvTVAwY01YQlZ2Y1d5UEhycGhGS3g5empyc2p5WWdmeFBJQkVvZHVRVS1za0U?oc=5",
-      "published": "Mon, 14 Dec 2026 09:59:00",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMGoyRnY3VUFsVlFJWDRPVUdpRzBudXpTdUxIOTAwMmM3eE95ZGVmcDV0eWdLemxfS2U4Q05aS1VPUVhZVnA0U1lRMFR5UW9NUDBjTVhCVnZjV3lQSHJwaEZLeDl6anJzanlZZ2Z4UElCRW9kdVFVLXNrRdIBe0FVX3lxTE1sMGoyRnY3VUFsVlFJWDRPVUdpRzBudXpTdUxIOTAwMmM3eE95ZGVmcDV0eWdLemxfS2U4Q05aS1VPUVhZVnA0U1lRMFR5UW9NUDBjTVhCVnZjV3lQSHJwaEZLeDl6anJzanlZZ2Z4UElCRW9kdVFVLXNrRQ?oc=5",
+      "published": "Mon, 14 Dec 2026 20:20:47",
       "lang": "RU",
       "lane": "international",
       "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Россияне снова стали лидерами по покупке жилья в Турции - РБК Недвижимость | Новости рынка недвижимости на сегодня",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hcFppbHBHdlY0ZmthVmk2anRCZ0k5RHpVNmd3d1ZkSVhFbjd6OGgxaXJCWjAwTE5oZWRWREN0WnRublMtVWVYSlJYcF9mV3Ztc0NzbF9paFZ2YUNscFdBetIBZkFVX3lxTE9VdG5wVkdQeWJHVnFvbm5fT0ZQZENHR25jN09heXl1ZUxJR3FHSXQ2OWZoTXBxZThQYXVNQlY0UEw4SWNkbUU2SFcyR3R2M3ZJYlZscDY2SmpvZXdjd3lxNWl0ZjhMQQ?oc=5",
+      "published": "Thu, 17 Dec 2026 07:40:04",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Россияне снова стали лидерами по покупке жилья в Турции &nbsp;&nbsp; РБК Недвижимость | Новости рынка недвижимости на сегодня"
+    },
+    {
+      "title": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZXhEWmFmdWdKZ2o1OHV6SXk5NFRCSndrVkJEVlhUMkozUVpBN1dZVFJBMFNYTWhmdFoyUS03M25pWXRKWEY0UVd3NVRJRktQU3lKNFlCb3RhX3BabXlDa2s3eTlfOHlvR3pNZGFYck3SAXtBVV95cUxONzNRZnVzTG1jekg4OHJhNVc4WU1aVWZXclVLQnBKYzNMdHhyeGhDZGpiWFAzdjl5cUEtMXA4UE9QREcxZW9hZXVaY1ltR1FDLWVXam9nejVtdUY3TkdYZnNUdk9Ob0xSWnUwNm5FaWVvZmF2eDlFdDFJa1k?oc=5",
+      "published": "Wed, 16 Dec 2026 04:20:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 &nbsp;&nbsp; РБК"
     }
   ]
 }

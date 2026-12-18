@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T09:36:30Z",
+  "generatedAt": "2026-12-18T12:33:44Z",
   "source": "Live GitHub Actions Sync (World Bank WDI v2 + open.er-api.com)",
-  "liveSynced": false,
+  "liveSynced": true,
   "fx": {
     "base": "USD",
     "rates": {
@@ -12,5 +12,156 @@
     },
     "updatedAt": "Fri, 18 Dec 2026 00:02:31 +0000"
   },
-  "indicatorsByIso3": {}
+  "indicatorsByIso3": {
+    "ARE": {
+      "che": 2401.52,
+      "cheYear": 2023,
+      "oop": 9.67,
+      "oopYear": 2023,
+      "pop65": 1.79,
+      "pop65Year": 2025,
+      "diab": 20.7,
+      "diabYear": 2024
+    },
+    "AUT": {
+      "che": 6739.31,
+      "cheYear": 2024,
+      "oop": 16.46,
+      "oopYear": 2024,
+      "pop65": 21.09,
+      "pop65Year": 2025,
+      "diab": 5.4,
+      "diabYear": 2024
+    },
+    "AZE": {
+      "che": 299.81,
+      "cheYear": 2023,
+      "oop": 64.63,
+      "oopYear": 2023,
+      "pop65": 9.17,
+      "pop65Year": 2025,
+      "diab": 10.2,
+      "diabYear": 2024
+    },
+    "BGR": {
+      "che": 1257.88,
+      "cheYear": 2023,
+      "oop": 35.5,
+      "oopYear": 2023,
+      "pop65": 22.24,
+      "pop65Year": 2025,
+      "diab": 7.4,
+      "diabYear": 2024
+    },
+    "CHE": {
+      "che": 11783.67,
+      "cheYear": 2023,
+      "oop": 22.03,
+      "oopYear": 2023,
+      "pop65": 20.43,
+      "pop65Year": 2025,
+      "diab": 5.3,
+      "diabYear": 2024
+    },
+    "DEU": {
+      "che": 6849.26,
+      "cheYear": 2024,
+      "oop": 10.71,
+      "oopYear": 2024,
+      "pop65": 23.7,
+      "pop65Year": 2025,
+      "diab": 7.8,
+      "diabYear": 2024
+    },
+    "GBR": {
+      "che": 5860.24,
+      "cheYear": 2024,
+      "oop": 14.56,
+      "oopYear": 2024,
+      "pop65": 19.7,
+      "pop65Year": 2025,
+      "diab": 7.4,
+      "diabYear": 2024
+    },
+    "IRN": {
+      "che": 267.06,
+      "cheYear": 2023,
+      "oop": 43.15,
+      "oopYear": 2023,
+      "pop65": 8.58,
+      "pop65Year": 2025,
+      "diab": 9.0,
+      "diabYear": 2024
+    },
+    "IRQ": {
+      "che": 333.29,
+      "cheYear": 2023,
+      "oop": 53.98,
+      "oopYear": 2023,
+      "pop65": 3.45,
+      "pop65Year": 2025,
+      "diab": 13.4,
+      "diabYear": 2024
+    },
+    "KAZ": {
+      "che": 489.71,
+      "cheYear": 2023,
+      "oop": 27.64,
+      "oopYear": 2023,
+      "pop65": 9.0,
+      "pop65Year": 2025,
+      "diab": 6.8,
+      "diabYear": 2024
+    },
+    "KWT": {
+      "che": 1679.12,
+      "cheYear": 2023,
+      "oop": 10.0,
+      "oopYear": 2023,
+      "pop65": 3.17,
+      "pop65Year": 2025,
+      "diab": 25.6,
+      "diabYear": 2024
+    },
+    "MLT": {
+      "che": 3623.46,
+      "cheYear": 2023,
+      "oop": 30.93,
+      "oopYear": 2023,
+      "pop65": 20.54,
+      "pop65Year": 2025,
+      "diab": 10.0,
+      "diabYear": 2024
+    },
+    "RUS": {
+      "che": 1003.33,
+      "cheYear": 2023,
+      "oop": 28.39,
+      "oopYear": 2023,
+      "pop65": 17.79,
+      "pop65Year": 2025,
+      "diab": 5.9,
+      "diabYear": 2024
+    },
+    "SAU": {
+      "che": 1825.25,
+      "cheYear": 2023,
+      "oop": 14.12,
+      "oopYear": 2023,
+      "pop65": 3.06,
+      "pop65Year": 2025,
+      "diab": 23.1,
+      "diabYear": 2024
+    },
+    "UZB": {
+      "che": 192.12,
+      "cheYear": 2023,
+      "oop": 64.06,
+      "oopYear": 2023,
+      "pop65": 6.07,
+      "pop65Year": 2025,
+      "diab": 7.5,
+      "diabYear": 2024
+    }
+  }
 }
