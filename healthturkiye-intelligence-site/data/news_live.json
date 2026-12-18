@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:32:20Z",
+  "generatedAt": "2026-12-18T03:34:11Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -31,13 +31,13 @@
       "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
     },
     {
-      "title": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu - www.turizmdays.com",
+      "title": "Bursa Şehir Hastanesi’nde sağlık turizmi eğitimi - Olay Gazetesi Bursa - Olay Gazetesi Bursa",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzN2SXBBS21RWXNKWlVob0pXcjdiTEdVUENOd245bmVhNUJmYVp6LWluRmM1aGJBbkZQU04tNmVfdmZmaTBCYXBWSk00S01QVlhqS1piQjMyMkpkYVRIcU5jMGhuRkVnUG5XN1VuLTVQQWpDb3NmNHRPaXZDeUlEQzJDNmt0dw?oc=5",
-      "published": "Tue, 15 Dec 2026 23:13:17",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3NXbTd0ZmI2eElpTWlzNWRUdmpXR1p2Tm9POWE0OHFHbERLY1Q4QU9lSWFLTFBaTlNtNndfR3RBSS0xVkM3UzFLWjlaRWpkZXFQOXU4ZFM1bDJaM3h2OUwtdnJ3VTlSZEtRSFkxWHlEazNHbmJBaTVqT3BMM3UxeTdFUy1Jd9IBjgFBVV95cUxOdDBXelZ4OGlseGxNbEFFWENJWHAtMXR6X0ZOUDRYWnlfRVJ6NzZ2NkcwZmdlSVBwdklBNnF4NWtwV0JTOWhhQkFnc00xVzNUbTNSaS00V1AyWUZ1ZWhjUnM0X1V1YWRTX0NaUTZSQWV6elRnWmw3YUh3Q0lzd3ZXdEdkbk11VnByRHJWbEVR?oc=5",
+      "published": "Mon, 07 Dec 2026 10:47:04",
       "lang": "TR",
       "lane": "turkiye",
-      "summary": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu &nbsp;&nbsp; www.turizmdays.com"
+      "summary": "Bursa Şehir Hastanesi’nde sağlık turizmi eğitimi - Olay Gazetesi Bursa &nbsp;&nbsp; Olay Gazetesi Bursa"
     },
     {
       "title": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı - Akdeniz Gerçek",
@@ -47,6 +47,24 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı &nbsp;&nbsp; Akdeniz Gerçek"
+    },
+    {
+      "title": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu - www.turizmdays.com",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzN2SXBBS21RWXNKWlVob0pXcjdiTEdVUENOd245bmVhNUJmYVp6LWluRmM1aGJBbkZQU04tNmVfdmZmaTBCYXBWSk00S01QVlhqS1piQjMyMkpkYVRIcU5jMGhuRkVnUG5XN1VuLTVQQWpDb3NmNHRPaXZDeUlEQzJDNmt0dw?oc=5",
+      "published": "Tue, 15 Dec 2026 23:13:17",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu &nbsp;&nbsp; www.turizmdays.com"
+    },
+    {
+      "title": "İnegöl Devlet Hastanesi sağlık turizmi eğitimine katıldı - Okur Gazetesi",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTmFwcmNEZUo1NTZDcnJ1d01FNVJXc2hJcjlFX3B6TlIyMmwxZ1JnU0d1WU5NcHZQa1NPZ3I2dGo3STBQQ0xXWEk4UDBqeG43SUR2ZEgxQ0JUSjNCenpmNmw2dlFhSnhqRVhoVjBURFAtaFR4dEhQTjRDRTZSNE8wMXN2V18yWndtS3NDYlFzTl9Md3dEMjlsOTVsbUQ?oc=5",
+      "published": "Fri, 04 Dec 2026 17:21:24",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "İnegöl Devlet Hastanesi sağlık turizmi eğitimine katıldı &nbsp;&nbsp; Okur Gazetesi"
     },
     {
       "title": "Kemer Devlet Hastanesi uluslararası sağlık turizmine açılıyor - Kemer Gözcü Gazetesi",
@@ -83,24 +101,6 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "TÜRKİYE'NİN PETROLÜ TOPRAĞIN ALTINDA - TUGAY TOYDEMİR &nbsp;&nbsp; Antalya Son Haber"
-    },
-    {
-      "title": "Ali Gümüşhan’dan Afyonkarahisar turizmi için önemli mesajlar! - Gazete3",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQenpVR3hjd3JUcjk2bG4xenlTMXlLTG9RcVlzMktiR0YtQmZwMDNSdm1ndHo4am82WUEzRGxFNHdZc1ZCbE9fWC1ZTDlSUVZGT3RCX0JrS1JFLWFMQk80cHN2c0V4MVNETEh0TjNYcFkzalVRNkFHTzJkR2tnU0dLejJVUzY5ajRldjJ0WDFXYmhZVFhnVnNMRGozaXA5cGV4TkEyaHQtem12YkVTY2I2SVFic2JvRVh2ODNhU0duUWFTakZKVzhEcjNPM3pSUlpIVDFmTFBoZ2lWdw?oc=5",
-      "published": "Wed, 16 Dec 2026 07:13:04",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Ali Gümüşhan’dan Afyonkarahisar turizmi için önemli mesajlar! &nbsp;&nbsp; Gazete3"
-    },
-    {
-      "title": "Mansour Bahrami Saç Ekimi İçin Türkiye’de - Akdeniz Gazetesi",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93bDRoQk94SkdaaXBfTjdtY3NTSzg4ZmJpTnlPb3JpRzdOZjlnYjFHYmNzRXlJZm9CWVNXdU1PY3J2OHB5dVY0S2JLQkpUWHM2WUUyQXJYVURUU21MNkdFaEJlR2JKbjQzR1B6UlRtX3FzMFg2TjNfOVRqazc?oc=5",
-      "published": "Fri, 11 Dec 2026 02:30:00",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Mansour Bahrami Saç Ekimi İçin Türkiye’de &nbsp;&nbsp; Akdeniz Gazetesi"
     },
     {
       "title": "Japan",
@@ -157,58 +157,67 @@
       "summary": "Updated information about electricity and water (‘Safety and security’ page)."
     },
     {
-      "title": "Übersicht zur Visumpflicht bzw. -freiheit bei Einreise in die Bundesrepublik Deutschland - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWVGQ1hxeDlHZlhxYkxGaTh3UVNlcy1pWUN6OVR1WURvZng0R0YtTkNNc1RqcVQ2dU15dExsT2ZrRmhLY3ItVkpwSEdXVlhEaXRkQTR3bk5XSmNLRzF5ZVZkVDJtZnVUYTMtU0FuX295UU9lYVgwZmNBaEZBeG9vMEhwWi04Y0t0SkhyN2hTVHQ0UXd1QU5fV0hweVJ1X3d0?oc=5",
-      "published": "Wed, 03 Jun 2026 07:00:00",
+      "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
+      "published": "Sat, 30 Sep 2017 16:56:55",
       "lang": "DE",
       "lane": "international",
-      "summary": "Übersicht zur Visumpflicht bzw. -freiheit bei Einreise in die Bundesrepublik Deutschland &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Phishing-Radar: Aktuelle Warnungen &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Auslandsportal: Visa schnell, einfach und sicher online beantragen - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUZuREFJV1hFTndIcUhkU0lOaGp1Vl9LSk9HWWlOZmZPdmJjeVhsRWxsQUxEd1ZrZDI0LVViaHVYR09GemlvNXBnVV9kY3pxa3NNb01lR3I3Z0FjUnJOZ3NQSFpxUTFIcTNyd09LbWtBdlo4SWZ6aV90Nmt4QVczdlRFaw?oc=5",
-      "published": "Mon, 15 Jun 2026 07:00:00",
+      "title": "Betrügerische Vermittler von Festgeld-Angeboten - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ1ZUWXAxVnNxM1hXTjN3Ry04RmEyNDhJM2VJdkNkZ3BlRElfaHFLR0NveTB4cVFhWE1zVjBNV01jT0RoZGNmUTVsRV9DbDJPZGhqTFlwdTNHOTdnVkFGNEVWRzE5VnJvazFFMUxzWFkteFh2QXFKSW5IUENfQ0RkQ2FhamYyWGp1ZFNhTjJfU3FiNE92SXd6aEJZQXQ0YXM?oc=5",
+      "published": "Wed, 14 Oct 2026 07:00:00",
       "lang": "DE",
       "lane": "international",
-      "summary": "Auslandsportal: Visa schnell, einfach und sicher online beantragen &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Betrügerische Vermittler von Festgeld-Angeboten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Auswärtiges Amt - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DR2g5dVN1Z3U1OElkLWExTnFoWWZYWEUzUHFCMFFxbWFMZDJfNm82UWU3R3Z5WGdZOW5rVExvZHUwTUZkUWVv?oc=5",
-      "published": "Fri, 16 Jun 2006 20:11:47",
+      "title": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzhXV0t1cUhmWExDZmhTa0prV1VuTWVpYXNJLUpYWWItajM2VjBaNFNFNmNIdEs0aHhxcHZBZndwbHZHWkQxNDBpRkxWdVBYbU8zU1piOEV3UkxiZFpPenV4S19sdjd6cGZ1OEpkdmk1dm02c1dqQ2JPRjctbHZvTXJ3SkVpQ2ROeUtPR2pzRExsbHNMQmtTMGdZVzRuWmE2ZmF4dktLcXdVbG9ocERVT09tcWp3Y19qUFBTdWY3bElMZ3ZxS2ZkX01HcFdMbXpJR2hlaE9pV2J2bzBxa1dqVjVFTQ?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00",
       "lang": "DE",
       "lane": "international",
-      "summary": "Auswärtiges Amt &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Außenpolitische Themen in der Regierungspressekonferenz vom 16.12.2026 - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeDVJMklLbkpQY3BqWWxuQVZ3VUJRWVpKVXkwNTNxTmFnTUtvVEJuSEdGYnhrTnc3aUdJU2xCWDltR2lzU0s5ekc1TkZlUFd3cTR6aXVvQmhvSmNBcmdsS09lUVZxQkJBNlM3SFU0RWtJVWFsLWFDRmJVNWpnWFRMWmZXUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 07:53:52",
+      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
+      "published": "Tue, 14 Oct 2025 07:00:00",
       "lang": "DE",
       "lane": "international",
-      "summary": "Außenpolitische Themen in der Regierungspressekonferenz vom 16.12.2026 &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Außenpolitische Themen in der Regierungspressekonferenz vom 14.12.2026 - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzE1M1c4OUtlOHJkVXpLWWt2SDA0TFc4TW1BckFvc2phOEUtbUNTZ2Zuc0FJRlhVUG1uak9nOFZ1VUljQ3I2Q3RWbEFZT1NtUWNSM0l1bzFxelhrTjN4WkhlUXpWSXhfMWx5RjdjMHBhbzBaenVWX0UxdjI5MXZYTDZhVQ?oc=5",
-      "published": "Mon, 14 Dec 2026 08:00:00",
+      "title": "Komplikationen bei Behandlungen im Ausland - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtiQ2tSbEp6Q09SRHRhY0RwX0U5VkhMVVFydFZkck1MY3hyUHhxT1Jxb0R6cE9VVDFxR2lELWdEMndjRkgwbEdMMGdaeGl4VmVwUEtWbllUdnRYWHRXMm01c0dOcmtpTnQ3d3Y5SzFTc1RReUl2VWswczdnTVdwZkRHREIweHRDUHdxcllyZW1QRTg2UTVWa21BU1MtUnZpMDZKcTRaSWRnc0tVZEZ4RTZIUzFKS0lLbU5JQVo0QXZuSXVLSjhGNmpyODI?oc=5",
+      "published": "Tue, 09 Jun 2026 12:41:20",
       "lang": "DE",
       "lane": "international",
-      "summary": "Außenpolitische Themen in der Regierungspressekonferenz vom 14.12.2026 &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "EU-Außenrat in Brüssel: Ukraine-Unterstützung, Nahost und Europas Partnerschaften im Fokus - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV1ZFTjBhaUY1djY0VWRkWk8xTEdBQ21JLXNXdmZSWEx5blBCVlEyZmhfVS1kTmNuUVNHcnJNTkRtZlF0TnJ4TUFrTEc1cTkzOUJFSUpXWDdWbmZ5YUJQeVhXT1NEZVZlOTJrUUMtRW9nMGxaa2pFeG8yd2NfenZZZDI4a3RlOV9DcTFyTmRR?oc=5",
-      "published": "Mon, 14 Dec 2026 10:32:32",
+      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
+      "published": "Tue, 09 Jun 2026 14:17:13",
       "lang": "DE",
       "lane": "international",
-      "summary": "EU-Außenrat in Brüssel: Ukraine-Unterstützung, Nahost und Europas Partnerschaften im Fokus &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "هل اقتربت ساعة الصفر؟.. كوبا تحدّث دفاعاتها تأهبا لعمل عسكري أمريكي",
+      "source": "Al Jazeera Arabic",
+      "url": "https://www.aljazeera.net/news/2026/12/18/%d8%b9%d8%a7%d8%ac%d9%84-%d8%b3%d9%8a-%d8%a5%d9%86-%d8%a5%d9%86-%d8%b9%d9%86-%d9%85%d8%b3%d8%a4%d9%88%d9%84%d9%8a%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d9%8a%d9%8a%d9%86?traffic_source=rss",
+      "published": "Thu, 17 Dec 2026 23:22:49",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "نقلت شبكة &quot;سي إن إن&quot; عن مصدر مطلع أن مسؤولين أمريكيين أجروا مناقشات أولية بشأن نقل القيادة الكوبية إلى بلد ثالث مثل تركيا، لكن الجانب الكوبي رفض هذا العرض."
     },
     {
       "title": "هل يدفع المغرب وتركيا ثمن قانون “صنع في أوروبا”؟ - الجزيرة نت",
@@ -256,15 +265,6 @@
       "summary": "بيسنت: واشنطن لن تبيع الصين رقائق ذكاء اصطناعي أكثر تطورا من \"H200\" لإنفيديا &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "النفط يرتفع بأكثر من 2% مع تصاعد مخاوف الإمدادات - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPLXoyMGItSS1CczYzZVZPRTFzYkNYNmphNnZSdndmOFN3STBMbGJkcW1CTUdoYllRWXF4SllVWlpzUFZBZFktcUFjcjdwOUE0TE80dUw4RWhaZVE1eWJMaFpIN0VweU1FVkU4akxvbkdXb1hhZG8xOXJHSUlxWnFWeWowdHotam5XRXJhcEZaMEhwU25EYV9jYzVBVzVyS2Q3YTFmNHpFcUYta2daTWpkcUIzNXlzbC0tdEhJMjNQMXZkdzNJMnRDUFl0N0Y5RkdWS0FBcFNCc3VOY0VlaEZMeHA5dFZOeUpJd3ZzTXp2QXBOTnFlU2Z0Y21wSVd6TkV1ZWtvY2F3Wlk0ejhIVGJjSF9kZS03RXluMVFqb2wyMGNqMUxkZVo4UHpwdFRsNGJtMjdLSFdNby1Oc1JIV1Z5RzJwMFV2Yk5ObTJZbGVn?oc=5",
-      "published": "Thu, 17 Dec 2026 07:11:26",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "النفط يرتفع بأكثر من 2% مع تصاعد مخاوف الإمدادات &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wSkdFSTZ3T0Q0UW9vRjFoTXplZlZudm51VVk4TmFIanNBdDl3cVlfeDBYRzlOcWhSVmwzVUtUMXlMUW05eS1GOUR3cGFHdkNMZ2hFeVp6UlZHMHBzNU1EWk1xdlZoZ9IBcEFVX3lxTE5vNnl0MGJlQ0xreV9KanNnbUphcUxBSlpIclk0bkVvVGNqcnZiZjJxbDRSeHdiYXNROWZIUkhLVTVtbjBHVUNRODBySFBKcnFZcV9QOE81WFIweTVDUXk5VHIyRjQtYjNLV1p1cWhYTGs?oc=5",
@@ -281,6 +281,15 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Виртуальная карта Турции для россиян: как оформить и пользоваться - РБК Компании",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3hXY3I5TFBqX09pa01BQjhiUE9pZW9XQ3VGYjNNTG1wZm5FcFZFQ09JOGU5SHRRNVJ0ZGdtTHRrWThnUVBSSWJ2SlVTaTdkVUVYaEU5akd6QTR6eDhZenppVGVHRGw1aXpMc3E4VDRudEdBdXJ0Vmc5N1YzY0VyRmcyWlEyemc4NFQwT1dKSk9vTFJGVjFrU2FNaVFpY1YyNHdQNjZBc2ZuWGPSAXtBVV95cUxPU0VoWHMwOFpwaUhYZjMyUFh6eHp5U2hnOHhMUFdtM3Y0eXo5R1d3T1hVcC1LQ1ZuWDdQby0wdVpacTNTcFJ1T3c2a0x5c0xWaENXMktlR0lmQURNNGpLY0pBd28wRmczLXh1OG5zX2Z1bEZsTzlRLS1IOEU?oc=5",
+      "published": "Wed, 16 Dec 2026 08:49:28",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Виртуальная карта Турции для россиян: как оформить и пользоваться &nbsp;&nbsp; РБК Компании"
     },
     {
       "title": "Россияне снова стали лидерами по покупке жилья в Турции - РБК Недвижимость | Новости рынка недвижимости на сегодня",
@@ -308,15 +317,6 @@
       "lang": "RU",
       "lane": "international",
       "summary": "БПЛА атаковали три турецких судна с мандаринами в Черном море &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "Песков сообщил о контактах России и Турции по вопросу С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DNXFXMTdhcjE4bnE2MkdkX2NKNkNoNHJUMkZFOWtMeHBEWl9GcjN4Zld1MTBCTUhlelVNZ2ZwakFlMlZJOTRpaWE5UmpLTm5ya0dYNEp3TlFPZDU0bEJKSlJ2UzNwVkpVUjZzaU9pNkfSAXBBVV95cUxNQzVxVzE3YXIxOG5xNjJHZF9jSjZDaDRyVDJGRTlrTHhwRFpfRnIzeGZXdTEwQk1IZXpVTWdmcGpBZTJWSTk0aWlhOVJqS05ucmtHWDRKd05RT2Q1NGxCSkpSdlMzcFZKVVI2c2lPaTZH?oc=5",
-      "published": "Tue, 15 Dec 2026 10:14:02",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Песков сообщил о контактах России и Турции по вопросу С-400 &nbsp;&nbsp; РБК"
     },
     {
       "title": "بازار مسکن ترکیه خلوت شد",
