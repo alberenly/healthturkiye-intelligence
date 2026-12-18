@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:34:21Z",
+  "generatedAt": "2026-12-18T15:29:51Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -94,13 +94,22 @@
       "summary": "Kemer, sağlık turizminde uluslararası adım attı &nbsp;&nbsp; MİA Haber"
     },
     {
-      "title": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı - Kocaeli Ticaret Odası",
+      "title": "TURİZME VE SİNEMA FİLMLERİNE İLİŞKİN DÜZENLEMELERİ DE İÇEREN KANUN TEKLİFİ TBMM'DE - TBMM",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXM4c044MHJqemo0NWVXY2M5WFFFQmdzX1FaQUFqVmdzZW0xdzFNQ1NneFZ6VmJ2dXRDYk51Z2tla1Y3TmVnSjJpdFFsTlJHODZ1dmtGTzlvNmRMRXd3bkZIVko3ZEhyX1dNeGR6UzNwYml6QXYtaXM3Ry1aeEdWSmFBVEVlRFlQYmtlemxfc2dMd0trc0xBbThEOG91Q2VDR0QyQmt3?oc=5",
-      "published": "Wed, 09 Dec 2026 11:08:50",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTdvTXJQV056bDFiYVpvamFuU2VfWk4zRERaUzZfd3g4TVB0OTl3RGtISUYxQWFsZ3F1RlZpRXlFcnRfa0tsbzhpMVFRMmVRcVFfN3ZMeVNYbEtqZGlvYXNSVXFxbGViam1FcndmaG5IdkV1YlVBRkZSSnpfaDVPZVRyQ3R1ZDg?oc=5",
+      "published": "Fri, 18 Dec 2026 13:41:15",
       "lang": "TR",
       "lane": "turkiye",
-      "summary": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı &nbsp;&nbsp; Kocaeli Ticaret Odası"
+      "summary": "TURİZME VE SİNEMA FİLMLERİNE İLİŞKİN DÜZENLEMELERİ DE İÇEREN KANUN TEKLİFİ TBMM'DE &nbsp;&nbsp; TBMM"
+    },
+    {
+      "title": "Switzerland",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/switzerland",
+      "published": "2026-12-18T15:20:48+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "New information about potential delays at Swiss airports during the winter ski season (‘Warnings and insurance’ page)."
     },
     {
       "title": "France",
@@ -146,15 +155,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "Updated information about the state of emergency ('Warnings and insurance' page)."
-    },
-    {
-      "title": "Panama",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/panama",
-      "published": "2026-12-16T16:19:55+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Removal of information about an earthquake in Panama ('Warnings and insurance' page)."
     },
     {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
@@ -220,6 +220,15 @@
       "summary": "أكد مسؤول تركي رفيع أن بلاده تتابع عن كثب الأنشطة الجارية في إطار «حلف مكة الدفاعي»، بما فيها خطوات إضفاء الطابع المؤسسي عليه، وتواصل تقديم الدعم اللازم للرياض."
     },
     {
+      "title": "هل سيضحي المغاربة هذا العام؟ أزمة الأغنام تعيد الجدل إلى الواجهة - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOS0RTdmNneHl5QzdMc2N3ZV9DOHo4YUwzeEV6eG8teFZ6Y1ZGeThaZlZnRWMzZWFhUmQ0SmxMdkZfOFpFcHRvQlVqTnJta2E4MW0wLWcxaXBHWjFGUXFYTlVlYnAtdmd5UGcySU5GcFZYQjRueUYzTkdZdGxZeDUxYXRlYmJXMXNaMFFXYjdJeFpPMGQ5LVNTN3k3ZVJULWF4ODZiOTg3ek91dUF5TGdYSEtyOXpBUUlmQ3RORjAzZ3Nnb0NHc2dYUl9aM1I1Y20yRWJNSGtpQTh0aXpSal9SZXN2R1RGSi02Q3VUZUNEUEg0eUJja3N4a0ZEOWpUTU9IWGVMelpyYk5CY2Q1dnpSc0t5bVB1Nm93UXFuOTBCTjVVVF9XMDRCTjRyc0hkSGlROVE?oc=5",
+      "published": "Thu, 17 Dec 2026 22:16:03",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "هل سيضحي المغاربة هذا العام؟ أزمة الأغنام تعيد الجدل إلى الواجهة &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "المركزي الأوروبي يرفع الفائدة إلى 2.75% ويزيد توقعاته للتضخم في 2027 - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNdlpZcE9CVXltRjRSN0psV3FIU0M2YldYcnpUTmI2LThaRUJJdy1IWXhUb0xQRGtyOUpwWHoxX2dwdl9HNXhzTEdyTkdOZFpxZFlvTFhxYnFHZm9yQVJUX2lTbGlsVmVVVUNjTEE1d05HXzBqNDNvWG9Ya2JsVjNIN2FFRDU0cjA5VWhYR2UydDAtQ3FlXzVaTkZwQUhnb2YzU2MxVUlvRVNzSTlxRlJGRklZNXlyZkFmdVJic1ZTOE1hUmRya2JWb3NHVkR5dkdVSDBvV1lWbENJc0hNdlpTZXZyLWVndFBWYTh6TWdtM1FpQ2V1QVo4MVlsekp6b1UzajNyay1HWkx3VElFWTBFQ0tIWUxVUlZpLWItY3Bpb1NnZlpZYUVCMzlWYkdiY1FRc2xsSm5QN0lfLUgtWF9wLWdOajdmbUd4SDRsTlpIaw?oc=5",
@@ -227,6 +236,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "المركزي الأوروبي يرفع الفائدة إلى 2.75% ويزيد توقعاته للتضخم في 2027 &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "أوروبا ترفع الفائدة.. كيف يصل أثر القرار إلى جيب المواطن المغاربي؟ - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOakkxLWV5NWNfQURJekFEdW5ULTNaU05HaVVTbUxZTDE5VGlnOUNqWElGbXExc1I2NmZfVTJzY0Myd0c3U19IRFdnZElLS3hob0dxRHp0YTRfN2o4eEpualhLQkVlN3NqR1A3U2VtVE84OTdUWlMwVFNVYmNpS28wcjBhUnItTDc4WGc1VHE3TFdjbmd1Q3dNdWFreUE3eXJBVF9PX2VCbjFKc3V5bU1vT05Ia1JBTWl1RTZkTWNZTjlqSFpKMlNUQ0VpckprMGJxRHNHVHdTQWZmNGNnX3dQemFlby1aX0kwaXRMMTViRjgxbndWeHNBaXVJdk1GODNhT2liTnlDTVJZTllfV3JHbWoxeEJMMHRVZFFNa3VOZ0hlbTlGcVVNM2loM1dfTGFGZkpzTi1na0hpazE4OEhlRVZWZUIxcXJ5WVZyd3dOVGk5blcweFNaMnpxTzlqbjA5ZG1N?oc=5",
+      "published": "Fri, 18 Dec 2026 14:14:00",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "أوروبا ترفع الفائدة.. كيف يصل أثر القرار إلى جيب المواطن المغاربي؟ &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "مؤشرات متزايدة على التعافي الاقتصادي.. لماذا لا تنعكس على السوريين؟ - الجزيرة نت",
@@ -241,28 +259,10 @@
       "title": "اقتصاد عربي - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TZUhMYTcxdkNuMnF3V3pMdkZPOWZtaktISHlUVzZkbm1RZVZsRjd1Ykd3bTFoMGxFMGxhMnBRTy1CZE9HbGROXzRWMGt2VndoeEY1WG45Wkg4TFM5Mnc?oc=5",
-      "published": "Thu, 17 Dec 2026 22:04:38",
+      "published": "Thu, 17 Dec 2026 21:59:18",
       "lang": "AR",
       "lane": "international",
       "summary": "اقتصاد عربي &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "اقتصاد دولي - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PTEJZV0F2MUNwSVV3Y09GU28wNnFMVTN5ZldnWUxRVjA3OUNyNV9ZQTZRV3EzdlRKQ1NlVlYtd0RDNE9wcDZpR0F3d05RYkpxZXl0Q2pEQW0zdE1QT2Jr?oc=5",
-      "published": "Thu, 17 Dec 2026 18:18:45",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "اقتصاد دولي &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "النفط يقفز بأكثر من 3% مع تصاعد الهجمات على الناقلات - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOeEV6bEl0YmdaQ0dCWDB3eWNyU1NfOE5jbmU5TU51cnZ2MnpKaXJDN3RoQVROOVliNkczTVZkVEdCMHJ2cVo3OUVPaExkSlUtYmp5ZFFuM0lobEpGN0t2bk5QeGNJYmtpOXdabG5ad1luN3QzbUFMdnJOQlpDVGRKM2cwM0NxaTloVVVCZ3hZTXUwZXNZZ014ZUJyYmlld29Qakx1SHItRHZjalhYWm5lazlzOXhTa1BXc1E5ekMxd3JONjNneF94ZXIzOW9sTGF5Z0dJbHFyaDhxRUdyVnhrNDhDdnNueW02RmF6T3pWdVhhUmhPYXB2ZklpUUJsRXFBanBfWm4ycHNZUloyZThPVUpSaTJlZjUzV1drdE9GSVUzMlRCVkJaREpER0tuYVVwWjEtTTJjWUdndXEzLThqcFp2eF8waEdQZWhieGE4V01kZHVNdEE?oc=5",
-      "published": "Thu, 17 Dec 2026 20:32:41",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "النفط يقفز بأكثر من 3% مع تصاعد الهجمات على الناقلات &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
@@ -292,15 +292,6 @@
       "summary": "Виртуальная карта Турции для россиян: как оформить и пользоваться &nbsp;&nbsp; РБК Компании"
     },
     {
-      "title": "Трамп заявил о достижении договоренности с Турцией по С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMGoyRnY3VUFsVlFJWDRPVUdpRzBudXpTdUxIOTAwMmM3eE95ZGVmcDV0eWdLemxfS2U4Q05aS1VPUVhZVnA0U1lRMFR5UW9NUDBjTVhCVnZjV3lQSHJwaEZLeDl6anJzanlZZ2Z4UElCRW9kdVFVLXNrRdIBe0FVX3lxTE1sMGoyRnY3VUFsVlFJWDRPVUdpRzBudXpTdUxIOTAwMmM3eE95ZGVmcDV0eWdLemxfS2U4Q05aS1VPUVhZVnA0U1lRMFR5UW9NUDBjTVhCVnZjV3lQSHJwaEZLeDl6anJzanlZZ2Z4UElCRW9kdVFVLXNrRQ?oc=5",
-      "published": "Mon, 14 Dec 2026 20:20:47",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
-    },
-    {
       "title": "Россияне снова стали лидерами по покупке жилья в Турции - РБК Недвижимость | Новости рынка недвижимости на сегодня",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hcFppbHBHdlY0ZmthVmk2anRCZ0k5RHpVNmd3d1ZkSVhFbjd6OGgxaXJCWjAwTE5oZWRWREN0WnRublMtVWVYSlJYcF9mV3Ztc0NzbF9paFZ2YUNscFdBetIBZkFVX3lxTE9VdG5wVkdQeWJHVnFvbm5fT0ZQZENHR25jN09heXl1ZUxJR3FHSXQ2OWZoTXBxZThQYXVNQlY0UEw4SWNkbUU2SFcyR3R2M3ZJYlZscDY2SmpvZXdjd3lxNWl0ZjhMQQ?oc=5",
@@ -317,6 +308,24 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Песков сообщил о контактах России и Турции по вопросу С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DNXFXMTdhcjE4bnE2MkdkX2NKNkNoNHJUMkZFOWtMeHBEWl9GcjN4Zld1MTBCTUhlelVNZ2ZwakFlMlZJOTRpaWE5UmpLTm5ya0dYNEp3TlFPZDU0bEJKSlJ2UzNwVkpVUjZzaU9pNkfSAXBBVV95cUxNQzVxVzE3YXIxOG5xNjJHZF9jSjZDaDRyVDJGRTlrTHhwRFpfRnIzeGZXdTEwQk1IZXpVTWdmcGpBZTJWSTk0aWlhOVJqS05ucmtHWDRKd05RT2Q1NGxCSkpSdlMzcFZKVVI2c2lPaTZH?oc=5",
+      "published": "Tue, 15 Dec 2026 10:14:02",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Песков сообщил о контактах России и Турции по вопросу С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "بیانیه ۴ کشور در برلین؛ تأکید بر گفت‌وگوی منطقه‌ای و کاهش تنش‌ها",
+      "source": "ISNA Persian",
+      "url": "https://www.isna.ir/news/1405092718791/%D8%A8%DB%8C%D8%A7%D9%86%DB%8C%D9%87-%DB%B4-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%D8%B1-%D8%A8%D8%B1%D9%84%DB%8C%D9%86-%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D8%A8%D8%B1-%DA%AF%D9%81%D8%AA-%D9%88%DA%AF%D9%88%DB%8C-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A7%DB%8C-%D9%88-%DA%A9%D8%A7%D9%87%D8%B4-%D8%AA%D9%86%D8%B4-%D9%87%D8%A7",
+      "published": "Fri, 18 Dec 2026 14:56:01",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "وزرای خارجه ترکیه، مصر، عربستان و پاکستان در بیانیه‌ای مشترک، بر ضرورت احترام به حاکمیت کشورهای منطقه، تدوین چشم‌انداز مشترک درباره تحولات تنگه هرمز و تقویت گفت‌وگوی منطقه‌ای تأکید کردند و هماهنگی چهارجانبه را عاملی برای کاهش تنش‌ها دانستند"
     }
   ]
 }
