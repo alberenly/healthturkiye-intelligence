@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:30:36Z",
+  "generatedAt": "2026-12-18T21:24:48Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -40,15 +40,6 @@
       "summary": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı &nbsp;&nbsp; Akdeniz Gerçek"
     },
     {
-      "title": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" - www.turizmdays.com",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1c4ZHdvek83S0p3OTBEcXdzcF9icVpWa1FFWGRWM3VZSzdCbFBfNjkwTnAzQzhMNTEzX2o1YVJxTExnaVBOMUFfSVBfQnVReml5NFpwRWs2eXJUMWdmMDRydjZnZk1fY1hGc24zZnFhMUd6bm9NVmRuZVM3bGVKSTVrNTJoZl9uTDIwZHRiNXl1MVFIZ3pCaEVmRU5RTDA?oc=5",
-      "published": "Fri, 11 Dec 2026 02:25:07",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" &nbsp;&nbsp; www.turizmdays.com"
-    },
-    {
       "title": "Büyük Britanya’dan Sağlık Turizmi Seyahatlerinin Yüzde 43,8’i Türkiye’ye - Turizm Gazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRXN1dno4S0JzSElvUEFHTFNaU2VMRy1PZnc1bHA3XzJvTXZ6S2F6UmRJX3BobVF5YmRYZU5DWjNoamZuLTc2U1VYbGxyakxYVkZzT0pYa3lCblpxYnJXUnVzaHpRZFA3anVkdXBSekdia0FTb0pVRE5rODQyNDFQVV9ZQ3Rnak5uRThucGhiMS1sZFUwV1hqc1Z6Y18zXzlfUUZmUzkwdE14aWxSM2VadHgtRXBDdw?oc=5",
@@ -65,6 +56,15 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Bursa Şehir Hastanesi’nde sağlık turizmi eğitimi - Olay Gazetesi Bursa &nbsp;&nbsp; Olay Gazetesi Bursa"
+    },
+    {
+      "title": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" - www.turizmdays.com",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1c4ZHdvek83S0p3OTBEcXdzcF9icVpWa1FFWGRWM3VZSzdCbFBfNjkwTnAzQzhMNTEzX2o1YVJxTExnaVBOMUFfSVBfQnVReml5NFpwRWs2eXJUMWdmMDRydjZnZk1fY1hGc24zZnFhMUd6bm9NVmRuZVM3bGVKSTVrNTJoZl9uTDIwZHRiNXl1MVFIZ3pCaEVmRU5RTDA?oc=5",
+      "published": "Fri, 11 Dec 2026 02:25:07",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" &nbsp;&nbsp; www.turizmdays.com"
     },
     {
       "title": "Kemer Devlet Hastanesi uluslararası sağlık turizmine açılıyor - Kemer Gözcü Gazetesi",
@@ -88,7 +88,7 @@
       "title": "TURİZME VE SİNEMA FİLMLERİNE İLİŞKİN DÜZENLEMELERİ DE İÇEREN KANUN TEKLİFİ TBMM'DE - TBMM",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTdvTXJQV056bDFiYVpvamFuU2VfWk4zRERaUzZfd3g4TVB0OTl3RGtISUYxQWFsZ3F1RlZpRXlFcnRfa0tsbzhpMVFRMmVRcVFfN3ZMeVNYbEtqZGlvYXNSVXFxbGViam1FcndmaG5IdkV1YlVBRkZSSnpfaDVPZVRyQ3R1ZDg?oc=5",
-      "published": "Fri, 18 Dec 2026 13:41:15",
+      "published": "Fri, 18 Dec 2026 13:45:42",
       "lang": "TR",
       "lane": "turkiye",
       "summary": "TURİZME VE SİNEMA FİLMLERİNE İLİŞKİN DÜZENLEMELERİ DE İÇEREN KANUN TEKLİFİ TBMM'DE &nbsp;&nbsp; TBMM"
@@ -101,6 +101,15 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı &nbsp;&nbsp; Kocaeli Ticaret Odası"
+    },
+    {
+      "title": "Japan",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/japan",
+      "published": "2026-12-18T18:44:41+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Earthquake in Hokkaido and northeastern Japan on 18 December; Risk of another major earthquake in the region (Warnings and insurance)"
     },
     {
       "title": "Colombia",
@@ -148,67 +157,58 @@
       "summary": "Updated information about EES EU-Schengen entry requirements ('Entry requirements' page)."
     },
     {
-      "title": "Sweden",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/sweden",
-      "published": "2026-12-18T16:32:54+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about EES EU-Schengen entry requirements ('Entry requirements' page)."
-    },
-    {
-      "title": "Gemeinsame Pressemitteilung Deutschlands, Frankreichs, Italiens und des Vereinigten Königreichs sowie Ägyptens, Pakistans, Saudi-Arabiens und der Türkei über das Treffen der Außenminister in Berlin am 18. Dezember 2026 - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sMEM2NS1IdEc2bThJNHkycl9mbU9KYUVUV080X2NCX21kbThNTHVvOTlCZ3BjaGVjVUZwU2RfLTYzQmtSV1FrLXVJMGhYNHpUUmZXYk56cE5NV3BkbWhJa1Y3cEVkdGtQUkhR?oc=5",
-      "published": "Fri, 18 Dec 2026 16:26:54",
+      "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
+      "published": "Sat, 30 Sep 2017 16:56:55",
       "lang": "DE",
       "lane": "international",
-      "summary": "Gemeinsame Pressemitteilung Deutschlands, Frankreichs, Italiens und des Vereinigten Königreichs sowie Ägyptens, Pakistans, Saudi-Arabiens und der Türkei über das Treffen der Außenminister in Berlin am 18. Dezember 2026 &nbsp;&nbsp; Auswärti"
+      "summary": "Phishing-Radar: Aktuelle Warnungen &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Übersicht zur Visumpflicht bzw. -freiheit bei Einreise in die Bundesrepublik Deutschland - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWVGQ1hxeDlHZlhxYkxGaTh3UVNlcy1pWUN6OVR1WURvZng0R0YtTkNNc1RqcVQ2dU15dExsT2ZrRmhLY3ItVkpwSEdXVlhEaXRkQTR3bk5XSmNLRzF5ZVZkVDJtZnVUYTMtU0FuX295UU9lYVgwZmNBaEZBeG9vMEhwWi04Y0t0SkhyN2hTVHQ0UXd1QU5fV0hweVJ1X3d0?oc=5",
-      "published": "Wed, 03 Jun 2026 07:00:00",
+      "title": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzhXV0t1cUhmWExDZmhTa0prV1VuTWVpYXNJLUpYWWItajM2VjBaNFNFNmNIdEs0aHhxcHZBZndwbHZHWkQxNDBpRkxWdVBYbU8zU1piOEV3UkxiZFpPenV4S19sdjd6cGZ1OEpkdmk1dm02c1dqQ2JPRjctbHZvTXJ3SkVpQ2ROeUtPR2pzRExsbHNMQmtTMGdZVzRuWmE2ZmF4dktLcXdVbG9ocERVT09tcWp3Y19qUFBTdWY3bElMZ3ZxS2ZkX01HcFdMbXpJR2hlaE9pV2J2bzBxa1dqVjVFTQ?oc=5",
+      "published": "Thu, 05 Nov 2026 08:00:00",
       "lang": "DE",
       "lane": "international",
-      "summary": "Übersicht zur Visumpflicht bzw. -freiheit bei Einreise in die Bundesrepublik Deutschland &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Auswärtiges Amt - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DR2g5dVN1Z3U1OElkLWExTnFoWWZYWEUzUHFCMFFxbWFMZDJfNm82UWU3R3Z5WGdZOW5rVExvZHUwTUZkUWVv?oc=5",
-      "published": "Fri, 16 Jun 2006 20:11:47",
+      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
+      "published": "Tue, 14 Oct 2025 07:00:00",
       "lang": "DE",
       "lane": "international",
-      "summary": "Auswärtiges Amt &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Diplomatische Kanäle öffnen: Europäisch-regionale Allianz tagt in Berlin für die Freiheit der Schifffahrt - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSkNqV2phbjJkaVVWY1Z4VXZPLWZWN1dFNGhUUlhiQTVmVXQ4Z1ZzVW44X2dZTGZKc21abUxERnFVQmtUUWtZS2hULVFocnNZU0FpanJMbGZ6VUFLcEZKbUNFY1o2TldtN2VBWTRZdDEyTWM4NWdJNHFtWmhQckRBT1lkV2dEUXZ3bENV?oc=5",
-      "published": "Fri, 18 Dec 2026 14:06:54",
+      "title": "Komplikationen bei Behandlungen im Ausland - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtiQ2tSbEp6Q09SRHRhY0RwX0U5VkhMVVFydFZkck1MY3hyUHhxT1Jxb0R6cE9VVDFxR2lELWdEMndjRkgwbEdMMGdaeGl4VmVwUEtWbllUdnRYWHRXMm01c0dOcmtpTnQ3d3Y5SzFTc1RReUl2VWswczdnTVdwZkRHREIweHRDUHdxcllyZW1QRTg2UTVWa21BU1MtUnZpMDZKcTRaSWRnc0tVZEZ4RTZIUzFKS0lLbU5JQVo0QXZuSXVLSjhGNmpyODI?oc=5",
+      "published": "Tue, 09 Jun 2026 12:41:20",
       "lang": "DE",
       "lane": "international",
-      "summary": "Diplomatische Kanäle öffnen: Europäisch-regionale Allianz tagt in Berlin für die Freiheit der Schifffahrt &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Auslandsportal: Visa schnell, einfach und sicher online beantragen - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTUZuREFJV1hFTndIcUhkU0lOaGp1Vl9LSk9HWWlOZmZPdmJjeVhsRWxsQUxEd1ZrZDI0LVViaHVYR09GemlvNXBnVV9kY3pxa3NNb01lR3I3Z0FjUnJOZ3NQSFpxUTFIcTNyd09LbWtBdlo4SWZ6aV90Nmt4QVczdlRFaw?oc=5",
-      "published": "Mon, 15 Jun 2026 07:00:00",
+      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
+      "published": "Tue, 09 Jun 2026 14:17:13",
       "lang": "DE",
       "lane": "international",
-      "summary": "Auslandsportal: Visa schnell, einfach und sicher online beantragen &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Außenpolitische Themen in der Regierungspressekonferenz vom 16.12.2026 - Auswärtiges Amt",
-      "source": "Google News RSS — Auswärtiges Amt Scoped",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeDVJMklLbkpQY3BqWWxuQVZ3VUJRWVpKVXkwNTNxTmFnTUtvVEJuSEdGYnhrTnc3aUdJU2xCWDltR2lzU0s5ekc1TkZlUFd3cTR6aXVvQmhvSmNBcmdsS09lUVZxQkJBNlM3SFU0RWtJVWFsLWFDRmJVNWpnWFRMWmZXUQ?oc=5",
-      "published": "Thu, 17 Dec 2026 07:53:52",
+      "title": "Internationales Roaming: Bei WLAN und Mobilfunk Kostenfallen vermeiden - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUTFsNnJ2elJUZ2FUSkIzem1QSGcyTU9WUE9IaTdLWk9KVWNWTVhIX3ZlR0NPWWV0VktkODRxbEZSNldLb2xGUVlBZ0ZFeXJFbE1MenVIT09PRnppSEZlcmZ6SmxJLWU2allYSFM1X0VBdUhGY0ZGdi03T3doTEZaSmUtN3NBRXFFS3E4aS1JMEZ5RUNKQzZSNjB2UFQ0Rlg5UG8yY055aUlKcjQwVUpmNWlJT1Z0d3pPYnM4NHh2RWZvWWxJckVLY0ZhSXZZYkRjbURvNHp4SVd4YXhUQ0lzRnhERkxrV0pNUVE?oc=5",
+      "published": "Mon, 23 Feb 2026 08:00:00",
       "lang": "DE",
       "lane": "international",
-      "summary": "Außenpolitische Themen in der Regierungspressekonferenz vom 16.12.2026 &nbsp;&nbsp; Auswärtiges Amt"
+      "summary": "Internationales Roaming: Bei WLAN und Mobilfunk Kostenfallen vermeiden &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
       "title": "تركيا تتطلع لتوسيع شراكتها الدفاعية والصناعية مع السعودية",
@@ -218,6 +218,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "أكد مسؤول تركي رفيع أن بلاده تتابع عن كثب الأنشطة الجارية في إطار «حلف مكة الدفاعي»، بما فيها خطوات إضفاء الطابع المؤسسي عليه، وتواصل تقديم الدعم اللازم للرياض."
+    },
+    {
+      "title": "للحصول على \"إف-35\" الأمريكية.. تركيا تسعى للتخلص من \"إس-400\" الروسية",
+      "source": "Al Jazeera Arabic",
+      "url": "https://www.aljazeera.net/news/2026/12/18/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%aa%d8%b9%d9%84%d9%86-%d8%b1%d8%ba%d8%a8%d8%aa%d9%87%d8%a7-%d8%a7%d9%84%d8%aa%d8%ae%d9%84%d8%b5-%d9%85%d9%86-%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%a5%d8%b3-400?traffic_source=rss",
+      "published": "Fri, 18 Dec 2026 20:25:48",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "تسعى أنقرة للتخلص من منظومة &quot;إس-400&quot; الدفاعية الروسية وتسوية خلافاتها مع واشنطن من أجل شراء طائرات &quot;إف-35&quot; الأمريكية، حيث لا تستطيع تركيا شراء هذه الطائرات بموجب قانون أقره الكونغرس الأمريكي عام 2019."
     },
     {
       "title": "هل سيضحي المغاربة هذا العام؟ أزمة الأغنام تعيد الجدل إلى الواجهة - الجزيرة نت",
@@ -241,7 +250,7 @@
       "title": "اقتصاد عربي - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TZUhMYTcxdkNuMnF3V3pMdkZPOWZtaktISHlUVzZkbm1RZVZsRjd1Ykd3bTFoMGxFMGxhMnBRTy1CZE9HbGROXzRWMGt2VndoeEY1WG45Wkg4TFM5Mnc?oc=5",
-      "published": "Thu, 17 Dec 2026 21:53:54",
+      "published": "Thu, 17 Dec 2026 21:52:09",
       "lang": "AR",
       "lane": "international",
       "summary": "اقتصاد عربي &nbsp;&nbsp; الجزيرة نت"
@@ -256,42 +265,6 @@
       "summary": "مجلس النواب الأمريكي يحظر نهائيا استيراد السيارات الصينية لمدة 15 عاما &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "النفط يقفز بأكثر من 3% مع تصاعد الهجمات على الناقلات - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOeEV6bEl0YmdaQ0dCWDB3eWNyU1NfOE5jbmU5TU51cnZ2MnpKaXJDN3RoQVROOVliNkczTVZkVEdCMHJ2cVo3OUVPaExkSlUtYmp5ZFFuM0lobEpGN0t2bk5QeGNJYmtpOXdabG5ad1luN3QzbUFMdnJOQlpDVGRKM2cwM0NxaTloVVVCZ3hZTXUwZXNZZ014ZUJyYmlld29Qakx1SHItRHZjalhYWm5lazlzOXhTa1BXc1E5ekMxd3JONjNneF94ZXIzOW9sTGF5Z0dJbHFyaDhxRUdyVnhrNDhDdnNueW02RmF6T3pWdVhhUmhPYXB2ZklpUUJsRXFBanBfWm4ycHNZUloyZThPVUpSaTJlZjUzV1drdE9GSVUzMlRCVkJaREpER0tuYVVwWjEtTTJjWUdndXEzLThqcFp2eF8waEdQZWhieGE4V01kZHVNdEE?oc=5",
-      "published": "Thu, 17 Dec 2026 20:32:41",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "النفط يقفز بأكثر من 3% مع تصاعد الهجمات على الناقلات &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "В Черном море ищут пропавшего капитана загоревшегося танкера ORIS SOFI",
-      "source": "Kommersant",
-      "url": "https://www.kommersant.ru/doc/9203046",
-      "published": "Fri, 18 Dec 2026 20:27:23",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Власти Румынии ведут поиски капитана нефтехимического танкера ORIS SOFI, который загорелся в Черном море к югу от Сулинского канала. Как сообщает Reuters, капитан, гражданин Турции, единственный пропавший член экипажа, остальные 13 человек "
-    },
-    {
-      "title": "Минобороны Турции заявило, что отпала необходимость в российских С-400",
-      "source": "Interfax",
-      "url": "https://www.interfax.ru/world/1137609",
-      "published": "Fri, 18 Dec 2026 21:14:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Турция приобрела зенитные ракетные системы (ЗРС) С-400, когда в них была необходимость, однако теперь Анкара нуждается в других вооружениях, заявил в пятницу глава турецкого Минобороны Яшар Гюлер.\"Конечно, мы многократно обсуждали ЗРС С-400"
-    },
-    {
-      "title": "Восемь стран призвали к прекращению огня на Черном море для экспорта зерна",
-      "source": "Interfax",
-      "url": "https://www.interfax.ru/world/1137607",
-      "published": "Fri, 18 Dec 2026 21:04:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Экспорт зерна через Черное море необходимо восстановить как можно скорее, говорится в совместном заявлении по итогам переговоров в Берлине глав МИД ФРГ, Франции, Италии и Великобритании, Египта, Пакистана, Саудовской Аравии и Турции.\"Главы "
-    },
-    {
       "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wSkdFSTZ3T0Q0UW9vRjFoTXplZlZudm51VVk4TmFIanNBdDl3cVlfeDBYRzlOcWhSVmwzVUtUMXlMUW05eS1GOUR3cGFHdkNMZ2hFeVp6UlZHMHBzNU1EWk1xdlZoZ9IBcEFVX3lxTE5vNnl0MGJlQ0xreV9KanNnbUphcUxBSlpIclk0bkVvVGNqcnZiZjJxbDRSeHdiYXNROWZIUkhLVTVtbjBHVUNRODBySFBKcnFZcV9QOE81WFIweTVDUXk5VHIyRjQtYjNLV1p1cWhYTGs?oc=5",
@@ -301,22 +274,49 @@
       "summary": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Трамп заявил о достижении договоренности с Турцией по С-400 - РБК",
+      "title": "Россияне снова стали лидерами по покупке жилья в Турции - РБК Недвижимость | Новости рынка недвижимости на сегодня",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CMFlrVXhtZl9DaXJUX0lIZTc4azY5RmRPLUplQU92bVJkR2t0dHI4TGhtaVNKTWtzNHhYcmlPMVhSRTBoeThqNHB0OTFkNy1iSXp2LVdKOEhIa2xHSFNRY1JXZHM5X2N5WUZOSWN6amvSAXtBVV95cUxNbDBqMkZ2N1VBbFZRSVg0T1VHaUcwbnV6U3VMSDkwMDJjN3hPeWRlZnA1dHlnS3psX0tlOENOWktVT1FYWVZwNFNZUTBUeVFvTVAwY01YQlZ2Y1d5UEhycGhGS3g5empyc2p5WWdmeFBJQkVvZHVRVS1za0U?oc=5",
-      "published": "Mon, 14 Dec 2026 09:59:00",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hcFppbHBHdlY0ZmthVmk2anRCZ0k5RHpVNmd3d1ZkSVhFbjd6OGgxaXJCWjAwTE5oZWRWREN0WnRublMtVWVYSlJYcF9mV3Ztc0NzbF9paFZ2YUNscFdBetIBZkFVX3lxTE9VdG5wVkdQeWJHVnFvbm5fT0ZQZENHR25jN09heXl1ZUxJR3FHSXQ2OWZoTXBxZThQYXVNQlY0UEw4SWNkbUU2SFcyR3R2M3ZJYlZscDY2SmpvZXdjd3lxNWl0ZjhMQQ?oc=5",
+      "published": "Thu, 17 Dec 2026 07:40:04",
       "lang": "RU",
       "lane": "international",
-      "summary": "Трамп заявил о достижении договоренности с Турцией по С-400 &nbsp;&nbsp; РБК"
+      "summary": "Россияне снова стали лидерами по покупке жилья в Турции &nbsp;&nbsp; РБК Недвижимость | Новости рынка недвижимости на сегодня"
     },
     {
-      "title": "Виртуальная карта Турции для россиян: как оформить и пользоваться - РБК Компании",
+      "title": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3hXY3I5TFBqX09pa01BQjhiUE9pZW9XQ3VGYjNNTG1wZm5FcFZFQ09JOGU5SHRRNVJ0ZGdtTHRrWThnUVBSSWJ2SlVTaTdkVUVYaEU5akd6QTR6eDhZenppVGVHRGw1aXpMc3E4VDRudEdBdXJ0Vmc5N1YzY0VyRmcyWlEyemc4NFQwT1dKSk9vTFJGVjFrU2FNaVFpY1YyNHdQNjZBc2ZuWGPSAXtBVV95cUxPU0VoWHMwOFpwaUhYZjMyUFh6eHp5U2hnOHhMUFdtM3Y0eXo5R1d3T1hVcC1LQ1ZuWDdQby0wdVpacTNTcFJ1T3c2a0x5c0xWaENXMktlR0lmQURNNGpLY0pBd28wRmczLXh1OG5zX2Z1bEZsTzlRLS1IOEU?oc=5",
-      "published": "Wed, 16 Dec 2026 08:49:28",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZXhEWmFmdWdKZ2o1OHV6SXk5NFRCSndrVkJEVlhUMkozUVpBN1dZVFJBMFNYTWhmdFoyUS03M25pWXRKWEY0UVd3NVRJRktQU3lKNFlCb3RhX3BabXlDa2s3eTlfOHlvR3pNZGFYck3SAXtBVV95cUxONzNRZnVzTG1jekg4OHJhNVc4WU1aVWZXclVLQnBKYzNMdHhyeGhDZGpiWFAzdjl5cUEtMXA4UE9QREcxZW9hZXVaY1ltR1FDLWVXam9nejVtdUY3TkdYZnNUdk9Ob0xSWnUwNm5FaWVvZmF2eDlFdDFJa1k?oc=5",
+      "published": "Wed, 16 Dec 2026 04:20:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "Виртуальная карта Турции для россиян: как оформить и пользоваться &nbsp;&nbsp; РБК Компании"
+      "summary": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Песков сообщил о контактах России и Турции по вопросу С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DNXFXMTdhcjE4bnE2MkdkX2NKNkNoNHJUMkZFOWtMeHBEWl9GcjN4Zld1MTBCTUhlelVNZ2ZwakFlMlZJOTRpaWE5UmpLTm5ya0dYNEp3TlFPZDU0bEJKSlJ2UzNwVkpVUjZzaU9pNkfSAXBBVV95cUxNQzVxVzE3YXIxOG5xNjJHZF9jSjZDaDRyVDJGRTlrTHhwRFpfRnIzeGZXdTEwQk1IZXpVTWdmcGpBZTJWSTk0aWlhOVJqS05ucmtHWDRKd05RT2Q1NGxCSkpSdlMzcFZKVVI2c2lPaTZH?oc=5",
+      "published": "Tue, 15 Dec 2026 10:14:02",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Песков сообщил о контактах России и Турции по вопросу С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "БПЛА атаковали три турецких судна с мандаринами в Черном море - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JNHY1MzlUalY3MFNTb1prQzRxcGZzU0k5VzlxLS12VVRNU1hNN01TUHd6eW5BR0ROT3RqeWp4NmZtU0hVRThBVXFkSHNaZWxob3BGZ09rMGNscVpkTFFaTHltdHVMd9IBcEFVX3lxTE9HUk15elpSLTU0RjJkWHczWHVSbFlPNlRSZkl0bEQ5TVlMYV9aTHYzU1NfWGN5aVNBaTJnWThSZXJCXy1vU0VjZkJ6ekw3SEFjazZCRE9HYlBIVXV4RGJqZktBeEJoRjR6emx4cUFlQk4?oc=5",
+      "published": "Sun, 13 Dec 2026 09:56:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "БПЛА атаковали три турецких судна с мандаринами в Черном море &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "В Турции начались аресты блогеров за рекламу Polymarket - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByWkpkb19OY2tGWjJJX1Zzb2lNY2VmaXRiRjhWX0RfSlFWOWhRQ1VqQnpZM0QxellZaWVNdVNZMlJ0dXMtOWxQRnZPRnk5bjNoa2JTRVBodjVUY1BGVHdHT1VzNjVmQdIBZkFVX3lxTFByWkpkb19OY2tGWjJJX1Zzb2lNY2VmaXRiRjhWX0RfSlFWOWhRQ1VqQnpZM0QxellZaWVNdVNZMlJ0dXMtOWxQRnZPRnk5bjNoa2JTRVBodjVUY1BGVHdHT1VzNjVmQQ?oc=5",
+      "published": "Wed, 16 Dec 2026 15:05:30",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "В Турции начались аресты блогеров за рекламу Polymarket &nbsp;&nbsp; РБК"
     }
   ]
 }
