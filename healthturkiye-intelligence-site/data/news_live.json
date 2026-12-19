@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T03:29:17Z",
+  "generatedAt": "2026-12-19T06:29:40Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -29,6 +29,15 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
+    },
+    {
+      "title": "Sağlık turizmi: Britanya'dan tedavi için yapılan her 10 yurt dışı seyahatin 4'ünden fazlası Türkiye'ye - İndigo Dergisi",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43RndYZzIwMkYxbGFWN21VRHZMb2RPYkx1TmhmNjBzQlJSZmJ6RTY2Z0xsR0thaUkxR2dRM01nTTFQbmV5Q3NkYmFWZHRiTjlzLXBZOUdDR2l0NEJnWmg5MnF6RnFmM1dfRXdfWHF0S3dpR1JmSDdEcjVn?oc=5",
+      "published": "Tue, 08 Dec 2026 08:00:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Sağlık turizmi: Britanya'dan tedavi için yapılan her 10 yurt dışı seyahatin 4'ünden fazlası Türkiye'ye &nbsp;&nbsp; İndigo Dergisi"
     },
     {
       "title": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı - Akdeniz Gerçek",
@@ -92,15 +101,6 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Kemer, sağlık turizminde uluslararası adım attı &nbsp;&nbsp; MİA Haber"
-    },
-    {
-      "title": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı - Kocaeli Ticaret Odası",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTXM4c044MHJqemo0NWVXY2M5WFFFQmdzX1FaQUFqVmdzZW0xdzFNQ1NneFZ6VmJ2dXRDYk51Z2tla1Y3TmVnSjJpdFFsTlJHODZ1dmtGTzlvNmRMRXd3bkZIVko3ZEhyX1dNeGR6UzNwYml6QXYtaXM3Ry1aeEdWSmFBVEVlRFlQYmtlemxfc2dMd0trc0xBbThEOG91Q2VDR0QyQmt3?oc=5",
-      "published": "Wed, 09 Dec 2026 11:08:50",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "KOTO’dan sağlık sektörünün uluslararası açılımına stratejik katkı &nbsp;&nbsp; Kocaeli Ticaret Odası"
     },
     {
       "title": "Japan",
@@ -229,22 +229,13 @@
       "summary": "النفط يتجه لتحقيق مكاسب أسبوعية تتجاوز 5% وسط مخاوف بشأن الإمدادات &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "ما سر نجاح صفقة الديزل الروسي رغم تعثر الشحنات؟ - الجزيرة نت",
+      "title": "اليابان تقر إستراتيجية للدفاع بنفقات تبلغ 411 مليار دولار - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOSEtnVklrR1Q1NHZ5aG9jeTk2cmlNcC1YY09BMnMyb3JjUDJPMVFTTEg0N1d6dnpOaVVCbmFGdVBGWVVOVDBDRTFNUkE5bVZqSzU2NlN1V2ZEZlNrUGRVZkhmT2ktakhaREtuRGNBMExycnM1aDFoR0lVNG15UVA3QnpaMk9WUHM3UXhCZGt6dlF2QktWNzlpT2ZWS2tuTTR5Z1QzMkhmXzI4UDYyQ1RxX2pZd3c2djlnVnpra2hnZklYdWdOejNHUGlUZjA1eDZpbjVNcjBvMXBhWGNGWVBISUwwRmtPOXQ1OUt0bE1oZTBBNUdTZVFOQ2pTLWdjakNXMFc0Z1ZpbmNYRDVRUDBQT3lOR2NXOEgxTWZ1cHNaeTJxcFVPcU5MR1pIYVNKME1HWk9naUhOZENiYmlVT2tsOVFhU3dFSmRDdHZIZ2t6TVMweTkzeTRTZ01nUzc?oc=5",
-      "published": "Fri, 18 Dec 2026 18:20:45",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxPSVVUVXRqbGZyOVYxLTNham4tUkhINzdmdFpJY2VERy0xUC13d255TlFQSUVxTXowRFhreTJ1aXVEcHBHZEp4M0s0ejVnc2g5T2YxcXAxbDJFN3ZNamhta1VTUlJtRUtGOEtOdnd5dWJ1LXM1eGxLY1V0RXdETEZfRGlQQXVhb0hGblljU2dqOW54T2s4N212Q0RSMmlGWDhISWNQaURPcnZsYkJNUk9zcmNjMWJDOWU3NGU5X1R5aEVERlRFWHlJcE5uaWs0ZVV0SDA2dUpoRzloOGg0TzJxZzVZY1ZjNWFhaWxkRXBZN3EyS1ZBSFBvUEFVb0NFWFQyRTdycm12SWZPRFlpZ1czX0RKWUVfLWxLeC1IZ1dqd0N6WmFmVmxscUVBTzdkRGk0R2dNWklIeWFxUEp4X1ZneDlGRGVkNV9CRHpuUHVfTkNHUXZPRVduNUItS29EY3RB?oc=5",
+      "published": "Fri, 18 Dec 2026 19:50:27",
       "lang": "AR",
       "lane": "international",
-      "summary": "ما سر نجاح صفقة الديزل الروسي رغم تعثر الشحنات؟ &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "صراع المعادن النادرة في 2027.. هيمنة صينية وأمريكا بدون ضمانات - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQTzlMTjcyVFFYSWFZV0lHV2NHQ3ItZDdoQjVXU0xGUDBkREdCTDZQRy1yNXhITEMyZVpVQ3RVanMtZU5hYnBVMUFhSXVDci00dGlKQ0hWbkN5andKZm5HQ2NXc09NWTU1aXNObkVhY0RTeFdrTGFBYjFnTkFYbHRkOGtPLWhITnFGYkpDLWVXVWxvbHBMYlU1cUJCMnU0ZXFFTFRaU3l0YzVSU09Cam5MeEJqcUxZNUdfZkFQOWNvSEJnOGlUZTRMN2lZbFJ5eWVtV1BoNVM5alRYWElOUG5MQ1FjcjNSdmVuSE1pMU9Sb29ja1UtUzF0eDVjc1ppaGFjQ2R4VkY4V1BWcjJWWG15dlJJUUZ4dnR4NzF1dnpCRVE3NDJZSG1JV0hXMmhNVWhDdm9qYzFpczdYTG54bmhlVzNIalJnZVNmdEVMVWlIdkRMMk1xYVl5ZA?oc=5",
-      "published": "Fri, 18 Dec 2026 17:56:01",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "صراع المعادن النادرة في 2027.. هيمنة صينية وأمريكا بدون ضمانات &nbsp;&nbsp; الجزيرة نت"
+      "summary": "اليابان تقر إستراتيجية للدفاع بنفقات تبلغ 411 مليار دولار &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "احتجاجات لبنان تحاصر الأسواق وتبدد آمال التعافي الاقتصادي - الجزيرة نت",
@@ -265,10 +256,19 @@
       "summary": "اقتصاد إيران ينكمش 10.8% في النصف الأول من العام الفارسي &nbsp;&nbsp; الجزيرة نت"
     },
     {
+      "title": "ما سر نجاح صفقة الديزل الروسي رغم تعثر الشحنات؟ - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOSEtnVklrR1Q1NHZ5aG9jeTk2cmlNcC1YY09BMnMyb3JjUDJPMVFTTEg0N1d6dnpOaVVCbmFGdVBGWVVOVDBDRTFNUkE5bVZqSzU2NlN1V2ZEZlNrUGRVZkhmT2ktakhaREtuRGNBMExycnM1aDFoR0lVNG15UVA3QnpaMk9WUHM3UXhCZGt6dlF2QktWNzlpT2ZWS2tuTTR5Z1QzMkhmXzI4UDYyQ1RxX2pZd3c2djlnVnpra2hnZklYdWdOejNHUGlUZjA1eDZpbjVNcjBvMXBhWGNGWVBISUwwRmtPOXQ1OUt0bE1oZTBBNUdTZVFOQ2pTLWdjakNXMFc0Z1ZpbmNYRDVRUDBQT3lOR2NXOEgxTWZ1cHNaeTJxcFVPcU5MR1pIYVNKME1HWk9naUhOZENiYmlVT2tsOVFhU3dFSmRDdHZIZ2t6TVMweTkzeTRTZ01nUzc?oc=5",
+      "published": "Fri, 18 Dec 2026 18:20:45",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "ما سر نجاح صفقة الديزل الروسي رغم تعثر الشحنات؟ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wSkdFSTZ3T0Q0UW9vRjFoTXplZlZudm51VVk4TmFIanNBdDl3cVlfeDBYRzlOcWhSVmwzVUtUMXlMUW05eS1GOUR3cGFHdkNMZ2hFeVp6UlZHMHBzNU1EWk1xdlZoZ9IBcEFVX3lxTE5vNnl0MGJlQ0xreV9KanNnbUphcUxBSlpIclk0bkVvVGNqcnZiZjJxbDRSeHdiYXNROWZIUkhLVTVtbjBHVUNRODBySFBKcnFZcV9QOE81WFIweTVDUXk5VHIyRjQtYjNLV1p1cWhYTGs?oc=5",
-      "published": "Sun, 13 Dec 2026 05:44:08",
+      "published": "Sat, 12 Dec 2026 18:44:00",
       "lang": "RU",
       "lane": "international",
       "summary": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции &nbsp;&nbsp; РБК"
@@ -310,22 +310,13 @@
       "summary": "В Турции начались аресты блогеров за рекламу Polymarket &nbsp;&nbsp; РБК"
     },
     {
-      "title": "На Тайване выявили первый за 23 года случай заражения вирусом Зика - РБК",
+      "title": "БПЛА атаковали три турецких судна с мандаринами в Черном море - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41NDdINWkwOFJXTHU0NjkxVHZPUjREa21pbF9NWExFSzFsRUxzUThQUWRuNUNGdWlTdFUxWFVHU01EQWhUUnI4TF9iZHdrd0tmay1iRG5vc2pVTkJ5bVI1anB6eUpFQdIBcEFVX3lxTE9nYWsyWTBSYjk1UnRDeGcxQUMxSWlrcHhrX1hGcktLNGtGeHVZc0hyT2pDSmtJdUU1eFk5Q1h3eEhrQXZ1WW9TNGxucXplbDVTNEYzbndGTUNscWw5elhTUy13MUxZaDlQTnZza01mWWU?oc=5",
-      "published": "Fri, 18 Dec 2026 04:48:01",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JNHY1MzlUalY3MFNTb1prQzRxcGZzU0k5VzlxLS12VVRNU1hNN01TUHd6eW5BR0ROT3RqeWp4NmZtU0hVRThBVXFkSHNaZWxob3BGZ09rMGNscVpkTFFaTHltdHVMd9IBcEFVX3lxTE9HUk15elpSLTU0RjJkWHczWHVSbFlPNlRSZkl0bEQ5TVlMYV9aTHYzU1NfWGN5aVNBaTJnWThSZXJCXy1vU0VjZkJ6ekw3SEFjazZCRE9HYlBIVXV4RGJqZktBeEJoRjR6emx4cUFlQk4?oc=5",
+      "published": "Fri, 18 Dec 2026 13:35:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "На Тайване выявили первый за 23 года случай заражения вирусом Зика &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "فیدان: همکاری برای مقابله با چالش‌های مشترک خاورمیانه و اروپا ضروری است",
-      "source": "ISNA Persian",
-      "url": "https://www.isna.ir/news/1405092818898/%D9%81%DB%8C%D8%AF%D8%A7%D9%86-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%DA%86%D8%A7%D9%84%D8%B4-%D9%87%D8%A7%DB%8C-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%AE%D8%A7%D9%88%D8%B1%D9%85%DB%8C%D8%A7%D9%86%D9%87-%D9%88-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7",
-      "published": "Sat, 19 Dec 2026 02:50:50",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "وزیر امور خارجه ترکیه اعلام کرد که در نشست هشت‌جانبه برلین، کشورهای اروپایی و منطقه بر ضرورت یافتن راهکارهای مشترک برای چالش‌های پیش روی غرب آسیا و اروپا تأکید کرده‌اند."
+      "summary": "БПЛА атаковали три турецких судна с мандаринами в Черном море &nbsp;&nbsp; РБК"
     }
   ]
 }
