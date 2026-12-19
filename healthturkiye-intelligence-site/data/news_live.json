@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:29:40Z",
+  "generatedAt": "2026-12-19T09:26:57Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -29,15 +29,6 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
-    },
-    {
-      "title": "Sağlık turizmi: Britanya'dan tedavi için yapılan her 10 yurt dışı seyahatin 4'ünden fazlası Türkiye'ye - İndigo Dergisi",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43RndYZzIwMkYxbGFWN21VRHZMb2RPYkx1TmhmNjBzQlJSZmJ6RTY2Z0xsR0thaUkxR2dRM01nTTFQbmV5Q3NkYmFWZHRiTjlzLXBZOUdDR2l0NEJnWmg5MnF6RnFmM1dfRXdfWHF0S3dpR1JmSDdEcjVn?oc=5",
-      "published": "Tue, 08 Dec 2026 08:00:00",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Sağlık turizmi: Britanya'dan tedavi için yapılan her 10 yurt dışı seyahatin 4'ünden fazlası Türkiye'ye &nbsp;&nbsp; İndigo Dergisi"
     },
     {
       "title": "Kemer Devlet Hastanesi’nde Yeni Dönem: Uluslararası Sağlık Turizmi Yetki Belgesi Aldı - Akdeniz Gerçek",
@@ -76,6 +67,15 @@
       "summary": "Bursa Şehir Hastanesi’nde sağlık turizmi eğitimi - Olay Gazetesi Bursa &nbsp;&nbsp; Olay Gazetesi Bursa"
     },
     {
+      "title": "İstanbul Turizm Derneği Başkanı Kalender Tokat'ta sağlık turizmi hedeflerini açıkladı - Son Dakika",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkk4SVU4QU96WFpWZml3V0Nnanl0a25MdHB2TGwzd1J0LW5oc2pwbUZLRkpyUm1hYTMwUWlUZG9XYkptYmpkODJRUEdWdkNONjc5ajg2NUFrX3M5cGczc1llT09rdnlpbmNUMjZULVp4dVk5UkU0dVBWSzRsaWFzN05NNlU4MFBRRGxQMWg0dEtyR3RsRmdiM19nQXhKZVXSAZsBQVVfeXFMTzdhYmNPTUhVd0tUTVB6S2l3a2M2cndOdEdQbU9NNF9DZkJrQVdkZjYzd3FaWVJrOTN6VXQzY1pLUHF0R0lhUFdnWGIyUDk3SEtMVk1XcEJQQkU3X3BPZElnMmd3UmVZMm51dVpRMDZLWmpGSGQxTkI3UkNjdDNWWDFtSmthTUd1WmRueS02LXl6OWV0SG9iLXh1Z1E?oc=5",
+      "published": "Sat, 19 Dec 2026 09:03:58",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "İstanbul Turizm Derneği Başkanı Kalender Tokat'ta sağlık turizmi hedeflerini açıkladı &nbsp;&nbsp; Son Dakika"
+    },
+    {
       "title": "Kemer Devlet Hastanesi uluslararası sağlık turizmine açılıyor - Kemer Gözcü Gazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdi15MkFDVThROFhUV1FtRVEwdTNfcVFOVmNHMkhIT1JWS1FQdjF6QUNwWFJpT3VINFF6TzdHZnJoN2MwS1IzS2tBaDVKT21YdW42VG5zdVJCY3VpNm9Jblc2eGtPMkdvV0dNTDgtZlU1Y0sxc1lmMms1V3c3Y3NiTGN4aHZCaEFvRTk0WFM0VUdRQ3JQNkd3cHlDWU56aWppb1FiWUFEbWc?oc=5",
@@ -106,10 +106,10 @@
       "title": "Japan",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/japan",
-      "published": "2026-12-18T18:44:41+00:00",
+      "published": "2026-12-19T08:06:07+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Earthquake in Hokkaido and northeastern Japan on 18 December; Risk of another major earthquake in the region (Warnings and insurance)"
+      "summary": "Earthquake in Hokkaido and northeastern Japan on 18 December; Risk of another major earthquake in 182 municipalities in Hokkaido, Aomori, Iwate, Miyagi, Fukushima, Ibaraki and Chiba prefectures ('Warnings and insurance' page)"
     },
     {
       "title": "Colombia",
@@ -157,15 +157,6 @@
       "summary": "Updated information about EES EU-Schengen entry requirements ('Entry requirements' page)."
     },
     {
-      "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
-      "published": "Sat, 30 Sep 2017 16:56:55",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Phishing-Radar: Aktuelle Warnungen &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
       "title": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzhXV0t1cUhmWExDZmhTa0prV1VuTWVpYXNJLUpYWWItajM2VjBaNFNFNmNIdEs0aHhxcHZBZndwbHZHWkQxNDBpRkxWdVBYbU8zU1piOEV3UkxiZFpPenV4S19sdjd6cGZ1OEpkdmk1dm02c1dqQ2JPRjctbHZvTXJ3SkVpQ2ROeUtPR2pzRExsbHNMQmtTMGdZVzRuWmE2ZmF4dktLcXdVbG9ocERVT09tcWp3Y19qUFBTdWY3bElMZ3ZxS2ZkX01HcFdMbXpJR2hlaE9pV2J2bzBxa1dqVjVFTQ?oc=5",
@@ -211,6 +202,15 @@
       "summary": "Internationales Roaming: Bei WLAN und Mobilfunk Kostenfallen vermeiden &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
+      "title": "Zoll und E-Commerce: Einfuhrabgaben für Käufe aus Nicht-EU-Ländern - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMlpkOWVmOFhTVXZCQWFNLUxCdXllTVROQkxQaHRSTWJLSk9CcmhFLVVua3FHYkxIU0xWZGQzQWlMOWFMcWE0WkhVa25YNzNfRVIxQXQxZ3lBaGkyRkxndHIwbmxNRUxHOFozakdXTExxcE9US201aG9XdlhsTGg1ZDNOTDBtU0U3QXdqLWdfU0NpU1ZjR2pwVnN4U3dUY3BIaEdTX2dBRWEzZmM0Y2xCSWVzSDhrSVF5elhXNERBZXF6alFMVHpxX0Y0TllHTDIzSXRyV0hYYw?oc=5",
+      "published": "Mon, 02 Nov 2026 08:00:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Zoll und E-Commerce: Einfuhrabgaben für Käufe aus Nicht-EU-Ländern &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
       "title": "تركيا تتطلع لتوسيع شراكتها الدفاعية والصناعية مع السعودية",
       "source": "Asharq Al-Awsat — Gulf",
       "url": "https://aawsat.com/node/5354144",
@@ -218,15 +218,6 @@
       "lang": "AR",
       "lane": "international",
       "summary": "أكد مسؤول تركي رفيع أن بلاده تتابع عن كثب الأنشطة الجارية في إطار «حلف مكة الدفاعي»، بما فيها خطوات إضفاء الطابع المؤسسي عليه، وتواصل تقديم الدعم اللازم للرياض."
-    },
-    {
-      "title": "النفط يتجه لتحقيق مكاسب أسبوعية تتجاوز 5% وسط مخاوف بشأن الإمدادات - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbGpsdFk3UHY5cXR3SUdzT3huRzZVSlJfSnloQ2FkWC1mUThiQTlUaVVjRGlBZ2RlT090NURKRlpELVZ4bll0anA5NTlNcUF5TThkZ0lxS1lsYzV2UDJnbDdMRUJlVko3Vi1KcDlxR2c5N3FMMWRpc1RZZVlSenFCREtieVVIakNoMFJWMWdpN2FLb1F5T1htZW1QZUlaREdiWTJXenFIU1ZodTRtbVphWHY2dnRTbl9Rd254TldJc2tGMmhKNm94YmlXbTNHZjlEaFVTOThUWU1rMHFBVnM5NGppSnBPRUprekZsaWg1R0w3MHhDYWJlQjU1dGk0dGhMbFJCTVl6enk5M1dDbU9KXzFkT0djZUwzNzZDdWwyMWxCVEdlWnZoUGtGWlVaS2d2RElDN2wzT1M?oc=5",
-      "published": "Fri, 18 Dec 2026 08:07:11",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "النفط يتجه لتحقيق مكاسب أسبوعية تتجاوز 5% وسط مخاوف بشأن الإمدادات &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "اليابان تقر إستراتيجية للدفاع بنفقات تبلغ 411 مليار دولار - الجزيرة نت",
@@ -263,6 +254,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "ما سر نجاح صفقة الديزل الروسي رغم تعثر الشحنات؟ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "أوروبا ترفع الفائدة.. كيف يصل أثر القرار إلى جيب المواطن المغاربي؟ - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOakkxLWV5NWNfQURJekFEdW5ULTNaU05HaVVTbUxZTDE5VGlnOUNqWElGbXExc1I2NmZfVTJzY0Myd0c3U19IRFdnZElLS3hob0dxRHp0YTRfN2o4eEpualhLQkVlN3NqR1A3U2VtVE84OTdUWlMwVFNVYmNpS28wcjBhUnItTDc4WGc1VHE3TFdjbmd1Q3dNdWFreUE3eXJBVF9PX2VCbjFKc3V5bU1vT05Ia1JBTWl1RTZkTWNZTjlqSFpKMlNUQ0VpckprMGJxRHNHVHdTQWZmNGNnX3dQemFlby1aX0kwaXRMMTViRjgxbndWeHNBaXVJdk1GODNhT2liTnlDTVJZTllfV3JHbWoxeEJMMHRVZFFNa3VOZ0hlbTlGcVVNM2loM1dfTGFGZkpzTi1na0hpazE4OEhlRVZWZUIxcXJ5WVZyd3dOVGk5blcweFNaMnpxTzlqbjA5ZG1N?oc=5",
+      "published": "Fri, 18 Dec 2026 14:14:00",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "أوروبا ترفع الفائدة.. كيف يصل أثر القرار إلى جيب المواطن المغاربي؟ &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
@@ -317,6 +317,24 @@
       "lang": "RU",
       "lane": "international",
       "summary": "БПЛА атаковали три турецких судна с мандаринами в Черном море &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "سفر «دختر غزه» به هند و ترکیه",
+      "source": "Mehr News Persian",
+      "url": "https://www.mehrnews.com/news/7047449/%D8%B3%D9%81%D8%B1-%D8%AF%D8%AE%D8%AA%D8%B1-%D8%BA%D8%B2%D9%87-%D8%A8%D9%87-%D9%87%D9%86%D8%AF-%D9%88-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87",
+      "published": "Sat, 19 Dec 2026 09:21:46",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "فیلم کوتاه «دختر غزه» در ۲ جشنواره هندی و ترکیه‌ای حضور دارد."
+    },
+    {
+      "title": "زنگزور، مقاصد بازیگران و منافع ما",
+      "source": "Tabnak All News (~194 posts/day)",
+      "url": "https://tabnak.ir/fa/news/4209216/%D8%B2%D9%86%DA%AF%D8%B2%D9%88%D8%B1-%D9%85%D9%82%D8%A7%D8%B5%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%AF%D8%B1%D8%A7%D9%86-%D9%88-%D9%85%D9%86%D8%A7%D9%81%D8%B9-%D9%85%D8%A7",
+      "published": "Sat, 19 Dec 2026 08:36:05",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "این یادداشت سعی دارد با مروری مجمل بر مسیرهای ترانزیتی موجود، منافع بازیگران را بررسی کند. احداث مسیر زنگزور امکان ایجاد ارتباط زمینی مستقیم‌تر میان ترکیه، نخجوان و سرزمین اصلی آذربایجان را فراهم می‌کند. لذا در ارزیابی احداث راه آهن زنگزور "
     }
   ]
 }
