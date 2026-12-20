@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T21:20:06Z",
+  "generatedAt": "2026-12-20T00:22:13Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -70,7 +70,7 @@
       "title": "Bursa'da sağlık turizmi için dev zirve! - Olay Gazetesi Bursa - Olay Gazetesi Bursa",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMLS1rcjFvOTQtMFc3N19mRnJ1U3ROUDgwWVFIZDdFYnpkZTc2YWk1MS1wT0c4OFFtM0ZIbkJjMnZIU3RycDBINVlzZGdEZ2Z1NTNWMzVHOUdYRTRKSTcxRW9qNkh6amxoSTR0SGppWVVtQmc0Q0hZYtIBgAFBVV95cUxPdFVjM1VrOEtIZkF2Mm1EZnlHdl9OM2dOVm1PS3BwTDI4NTZrOWRvYWJFem9Oa2RFT1RFb0tpUk5sNXZ5ZXBuRExvdVlSWjJXQXVNZjNwY3lGcElKdVJWUEpDMUhwakpPQXkyMnFrWTF2WDc0Zkw4MkdUZmRwbXZONA?oc=5",
-      "published": "Thu, 10 Dec 2026 02:10:11",
+      "published": "Thu, 10 Dec 2026 08:00:00",
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Bursa'da sağlık turizmi için dev zirve! - Olay Gazetesi Bursa &nbsp;&nbsp; Olay Gazetesi Bursa"
@@ -220,6 +220,33 @@
       "summary": "أكد مسؤول تركي رفيع أن بلاده تتابع عن كثب الأنشطة الجارية في إطار «حلف مكة الدفاعي»، بما فيها خطوات إضفاء الطابع المؤسسي عليه، وتواصل تقديم الدعم اللازم للرياض."
     },
     {
+      "title": "زلزال بقوة 5.7 درجات يضرب ولاية وان شرقي تركيا ولا خسائر بشرية",
+      "source": "Al Jazeera Arabic",
+      "url": "https://www.aljazeera.net/news/2026/12/20/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d9%83%d9%8a-%d9%81%d8%b1%d9%82%d9%86%d8%a7-%d9%81%d9%8a-%d8%ad%d8%a7%d9%84%d8%a9-%d8%aa%d8%a3%d9%87%d8%a8?traffic_source=rss",
+      "published": "Sat, 19 Dec 2026 22:39:40",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "ضرب زلزال بقوة 5.7 درجات مناطق شرقي تركيا فيما لم تسفر عمليات المسح الأولي عن أضرار مادية أو خسائر بشرية."
+    },
+    {
+      "title": "العلامات الصينية تنافس دور الأزياء الأوروبية على سوق السلع الفاخرة في الصين - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOeVIzeUJYNkdlQ2dqYkFQcjRNMEZ0cWNkOGNUOFdOamVvcTI3cEdIa1V1MU1HRG9FS1hMeDhDMTlVR25USFNjOTNDNnM2WTJXbmlhQm9lczRmMDJ1bTE1VU41TTZSbWM1STE4VVBhak1Oc1VRUUp6VHZicGRiZmhrWlVDSlhiV21jSFRjNHQ5WHBFQjhXYjJtU0NMMzR6QXkzUGk2NmRnbnVrclhJazFXTjVreDBpYjhPazJVX1hZNEZZRXlONDFZUGJwazBXN0R3RDM1dTFtdXpsai11YjQ2U2gtb2JsZnJ3UFhZd1cxbGoxR2l0eGxxMGgwZ09xQTJXejRTeWlMY3lhQUFGei1MRGZKVE1fUGFBS1drNDJGRTZ0OU45LW9raUwwUEVWT0dSWks2UWFjdXZDN0VwRXdHM3ZYcTZZYmJfektuTzJKSGQ?oc=5",
+      "published": "Sat, 19 Dec 2026 13:44:10",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "العلامات الصينية تنافس دور الأزياء الأوروبية على سوق السلع الفاخرة في الصين &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "عام هرمز.. الحرب التي نقلت صدمة الطاقة من الخليج إلى موائد الأسر حول العالم - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPTTJoaEN4R3Z0eTBocXlOS2tfV3hUaXY3WkJJSDhyQ2czWEdROUJsRllDaWpON1k2SkY0VkN3TVNld0F0QnRPQUQzMlNSUHlDc093anpzekdKRkR4cFNqczNWQkpyYlRWMTBsRFQ0YmpsTVBDTHhUendEQkFES3VJSU92YVRqMWRfVGFhWjdieTRNb3NLOGZpT0Q4LU10MzNCZ0tZdFFhWGdWYnZyRV82RVVNUmNES3ZscDB6RUMtLUlKdHlhTjlVV1g1WTZ2N1VfMmFWcUZnVnUtN3BZekpnQ3I5Zmlad3hFVHNUR1ZCenFHZk83ekJ0ajI5cHhma2lUVXFSeTBEXzlHbFE1N3VxdHRGWmNrNGJSYkNtSll0bjdxLXIzaUQzaTUzejFpOVZ1YlNpX2MtUnh5bHlsVFFnUWdpSVJkYUFwY2lEdDV5UjJNd1k?oc=5",
+      "published": "Sat, 19 Dec 2026 17:12:12",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "عام هرمز.. الحرب التي نقلت صدمة الطاقة من الخليج إلى موائد الأسر حول العالم &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "طفرة تمويل الذكاء الاصطناعي في تايوان تواجه مخاطر متزايدة في 2027 - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQOUhGRFFHbHhtU0VmdWh6Y3RzZDNxMjZkbjBlQnExeUhoY3BlYUN0QW03d3lKUEx1dDZqbVR0RldnMkk4WXdWNlZacTFSdkRJeEZ1eFJLSWhnWVFxTlZicW8zdTFyRjNhTWh3bWJseFNuUUI4dF9TYWEwSFBKSmxhRlBPVjFWNDlhRlhpZ0RfQ3Y5ZWs5VGI3SmhRbUE4YXRab3pvVFVEeWk2NUhjUzBIanBRSVJVQUMtOFVSM0p6S2x6MjM0eXAyM25Ha2M5aVJJbURMam1FOGpHNDZGcl91dktMOV9qUHZ0enVoYUhoNHlYYVRQM1hZUURCQS1UbkxGSnFlMnp2NVltbzZYQ2ZzakVOS2RoODc0UkEwc3pLa1RRTGhVTkpYVVNLWEdBRWpQaUYwZUZ6c1ZFWjhTLVE0WkticjAzU3lHMDM0N3ROdnJHLVBFeE9aZk5GU21FRktXM2c?oc=5",
@@ -238,31 +265,13 @@
       "summary": "عقوبات أمريكية جديدة تستهدف تجارة النفط والبتروكيماويات الإيرانية &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "الذكاء الاصطناعي يضيق فرص العمل أمام الشباب ويهدد الحراك الاقتصادي - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPQ21jcWZNQVN6Nzk5QWp1ZjFfS2RaZnQ4Mm5wQ1MyTXBoV0swMkpuZEVyNTExR2djZ1pVeUdOQVZoLTAwMVFSZmJ2ZjFWd1BqdUdSWlQwbEhiRzJ1N1V6ejdmN01zZXF5WUZDeXhhX0dXSWt6LTFjUVQxbFpRTGlrWXdBQnZZTkhIS1FERVFYclVXemVQZEpfUXJUQTh1VWQxUGVzT1RraWpnS1JDVjBsWFhEbXloaGdxOTg0TXBDcWU5SmdQOHNJVFdtMHBWcTBTR2NBelMyOVdqS3R6b195cDV3WEUtQW8waGg4eEM5MGE1VFF0cllsZDlaajNrdUJvMzRTYzEyWDlfVGpSVXFRWHJ6d1RXSHRMUGo2WGE0TlJ2cERaZU1hbkJlS0d4eHJMM3lRc2JUVjg3QVNZMm5UNjFScVZkVVltcmFVVEtRTzJvOUgwTHhZNmp3?oc=5",
-      "published": "Sat, 19 Dec 2026 12:24:51",
-      "lang": "AR",
+      "title": "Землетрясение магнитудой 5,5 произошло на востоке Турции",
+      "source": "Interfax",
+      "url": "https://www.interfax.ru/world/1137725",
+      "published": "Sun, 20 Dec 2026 01:44:00",
+      "lang": "RU",
       "lane": "international",
-      "summary": "الذكاء الاصطناعي يضيق فرص العمل أمام الشباب ويهدد الحراك الاقتصادي &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "ري الرمال.. كيف يعيد نهر السنغال رسم خريطة الزراعة الموريتانية؟ - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTC15a1ZyVUY5ejlJVzVYN1Y4MXFia0wxMWNqLU5xXzlTaDBGTWNmUXZrVE5penpWNmhTQll0UHg2alc1bENsQlhtVUxiSzljUUlGSkF2WDltT1BnOXBMcnRzUExtUkl0UjBnQzlrNGs1c0UzRFV1NXBQTTdOVHVRa1hTblpybFZEVXhHOG1BRXpZY2h5WndjWEhLNkhEbm40T256c0JHVy1jUGMxRnF6WlJuc3JnSEZVa2VJZ0tuNEVmV0RUOXhGcGE2dWpOVk9KTnk3dkd1ZGE0MS13TElaYklNZ3JGUHBMNTNZNnJvS0ZaNFo5MGRRdGkybWlRdFFFZkNjQlRIX2hGYWNraFlnZGVWWTFVaXdDTi0tYXJSLWdIWEZUYnpMM1NzMGZ0cV9hYlQ3WF9Cdnp0TEJ1V3hTSzZVaw?oc=5",
-      "published": "Sat, 19 Dec 2026 13:34:18",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "ري الرمال.. كيف يعيد نهر السنغال رسم خريطة الزراعة الموريتانية؟ &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "أمازون تعتزم الاستثمار في 12 مفاعلا نوويا لتلبية احتياجات الذكاء الاصطناعي - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNQ0V0bXRBQy1DTjBpY2xvNnF5UENMdGJGdGl4cTdSQm1jbTBYbjlZemVGeGREandBcC1qYUx4dDB0a3J5QllDenFXcHUwQklXNkFGUUItVFltdHZnRm1yY0V1SnRNREVKM200S2ZVYmg3TGtySGc3S2ZiaXk0RS1Jc29oaW0yU0Y0MDdZVXVHNmp6VkdhakQtSjJ4WGZieWZlVFo0OF9XRFVPeElfTHpHd2xIanVaVl9YdThNWlYzSURmdGhKOEdyY3NUVkowUlJLRktSQ0RyUzhnQzNIcDhsejByc3hWNTdXNFQ3ZjJIRHgyUHNMbmNyT0d6aW1ialBuU0xpb0k3VHBvZE1WN2FQdVEzak9oZ0R2WFVjNGFtR0hZOUlNd3ZISUU4NUVVNU9MR21BcTRKVm52ODItaG9SRUtMQW0?oc=5",
-      "published": "Sat, 19 Dec 2026 16:44:15",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "أمازون تعتزم الاستثمار في 12 مفاعلا نوويا لتلبية احتياجات الذكاء الاصطناعي &nbsp;&nbsp; الجزيرة نت"
+      "summary": "Землетрясение магнитудой 5,5 балла зафиксировано в восточной части Турции, сообщил Европейско-средиземноморский сейсмологический центр (EMSC)."
     },
     {
       "title": "Генконсульство взяло на контроль лечение 14-летней россиянки в Турции - РБК",
@@ -292,6 +301,15 @@
       "summary": "Россияне снова стали лидерами по покупке жилья в Турции &nbsp;&nbsp; РБК Недвижимость | Новости рынка недвижимости на сегодня"
     },
     {
+      "title": "Anadolu раскрыло дорожную карту по отказу Турции от С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nU2ZmT25VM1F5X3R2VS0yV25MMXlKUmZtQ3VNNVNTY0xndUpMcUZrV2I1aEE0ZlNwcUl5UFhKODR0cVVqUTF2SEstTzJnWGg2ZVVncnpTSW1qVTR0RGg5aWdheXFlOEVWX1BDa0dUNHU?oc=5",
+      "published": "Sat, 19 Dec 2026 08:03:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Anadolu раскрыло дорожную карту по отказу Турции от С-400 &nbsp;&nbsp; РБК"
+    },
+    {
       "title": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZXhEWmFmdWdKZ2o1OHV6SXk5NFRCSndrVkJEVlhUMkozUVpBN1dZVFJBMFNYTWhmdFoyUS03M25pWXRKWEY0UVd3NVRJRktQU3lKNFlCb3RhX3BabXlDa2s3eTlfOHlvR3pNZGFYck3SAXtBVV95cUxONzNRZnVzTG1jekg4OHJhNVc4WU1aVWZXclVLQnBKYzNMdHhyeGhDZGpiWFAzdjl5cUEtMXA4UE9QREcxZW9hZXVaY1ltR1FDLWVXam9nejVtdUY3TkdYZnNUdk9Ob0xSWnUwNm5FaWVvZmF2eDlFdDFJa1k?oc=5",
@@ -301,22 +319,22 @@
       "summary": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Anadolu раскрыло дорожную карту по отказу Турции от С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU29mUVlzcHJVdjlfd0pBaHNKQnNfOUVDZjE3TzlHTVlXc0stYzFJcTZiMnR5RWJhWFRrWi1nMHowWUxteEhCbEo3d2g5a1RLTUZOYnp4SlN1dDRwUjVOVll5eTFsRUJSeV8wc29XbDMzVnNWMUNpRzNnNWFBSzdQRTlNLWVHLWNu0gF7QVVfeXFMTk9zNDk0TnZfMXBMaEdPSy1vV1lBVEt3UV9hNS1rVkFOZ3A4aXc3LXFFMnlHeUJja1NBc2doSWFlTGc5dWlUcEZuWEU0cnJCU3F2N29QclZzTnhHLXYxZVdIQ0s5RlRhSWl1c204TlRJSFNUTTktM0R6R05v?oc=5",
-      "published": "Sat, 19 Dec 2026 18:40:49",
-      "lang": "RU",
+      "title": "زلزله ۵.۷ ریشتری شرق ترکیه را لرزاند",
+      "source": "ISNA Persian",
+      "url": "https://www.isna.ir/news/1405092919716/%D8%B2%D9%84%D8%B2%D9%84%D9%87-%DB%B5-%DB%B7-%D8%B1%DB%8C%D8%B4%D8%AA%D8%B1%DB%8C-%D8%B4%D8%B1%D9%82-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%B1%D8%A7-%D9%84%D8%B1%D8%B2%D8%A7%D9%86%D8%AF",
+      "published": "Sat, 19 Dec 2026 23:31:22",
+      "lang": "FA",
       "lane": "international",
-      "summary": "Anadolu раскрыло дорожную карту по отказу Турции от С-400 &nbsp;&nbsp; РБК"
+      "summary": "زمین‌لرزه‌ای به شدت ۵.۷ ریشتر در منطقه مرادیه از توابع استان وان در شرق ترکیه به وقوع پیوست."
     },
     {
-      "title": "Песков сообщил о контактах России и Турции по вопросу С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DNXFXMTdhcjE4bnE2MkdkX2NKNkNoNHJUMkZFOWtMeHBEWl9GcjN4Zld1MTBCTUhlelVNZ2ZwakFlMlZJOTRpaWE5UmpLTm5ya0dYNEp3TlFPZDU0bEJKSlJ2UzNwVkpVUjZzaU9pNkfSAXBBVV95cUxNQzVxVzE3YXIxOG5xNjJHZF9jSjZDaDRyVDJGRTlrTHhwRFpfRnIzeGZXdTEwQk1IZXpVTWdmcGpBZTJWSTk0aWlhOVJqS05ucmtHWDRKd05RT2Q1NGxCSkpSdlMzcFZKVVI2c2lPaTZH?oc=5",
-      "published": "Tue, 15 Dec 2026 10:14:02",
-      "lang": "RU",
+      "title": "زلزله ۵.۷ ریشتری در شرق ترکیه؛ وقوع ۲۶ پس‌لرزه",
+      "source": "Mehr News Persian",
+      "url": "https://www.mehrnews.com/news/7048198/%D8%B2%D9%84%D8%B2%D9%84%D9%87-%DB%B5-%DB%B7-%D8%B1%DB%8C%D8%B4%D8%AA%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D9%88%D9%82%D9%88%D8%B9-%DB%B2%DB%B6-%D9%BE%D8%B3-%D9%84%D8%B1%D8%B2%D9%87",
+      "published": "Sat, 19 Dec 2026 22:56:27",
+      "lang": "FA",
       "lane": "international",
-      "summary": "Песков сообщил о контактах России и Турции по вопросу С-400 &nbsp;&nbsp; РБК"
+      "summary": "ترکیه از وقوع زمین‌لرزه‌ای به بزرگی ۵.۷ ریشتری در شرق این کشور خبر داد."
     }
   ]
 }
