@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-21T15:38:46Z",
+  "generatedAt": "2026-12-21T18:31:43Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
+    {
+      "title": "Sağlık Bakanı Memişoğlu'ndan \"organ bağışı\" paylaşımı",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/saglik-bakani-memisoglundan-organ-bagisi-paylasimi/3918820",
+      "published": "Sun, 26 Apr 2026 22:33:04",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Sağlık Bakanı Kemal Memişoğlu, organ bağışı süreçlerinin dijitalleştiği günden bugüne 105 bin vatandaşın dijital vasiyetini oluşturarak bu iyilik hareketine katıldığını bildirdi."
+    },
+    {
+      "title": "Dünya Sağlık Örgütüne göre, 2024'te sıtma nedeniyle 610 bin kişi hayatını kaybetti",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/dunya-saglik-orgutune-gore-2024te-sitma-nedeniyle-610-bin-kisi-hayatini-kaybetti/3917578",
+      "published": "Sat, 25 Apr 2026 11:11:09",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Dünya Sağlık Örgütü (DSÖ) verilerine göre, 2024'te dünya genelinde 282 milyon sıtma vakası görülürken, hastalık nedeniyle 610 bin kişi hayatını kaybetti."
+    },
+    {
+      "title": "Sağlık Bakanı Memişoğlu'ndan İran'a gönderilen tıbbi malzeme yardımına ilişkin paylaşım",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/saglik-bakani-memisoglundan-irana-gonderilen-tibbi-malzeme-yardimina-iliskin-paylasim/3914998",
+      "published": "Wed, 22 Apr 2026 19:05:28",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
+    },
     {
       "title": "Sağlık turizmi: Britanya'dan tedavi için yapılan her 10 yurt dışı seyahatin 4'ünden fazlası Türkiye'ye - İndigo Dergisi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
@@ -76,6 +103,24 @@
       "summary": "İstanbul Turizm Derneği Başkanı Kalender Tokat'ta sağlık turizmi hedeflerini açıkladı &nbsp;&nbsp; Son Dakika"
     },
     {
+      "title": "Australia",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/australia",
+      "published": "2026-12-21T16:56:29+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Removal of information about heightened police presence ('Warnings and insurance' page)."
+    },
+    {
+      "title": "Philippines",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/philippines",
+      "published": "2026-12-21T16:40:34+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about the Mayon Volcano alert level (‘Safety and security’ page)."
+    },
+    {
       "title": "Georgia",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/georgia",
@@ -112,22 +157,13 @@
       "summary": "FCDO now advises against all travel to the Catatumbo region of Norte de Santander Department and against all but essential travel to the southern part of Cesar Department, from Augustin Codazzi to El Paso and La Jagua de Ibirico. FCDO conti"
     },
     {
-      "title": "France",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/france",
-      "published": "2026-12-18T16:35:32+00:00",
-      "lang": "EN",
+      "title": "Festliche Stimmung: Wenn der \"Weihnachtsmarkt\" in Istanbul lockt",
+      "source": "Tagesschau (ARD)",
+      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-istanbul-100.html",
+      "published": "Mon, 21 Dec 2026 17:35:32",
+      "lang": "DE",
       "lane": "international",
-      "summary": "Updated information about EES EU-Schengen entry requirements ('Entry requirements' page)."
-    },
-    {
-      "title": "Estonia",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/estonia",
-      "published": "2026-12-18T16:33:20+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about EES EU-Schengen entry requirements ('Entry requirements' page)."
+      "summary": "Weihnachtlich anmutende Märkte: Die gibt es nicht nur in Deutschland, sondern auch in der Türkei - zur Überraschung vieler Touristen. Dabei hat die festliche Dekoration hier eine andere Bedeutung. Von Isabel Gotovac."
     },
     {
       "title": "Mord an Journalist Hrant Dink: Neue Ermittlungen in der Türkei",
@@ -137,51 +173,6 @@
       "lang": "DE",
       "lane": "international",
       "summary": "Vor fast 20 Jahren wurde der türkisch-armenische Journalist Dink in Istanbul erschossen. Ein damals minderjähriger Nationalist wurde dafür verurteilt. Doch nun sieht die türkische Justiz Anlass für neue Ermittlungen."
-    },
-    {
-      "title": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzhXV0t1cUhmWExDZmhTa0prV1VuTWVpYXNJLUpYWWItajM2VjBaNFNFNmNIdEs0aHhxcHZBZndwbHZHWkQxNDBpRkxWdVBYbU8zU1piOEV3UkxiZFpPenV4S19sdjd6cGZ1OEpkdmk1dm02c1dqQ2JPRjctbHZvTXJ3SkVpQ2ROeUtPR2pzRExsbHNMQmtTMGdZVzRuWmE2ZmF4dktLcXdVbG9ocERVT09tcWp3Y19qUFBTdWY3bElMZ3ZxS2ZkX01HcFdMbXpJR2hlaE9pV2J2bzBxa1dqVjVFTQ?oc=5",
-      "published": "Thu, 05 Nov 2026 08:00:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
-      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
-      "published": "Tue, 14 Oct 2025 07:00:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
-      "title": "Komplikationen bei Behandlungen im Ausland - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtiQ2tSbEp6Q09SRHRhY0RwX0U5VkhMVVFydFZkck1MY3hyUHhxT1Jxb0R6cE9VVDFxR2lELWdEMndjRkgwbEdMMGdaeGl4VmVwUEtWbllUdnRYWHRXMm01c0dOcmtpTnQ3d3Y5SzFTc1RReUl2VWswczdnTVdwZkRHREIweHRDUHdxcllyZW1QRTg2UTVWa21BU1MtUnZpMDZKcTRaSWRnc0tVZEZ4RTZIUzFKS0lLbU5JQVo0QXZuSXVLSjhGNmpyODI?oc=5",
-      "published": "Tue, 09 Jun 2026 12:41:20",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
-      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
-      "published": "Tue, 09 Jun 2026 14:17:13",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
-      "title": "Internationales Roaming: Bei WLAN und Mobilfunk Kostenfallen vermeiden - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUTFsNnJ2elJUZ2FUSkIzem1QSGcyTU9WUE9IaTdLWk9KVWNWTVhIX3ZlR0NPWWV0VktkODRxbEZSNldLb2xGUVlBZ0ZFeXJFbE1MenVIT09PRnppSEZlcmZ6SmxJLWU2allYSFM1X0VBdUhGY0ZGdi03T3doTEZaSmUtN3NBRXFFS3E4aS1JMEZ5RUNKQzZSNjB2UFQ0Rlg5UG8yY055aUlKcjQwVUpmNWlJT1Z0d3pPYnM4NHh2RWZvWWxJckVLY0ZhSXZZYkRjbURvNHp4SVd4YXhUQ0lzRnhERkxrV0pNUVE?oc=5",
-      "published": "Mon, 23 Feb 2026 08:00:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Internationales Roaming: Bei WLAN und Mobilfunk Kostenfallen vermeiden &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
       "title": "تركيا: تراجع مؤشر ثقة المستهلكين إلى 85.6 نقطة خلال ديسمبر",
@@ -202,13 +193,31 @@
       "summary": "أكد مسؤول تركي رفيع أن بلاده تتابع عن كثب الأنشطة الجارية في إطار «حلف مكة الدفاعي»، بما فيها خطوات إضفاء الطابع المؤسسي عليه، وتواصل تقديم الدعم اللازم للرياض."
     },
     {
-      "title": "فرنسا تفرض ضريبة على المسافرين عبر مطار باريس لتمويل قطار سريع - الجزيرة نت",
+      "title": "الصين تتوعد واشنطن بإجراءات حازمة بسبب قيود الرقائق - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOeXQ0LWhCUGwxRjYxQl96QUdJYm5KVHZCUUl5SEt4U2o2NnA0X0dnZ0E1S3B4ejVlY1Q4WTV4Vnp3MmEwSmxUa1pmSTgwR1NlQ3QxRlF1cktTTmhCbWpvVTBPUVgwZmwtTmRVRU02TDFoYmZNNXU3SU1TWVM4dE1haFBxcm9kRHpEM19FTDBZX0RvZjJiSzJKNEtZUk9XY2FPTE1uaWs0M204b2ZBWE1lSFBBRDhKbG9xaUxQRXJpaGZXOVRFajR0RmhDWWV1YlhIX2UydFZzS1ZqNmJBNDBVWW9CaVhVWS1rLXlFdFZ0cDM5bXZjTVJaRWhDNFE0SmlncFdtandwcHNBdG16N1hWRl85ZjVkYzVUSjRsS2pxeDZhZHhWWU1WU2JMd3NrcmRzUXdBLWNPcjY2Vnl3czRfcDNDZ1c2UFVMT3c?oc=5",
-      "published": "Sun, 20 Dec 2026 18:09:39",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOTXJCNHB2LUNEWFBGWTJRc1RKYnQ3RjExMEVFUnJyYl9oX0NLWHMzSTg3NlA0clFKVE1wNURLVVRPVE9EZU9feFhfcXZ2azZtQlpFOHpmYS1PVzFqRXNSLThHNENrZXBZdWxQbWNnVXlacTBjVmJld0M2RkJKb3BsWlh1Slp6TndDSUFQbWlNZEpweXhCUmxZUlh1NFlXenhrUmlvWGVsbm9PZzBsQjN4bk54eFluVmo5T3FFLXZaSFdrcnhNRDY0N3lhZHUwMVJ5a3cxNVktOGplMTNBLThsUjJaT3pmY1dZaDhfTnQ5RGgxaVdCVmNkcHFmRDVOTV9xVmoxUmlvajh4SC1IZWVZV0lDYmRtd0RzN3FlOTNUem5MSDllWlZ6d0l0WHA4eGlDTTJBSFhvbEFmNVBDeUJRZ1NnUXloUVFL?oc=5",
+      "published": "Mon, 21 Dec 2026 14:26:33",
       "lang": "AR",
       "lane": "international",
-      "summary": "فرنسا تفرض ضريبة على المسافرين عبر مطار باريس لتمويل قطار سريع &nbsp;&nbsp; الجزيرة نت"
+      "summary": "الصين تتوعد واشنطن بإجراءات حازمة بسبب قيود الرقائق &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "البنك المركزي الألماني: لولا التوسع الصيني لكانت صادراتنا أعلى بـ20% - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPWnY2SGVScDZRS0R2QlVOY2xsZ0tLS0V4aWJkOFpxSnItdFJGcFZLdXl0X1VyNTItbk01R1pPaTh4cjNnczBleFNwMXRGZzdlZl94M1c1dHpTcnN2dndLaGZERkVwWTdhTVI2YkE5N3VwZW9SbkFWdUd1UlNpemgya1hIXzhRclBRb3cxbDVEYTE5b2pTZFlMRHdvUUVhNTRuUDNzU2xSb2V0OXdoV1ZibktBZW9VY29Sc01OcW1IUnVGdDZiS1h2c1hnSjdOZVdQQ1NZZ2VYeUVmSHJUaFBBcnY4YkxqNUZxbjZCUkZjVTZ4Q1RnaHBVYXE4QlRPUmlDUEdkaHlMWk5wS1AtdlhRcUxPSmotbmQ3SjZnSmh0aWxtWWw4ZXI2LVZIcmZSLUVzWXprblNpYnNZTlg1MFNwRUpnMFl1RS1QVFRtbndHR0I?oc=5",
+      "published": "Mon, 21 Dec 2026 17:02:21",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "البنك المركزي الألماني: لولا التوسع الصيني لكانت صادراتنا أعلى بـ20% &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "كوبا تواجه انكماشا اقتصاديا حادا تحت وطأة العقوبات الأمريكية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQekJRVG1wRGZqUnlfYUZoMmdhQ3ZMV1FLU3llcXhqMllxTWZtaWI2RGQwU05TU1dzX0Nzc0VrTHN1UER5S0RNaVJUTGxIaGQzYVFTUVN2ei12NGxmekk5RklvNkJpWG51LU45enNjdkhrOEJBTml4NHBKS0p4dmpqbEljNG1JQl9VY0Z5MWI1UXQ0ejZlSXZOZEZXNG1fQ2E1SmNRVVEwYVUxOTR5UGkybzA2RU85cXpSUkZqOWJuSFNzODhBd2ExNVY1V0lvN1NrSGFvU1N1Y0lMM25MX3o4cVBKdjJWRzAxYUljcFUwT1JtWXFRNnlhWmttVnd4LWlvcThQUE5ZSWtWSm5JS2dnWFo4d2tiRjFiNlNvYy1qcExUbG0yZHF6NzBGd3JVc29ROXhseEFsN0hxOEFmRm9aek5aTVhQYU95RGo2QjdXcVp3ZFZ2dDFOamhR?oc=5",
+      "published": "Sun, 20 Dec 2026 18:43:36",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "كوبا تواجه انكماشا اقتصاديا حادا تحت وطأة العقوبات الأمريكية &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "المقرضون يشددون شروط تمويل أوبن إيه آي مع تصاعد المخاوف بشأن جدارتها الائتمانية - الجزيرة نت",
@@ -218,33 +227,6 @@
       "lang": "AR",
       "lane": "international",
       "summary": "المقرضون يشددون شروط تمويل أوبن إيه آي مع تصاعد المخاوف بشأن جدارتها الائتمانية &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "واردات الصين من النفط السعودي تقفز 60% في نوفمبر وتتجاوز الإمدادات الروسية - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNNmdMY3lYb2ZxM1E2cDlIZ19DUXExdDlpemV1akI4WWU2UUNkTGZQeTNRMzJ6S0NXMWFEeG9QT2stM2NaZUxULXJ1S0pzX3lySzN0eldRU3Y3T1lNbmxSTklVZ0dlRmhkSTJTVkc0TnVFMjR3eUNsLVk1TjdlR1dMaVVERmphaHNfcXFWNFh6aFc0ZVVHbk5XYmFINkVONGY4VlFyZURsWVFwbHFqNlRrNklsdDMzdWdxUGdJMEVoWnQ5a2RXME5NeDZYTThEZ0tyYmNJcmYxOGdCdEQ3cHhqc0ppb0Vfd3FWd2YyY0hXVVZxczdZT0tQenBLc3VjQTZVS3hvTVQxRHljenh3Xzg5SW5HV3NneFZTM1N0YmhoUnBSOWJVTTRTRmZSUThmdzluMlI2YWxpX2hJeWVEbkRhME1lQVh1RGlOTmpfNTlJM0Z2MkkxOWU0emE1VTk0Wmc?oc=5",
-      "published": "Sun, 20 Dec 2026 16:28:03",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "واردات الصين من النفط السعودي تقفز 60% في نوفمبر وتتجاوز الإمدادات الروسية &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "رغم التوترات الجيوسياسية.. لماذا يتجه الذهب لتسجيل أسوأ أداء سنوي منذ 2013؟ - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPcG81dW9FNHhweHd6X2ZWNXRTR2QxdndqQ1FiQTJuaFBXNzl2N1g2SGo2N0ViNVV3Zy11TVJKUWNfMTFyYm1oVHJlRTBaQ0RMOXNZczVfQm9FdWxDZTVEd3NwYllOYVU0d3dPeDlZY084LVEweVpEX0ZFSUlPNjdEVTZGUkNHdjEwczZqR3lTNnRhQU9EVmQ2TmxKTUFFemtSNkkySUh0ZDAzY2JWbk8yVVd3OWI4aGtDdmYwNXdSUUdmWEhNdm5UUHVhcXZleG8xcENycFgzUk9fQjVCT0dCUTYtY0JNaExfMFFvODFnM1lNeVNFTUxWaFFQU0ZQbzBaYWlzaDVjMWNySEx1a1ptenhLaXpNT1hNRWNjMlR1N2t4WmZrS0kxNGxTMEpTNnJXMUtoQ1JRZ2l1R3FGSFlXUE1QVFlPd3dpYnk1WWxvVEhJWmZLdFhBVg?oc=5",
-      "published": "Sun, 20 Dec 2026 17:00:27",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "رغم التوترات الجيوسياسية.. لماذا يتجه الذهب لتسجيل أسوأ أداء سنوي منذ 2013؟ &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "В Турции задержали двух человек, объявленных Россией в розыск - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nd2N3OUNJN1NmN2taY3Vac2ZsWC11WG9PRzFreDdJTzN1UzJJWXJ6dE1kRDNIblFhdmN6YVJoYjQ4LTMweUtoaGFuR24wNTkzaWY0Zm5ZdW5NVF9lcFEweGN6REthZw?oc=5",
-      "published": "Sun, 20 Dec 2026 13:14:14",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "В Турции задержали двух человек, объявленных Россией в розыск &nbsp;&nbsp; РБК"
     },
     {
       "title": "Россияне снова стали лидерами по покупке жилья в Турции - РБК Недвижимость | Новости рынка недвижимости на сегодня",
@@ -265,6 +247,24 @@
       "summary": "Возможный покупатель российских С-400 у Турции опроверг планы закупки &nbsp;&nbsp; РБК"
     },
     {
+      "title": "Турция закроет часть неба над Черным морем - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaOHMycE5tQ2w0b0h1MURWUEpYeTRvc2Y1S0tYXzNTOVQ2cm5EWmV6dVpQaW1zSXpUdTRDVTZIS2M4X3YzX2NFMzlnZVU2Q3doOFBqVWtvTEVwdERzWnl3dFN1UGdnb2tDZlZVR2hwbFo?oc=5",
+      "published": "Sun, 20 Dec 2026 18:01:42",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Турция закроет часть неба над Черным морем &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "В Турции задержали двух человек, объявленных Россией в розыск - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nd2N3OUNJN1NmN2taY3Vac2ZsWC11WG9PRzFreDdJTzN1UzJJWXJ6dE1kRDNIblFhdmN6YVJoYjQ4LTMweUtoaGFuR24wNTkzaWY0Zm5ZdW5NVF9lcFEweGN6REthZw?oc=5",
+      "published": "Sun, 20 Dec 2026 02:29:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "В Турции задержали двух человек, объявленных Россией в розыск &nbsp;&nbsp; РБК"
+    },
+    {
       "title": "Эрдоган рассказал, с какой страной провел переговоры о продаже С-400 - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wZXhEWmFmdWdKZ2o1OHV6SXk5NFRCSndrVkJEVlhUMkozUVpBN1dZVFJBMFNYTWhmdFoyUS03M25pWXRKWEY0UVd3NVRJRktQU3lKNFlCb3RhX3BabXlDa2s3eTlfOHlvR3pNZGFYck3SAXtBVV95cUxONzNRZnVzTG1jekg4OHJhNVc4WU1aVWZXclVLQnBKYzNMdHhyeGhDZGpiWFAzdjl5cUEtMXA4UE9QREcxZW9hZXVaY1ltR1FDLWVXam9nejVtdUY3TkdYZnNUdk9Ob0xSWnUwNm5FaWVvZmF2eDlFdDFJa1k?oc=5",
@@ -283,22 +283,13 @@
       "summary": "В Турции начались аресты блогеров за рекламу Polymarket &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Песков сообщил о контактах России и Турции по вопросу С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DNXFXMTdhcjE4bnE2MkdkX2NKNkNoNHJUMkZFOWtMeHBEWl9GcjN4Zld1MTBCTUhlelVNZ2ZwakFlMlZJOTRpaWE5UmpLTm5ya0dYNEp3TlFPZDU0bEJKSlJ2UzNwVkpVUjZzaU9pNkfSAXBBVV95cUxNQzVxVzE3YXIxOG5xNjJHZF9jSjZDaDRyVDJGRTlrTHhwRFpfRnIzeGZXdTEwQk1IZXpVTWdmcGpBZTJWSTk0aWlhOVJqS05ucmtHWDRKd05RT2Q1NGxCSkpSdlMzcFZKVVI2c2lPaTZH?oc=5",
-      "published": "Tue, 15 Dec 2026 10:14:02",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Песков сообщил о контактах России и Турции по вопросу С-400 &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "اردوغان خواستار تدوین قانون اساسی جدید در ترکیه شد",
-      "source": "ISNA Persian",
-      "url": "https://www.isna.ir/news/1405093021150/%D8%A7%D8%B1%D8%AF%D9%88%D8%BA%D8%A7%D9%86-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D8%A7%D8%B1-%D8%AA%D8%AF%D9%88%DB%8C%D9%86-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D8%B3%D8%A7%D8%B3%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%B4%D8%AF",
-      "published": "Mon, 21 Dec 2026 15:36:38",
+      "title": "اردوغان به اروپا هشدار داد",
+      "source": "Mehr News Persian",
+      "url": "https://www.mehrnews.com/news/7050352/%D8%A7%D8%B1%D8%AF%D9%88%D8%BA%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7-%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%AF%D8%A7%D8%AF",
+      "published": "Mon, 21 Dec 2026 18:27:18",
       "lang": "FA",
       "lane": "international",
-      "summary": "رئیس‌جمهور ترکیه ضمن آنکه خواستار تدوین قانون اساسی جدید و غیرنظامی شد، گفت که ترکیه باید از میراث قانون اساسی دوران حکومت نظامیان عبور کند."
+      "summary": "رئیس‌ جمهور ترکیه هشدار داد: کنار گذاشتن آنکارا مشکلات اروپا را حل نمی‌کند؛ اگر دیپلماسی کافی نباشد، برای دفاع از حقوق خود در به‌کارگیری ابزارهای قدرت سخت تردید نمی‌کنیم."
     }
   ]
 }
