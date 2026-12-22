@@ -1,35 +1,8 @@
 {
-  "generatedAt": "2026-12-22T12:39:20Z",
+  "generatedAt": "2026-12-22T15:37:10Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
-    {
-      "title": "Sağlık Bakanı Memişoğlu'ndan \"organ bağışı\" paylaşımı",
-      "source": "Anadolu Ajansı — Sağlık (TR)",
-      "url": "https://www.aa.com.tr/tr/saglik/saglik-bakani-memisoglundan-organ-bagisi-paylasimi/3918820",
-      "published": "Sun, 26 Apr 2026 22:33:04",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Sağlık Bakanı Kemal Memişoğlu, organ bağışı süreçlerinin dijitalleştiği günden bugüne 105 bin vatandaşın dijital vasiyetini oluşturarak bu iyilik hareketine katıldığını bildirdi."
-    },
-    {
-      "title": "Dünya Sağlık Örgütüne göre, 2024'te sıtma nedeniyle 610 bin kişi hayatını kaybetti",
-      "source": "Anadolu Ajansı — Sağlık (TR)",
-      "url": "https://www.aa.com.tr/tr/saglik/dunya-saglik-orgutune-gore-2024te-sitma-nedeniyle-610-bin-kisi-hayatini-kaybetti/3917578",
-      "published": "Sat, 25 Apr 2026 11:11:09",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Dünya Sağlık Örgütü (DSÖ) verilerine göre, 2024'te dünya genelinde 282 milyon sıtma vakası görülürken, hastalık nedeniyle 610 bin kişi hayatını kaybetti."
-    },
-    {
-      "title": "Sağlık Bakanı Memişoğlu'ndan İran'a gönderilen tıbbi malzeme yardımına ilişkin paylaşım",
-      "source": "Anadolu Ajansı — Sağlık (TR)",
-      "url": "https://www.aa.com.tr/tr/saglik/saglik-bakani-memisoglundan-irana-gonderilen-tibbi-malzeme-yardimina-iliskin-paylasim/3914998",
-      "published": "Wed, 22 Apr 2026 19:05:28",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
-    },
     {
       "title": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" - www.turizmdays.com",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
@@ -103,6 +76,24 @@
       "summary": "İstanbul Turizm Derneği Başkanı Kalender Tokat'ta sağlık turizmi hedeflerini açıkladı &nbsp;&nbsp; Son Dakika"
     },
     {
+      "title": "Azerbaijan",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+      "published": "2026-12-22T15:12:00+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about entry and exit requirements (‘Entry requirements’ page)."
+    },
+    {
+      "title": "Serbia",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/serbia",
+      "published": "2026-12-22T13:00:58+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about the explosion in Barič, Obrenovac, on 12 December ('Warnings and insurance' page)."
+    },
+    {
       "title": "Iraq",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/iraq",
@@ -139,24 +130,6 @@
       "summary": "Updated information about the Mayon Volcano alert level (‘Safety and security’ page)."
     },
     {
-      "title": "Georgia",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/georgia",
-      "published": "2026-12-21T10:46:01+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about transitional arrangements regarding the law banning surrogacy for foreign couples (‘Safety and security’ page)"
-    },
-    {
-      "title": "Papua New Guinea",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea",
-      "published": "2026-12-21T09:59:35+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "New information about El Niño and water shortages in Papua New Guinea (‘Safety and security’ page)."
-    },
-    {
       "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
       "source": "Tagesschau (ARD)",
       "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
@@ -164,6 +137,33 @@
       "lang": "DE",
       "lane": "international",
       "summary": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert"
+    },
+    {
+      "title": "Ab Januar gelten geringere Festzuschüsse zum Zahnersatz",
+      "source": "Deutsches Ärzteblatt (Medical Press)",
+      "url": "https://www.aerzteblatt.de/news/ab-januar-gelten-geringere-festzuschusse-zum-zahnersatz-a84bc19d-d124-49e6-9d47-4f96bf032af2",
+      "published": "Tue, 22 Dec 2026 12:56:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Berlin – Die Festzuschüsse zum Zahnersatz betragen seit dem 1. Januar 2027 wieder 50 Prozent der jeweiligen Regelversorgung. Sie waren 2020 auf 60 Prozent erhöht worden, wurden mit dem GKV-Beitragssatzstabilisierungsgesetz vom Gesetzgeber a"
+    },
+    {
+      "title": "Türkei: Staatsanwaltschaft fordert mehr als 377 Jahre Haft für İmamoğlu",
+      "source": "Zeit Online",
+      "url": "https://www.zeit.de/politik/ausland/2026-12/ekrem-imamoglu-prozess-istanbul-chp-yeni-haft",
+      "published": "Tue, 22 Dec 2026 15:33:39",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Zum Ende des Korruptionsprozesses gegen Ekrem İmamoğlu fordert die Staatsanwaltschaft eine lange Haftstrafe. Istanbuls früherer Bürgermeister beteuert seine Unschuld."
+    },
+    {
+      "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
+      "published": "Sat, 30 Sep 2017 16:56:55",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Phishing-Radar: Aktuelle Warnungen &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
       "title": "MUSTERBRIEF: WIDERRUF GEKAUFTE WARE ODER BESTELLTE DIENSTLEISTUNG - Verbraucherzentrale",
@@ -184,33 +184,6 @@
       "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
-      "published": "Tue, 14 Oct 2025 07:00:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
-      "title": "Komplikationen bei Behandlungen im Ausland - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtiQ2tSbEp6Q09SRHRhY0RwX0U5VkhMVVFydFZkck1MY3hyUHhxT1Jxb0R6cE9VVDFxR2lELWdEMndjRkgwbEdMMGdaeGl4VmVwUEtWbllUdnRYWHRXMm01c0dOcmtpTnQ3d3Y5SzFTc1RReUl2VWswczdnTVdwZkRHREIweHRDUHdxcllyZW1QRTg2UTVWa21BU1MtUnZpMDZKcTRaSWRnc0tVZEZ4RTZIUzFKS0lLbU5JQVo0QXZuSXVLSjhGNmpyODI?oc=5",
-      "published": "Tue, 09 Jun 2026 12:41:20",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
-      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
-      "published": "Tue, 09 Jun 2026 14:17:13",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
       "title": "البنك المركزي الألماني: لولا التوسع الصيني لكانت صادراتنا أعلى بـ20% - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPWnY2SGVScDZRS0R2QlVOY2xsZ0tLS0V4aWJkOFpxSnItdFJGcFZLdXl0X1VyNTItbk01R1pPaTh4cjNnczBleFNwMXRGZzdlZl94M1c1dHpTcnN2dndLaGZERkVwWTdhTVI2YkE5N3VwZW9SbkFWdUd1UlNpemgya1hIXzhRclBRb3cxbDVEYTE5b2pTZFlMRHdvUUVhNTRuUDNzU2xSb2V0OXdoV1ZibktBZW9VY29Sc01OcW1IUnVGdDZiS1h2c1hnSjdOZVdQQ1NZZ2VYeUVmSHJUaFBBcnY4YkxqNUZxbjZCUkZjVTZ4Q1RnaHBVYXE4QlRPUmlDUEdkaHlMWk5wS1AtdlhRcUxPSmotbmQ3SjZnSmh0aWxtWWw4ZXI2LVZIcmZSLUVzWXprblNpYnNZTlg1MFNwRUpnMFl1RS1QVFRtbndHR0I?oc=5",
@@ -220,31 +193,13 @@
       "summary": "البنك المركزي الألماني: لولا التوسع الصيني لكانت صادراتنا أعلى بـ20% &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "البنك المركزي الأوروبي ينصح بالاحتفاظ بأموال نقدية تحسبا لحدوث هجمات سيبرانية على البنوك - الجزيرة نت",
+      "title": "مسؤولة بالمركزي الأوروبي لصحيفة ألمانية: احتفظوا بالنقد في منازلكم تحسبا لهجمات سيبرانية - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPa1JYa1dQQkVmcllibWQ0MjF5UlRZWVRtUmQ4VkU1TUFrSHZtQ19sV0JscDhtU1U3VEtkTy1jYzR3V1VDVDBfWUdIcVQzVW5HaDZzQUVJNDRVTExUOEpuRmlEeWpFcVF1WG5wZGEteUZGaW5kUU1CQ3FDY01QWXoxcHdfMHFJMkdsRmhTbmx4eG5GLWZVdmRIVE1lSkpTVDJ3YXBMNGlLY1lWMUFfbGg5UFpJWWtxcjBsblhrV3k0Rmw3eFBMTnM1Zi1WazdqQmhSekszWVRUdUp2SkNxbHpaR1RRTHhRSjJRLXNPQUdsSWVmQkZVUUUtX0xRbDRnc2NYMkFPSUpLdDVqXy1ZeGgwRVF6VDJjZVBGQ3M3Q0RjQkVQSlFIZWcwdlVaM3hPMnJSN1dFdDNQZHlLVWRGWXpF?oc=5",
       "published": "Mon, 21 Dec 2026 22:14:18",
       "lang": "AR",
       "lane": "international",
-      "summary": "البنك المركزي الأوروبي ينصح بالاحتفاظ بأموال نقدية تحسبا لحدوث هجمات سيبرانية على البنوك &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "ما أسباب أزمة قانون الضمان الاجتماعي بالأردن ومن يدفع كلفة تعديلاته؟ - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPcU5MTG8xVlliZDhEbWNIVVdMX0JkNE9SakV5MFg1cHFBeFhKZnZRU0IyVDRDbTBTWFNDNno4TXU5X0NYb3VldjlmOEdybC1CSnJvd3JGNjlSTi1taHhTQl9nRk1qaTZGdHhpWmlDdV9fT2lkYWtZUUthMjlzTVVnWGFUWUg2YW9FNDVRWFl1bkZkRXpDeFJmWS15TThTejJqdHIzanBxOXI4MHJlZnZKYUpiSFZjbTZNcGlCQjFVNVFiYzBYRTdVaVk3XzZ5WElFZFZPTzY2YS1QMkc4c2xOUVZCTVV0ckh2ckZDR1JSS2QybGNMeW94RXZGUjVCZF81TWtvRkNNdmN4dTNxU1NLWlo2dldPY3QzNTNnX2FEY0ZHTXVlWVhPVG1ZZ2NzX25mcmtsZWxwSFNJNldrLU11Vm1GMmJoRHhoZlhxSmFHc21WMTI0QlJKR3h3?oc=5",
-      "published": "Mon, 21 Dec 2026 18:56:25",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "ما أسباب أزمة قانون الضمان الاجتماعي بالأردن ومن يدفع كلفة تعديلاته؟ &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "الصين تتوعد واشنطن بإجراءات حازمة بسبب قيود الرقائق - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOTXJCNHB2LUNEWFBGWTJRc1RKYnQ3RjExMEVFUnJyYl9oX0NLWHMzSTg3NlA0clFKVE1wNURLVVRPVE9EZU9feFhfcXZ2azZtQlpFOHpmYS1PVzFqRXNSLThHNENrZXBZdWxQbWNnVXlacTBjVmJld0M2RkJKb3BsWlh1Slp6TndDSUFQbWlNZEpweXhCUmxZUlh1NFlXenhrUmlvWGVsbm9PZzBsQjN4bk54eFluVmo5T3FFLXZaSFdrcnhNRDY0N3lhZHUwMVJ5a3cxNVktOGplMTNBLThsUjJaT3pmY1dZaDhfTnQ5RGgxaVdCVmNkcHFmRDVOTV9xVmoxUmlvajh4SC1IZWVZV0lDYmRtd0RzN3FlOTNUem5MSDllWlZ6d0l0WHA4eGlDTTJBSFhvbEFmNVBDeUJRZ1NnUXloUVFL?oc=5",
-      "published": "Mon, 21 Dec 2026 14:26:33",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "الصين تتوعد واشنطن بإجراءات حازمة بسبب قيود الرقائق &nbsp;&nbsp; الجزيرة نت"
+      "summary": "مسؤولة بالمركزي الأوروبي لصحيفة ألمانية: احتفظوا بالنقد في منازلكم تحسبا لهجمات سيبرانية &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "\"فيتش\" و\"إس آند بي\" تتوقعان خفض الفائدة في تركيا إلى 29% وتراجع التضخم في 2027 - الجزيرة نت",
@@ -263,6 +218,24 @@
       "lang": "AR",
       "lane": "international",
       "summary": "العملات المشفرة تفقد 2.5 تريليون دولار من ذروتها وبيتكوين تتجه لخسارة سنوية ثانية &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "تراجع الغطاء النباتي في سوريا والعزوف عن الزراعة بسبب شح الأمطار - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNOGtJS1NMclZBSmJTYW9LTWpxWWJBbmF0MVcxeWtWVl91eDJaT0dRcE9Hd1Mzd2s5OXRxZTZFSFFOUUdCbVhLaWU1MHctSXpKaDJFeDlST3ZvY2stRXBuSmVTMjZPTTN6VzBDajVvdVRWV2ZRek45ZFpmYXlwWUpqR3FFd1FFUE5UR2FVdjVFQU1UTVJtd3ZUbUI4b1NVVGZLUURpa2tIQlJKeDg4dERMTEpldndlQmM4X1doaEwtYnJHSHpjLWNWaVlqUUViRnk3T0IwUnBpRmdfMlNITm1zMEVTdlpHTUxpc0w4b2ZRQ2NKaGJBeTBPQUNzeklkRldKMnJWS0VBVEVvMWFZUHpPWEY3eFExR3prS2ZJMGUxYUtsUl9oSm1PMmFuUWt2VzFhZGpsLUNPZ0pvY2JLNUMxTWNJMEZIdmdCRmRfdVBJY2tMRjdyaEU1Q2lGU25BaDgzSGc?oc=5",
+      "published": "Mon, 21 Dec 2026 21:10:42",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "تراجع الغطاء النباتي في سوريا والعزوف عن الزراعة بسبب شح الأمطار &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "من الجيب إلى شاشة الهاتف.. هكذا تراجع النقد في حياة الإيرانيين - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOb2xVY01wSXF6amRMOE9sZ0pfamRhbTVaTlFsd3FLR0h1bWFBTERldWdSS2ItcWY5UEE4Wk4wTllWalFuWUFOd2tIV3RmR2hVZmNETGJJNG4zV1NiMzNKbnhxbVA2MjRycVpGWFhqTzU1NDN5eG5yY0w2NlNHWGRSbmRTS2IyUmJFNUVqY0M3dWdxWE1vZlNYLTJsN2xFRHRnQmZ3ZlllUEpSeHhXUmZPQXZQVlVrY0pkVzU3VWUzdDBiM0VGWFpKWkdkRGJJd1M2RlY2UTQ2QW1xZjVGenNXQm1FUUM2djM0YzlaQk5mcW94M2FUd2RVUnJZYnJJZldOUlItZnNScWkyenZWMDJoNDhSaldKLVRFMXlOVkRGUEQweXZxRzVoYWZxWl92dFBieTk5Ulo0MlJlejMyYjZJNUIyWEN1MkFKVGtZ?oc=5",
+      "published": "Mon, 21 Dec 2026 16:33:43",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "من الجيب إلى شاشة الهاتف.. هكذا تراجع النقد في حياة الإيرانيين &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "Китайские инвесторы увеличили покупки недвижимости в Турции почти на 59% - РБК Компании",
@@ -301,6 +274,15 @@
       "summary": "Как меняются образовательные маршруты: тренд на обучение в Турции &nbsp;&nbsp; РБК Компании"
     },
     {
+      "title": "В Турции футбольный матч прервали из-за появившейся в воротах кошки - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5S2pVMmpxT3FoTjZLYjBBYVFIYnhlcHhmUjdudXFRUTNkbHBzdFdvZ2NadXkxOXVIUGVuaFA1QW44WmowQmhfN29vZ1F1UWRzd1NNTEFiOHlhTUFzMkVFQmh0LXhlbWFZWEtwdNIBd0FVX3lxTE5qd1VIdzFWWmZ1MERhN01ESm9PRmhiZ082dGF6NjhiRXlYeTliaWM2ZXp5MXlSVi02cVFwNk1KcjFyaVd4OExwbVhGWERJbVk2QUJIdkt3aW84WEZNVlhDUElGZklYd3pGcy1KUXpYY1dVeFhhLUd3?oc=5",
+      "published": "Sun, 20 Dec 2026 03:53:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "В Турции футбольный матч прервали из-за появившейся в воротах кошки &nbsp;&nbsp; РБК"
+    },
+    {
       "title": "Почему состоятельные покупатели выбирают Турцию для второго дома - РБК Компании",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQkw4TkZmOVZRMXc2MVE5aDJlQ3dEdVJXTEJ6QzdCVzlrbDFJTUo3alhTM25qd2xObkEwb3hFaW15SVdiRXJ0Ty1fcVRZUEdqcnkxbUxOdEN0bFpEX20zYTR5R2pmZmlHdy1iaFhxRTVjQTlmYVdoeWk0cmpoR2lXMkZ5dGpKalBMVDh1VmVjMXNPQ1Q0S24zc0RuZnZqUmRLeDRhSEhvTkwxVXoyY1RsMDRxONIBe0FVX3lxTE0zNHhPcGRsQ1RWbUFxZDd5VElzMDJJY193NXBxc21xVmluc0MydER1Y0ZMOTRZNTRUNWptT3IyVHU3X1F2Nk5JV0dmT3NFcHJJYUV3SFFHYmJMem1SNDdjbW9ieGIzc3dpMUpfa1VkNlRTVjVGRmpzZ3J5Yw?oc=5",
@@ -308,24 +290,6 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Почему состоятельные покупатели выбирают Турцию для второго дома &nbsp;&nbsp; РБК Компании"
-    },
-    {
-      "title": "Турция закроет часть неба над Черным морем - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaOHMycE5tQ2w0b0h1MURWUEpYeTRvc2Y1S0tYXzNTOVQ2cm5EWmV6dVpQaW1zSXpUdTRDVTZIS2M4X3YzX2NFMzlnZVU2Q3doOFBqVWtvTEVwdERzWnl3dFN1UGdnb2tDZlZVR2hwbFo?oc=5",
-      "published": "Sun, 20 Dec 2026 07:12:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Турция закроет часть неба над Черным морем &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "بانوی کاراته‌کای نوجوان قمی برنز بوسفر ترکیه را کسب کرد",
-      "source": "Mehr News Persian",
-      "url": "https://www.mehrnews.com/news/7050897/%D8%A8%D8%A7%D9%86%D9%88%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A7%D8%AA%D9%87-%DA%A9%D8%A7%DB%8C-%D9%86%D9%88%D8%AC%D9%88%D8%A7%D9%86-%D9%82%D9%85%DB%8C-%D8%A8%D8%B1%D9%86%D8%B2-%D8%A8%D9%88%D8%B3%D9%81%D8%B1-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%B1%D8%A7-%DA%A9%D8%B3%D8%A8-%DA%A9%D8%B1%D8%AF",
-      "published": "Tue, 22 Dec 2026 12:27:50",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "قم- نماینده نوجوان کاراته استان قم با کسب مقام سوم رقابت‌های بین‌المللی جام بوسفر ترکیه، موفق به کسب مدال برنز این دوره از مسابقات شد."
     }
   ]
 }
