@@ -1,8 +1,35 @@
 {
-  "generatedAt": "2026-12-22T15:37:10Z",
+  "generatedAt": "2026-12-22T18:32:51Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
+    {
+      "title": "Sağlık Bakanı Memişoğlu'ndan \"organ bağışı\" paylaşımı",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/saglik-bakani-memisoglundan-organ-bagisi-paylasimi/3918820",
+      "published": "Sun, 26 Apr 2026 22:33:04",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Sağlık Bakanı Kemal Memişoğlu, organ bağışı süreçlerinin dijitalleştiği günden bugüne 105 bin vatandaşın dijital vasiyetini oluşturarak bu iyilik hareketine katıldığını bildirdi."
+    },
+    {
+      "title": "Dünya Sağlık Örgütüne göre, 2024'te sıtma nedeniyle 610 bin kişi hayatını kaybetti",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/dunya-saglik-orgutune-gore-2024te-sitma-nedeniyle-610-bin-kisi-hayatini-kaybetti/3917578",
+      "published": "Sat, 25 Apr 2026 11:11:09",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Dünya Sağlık Örgütü (DSÖ) verilerine göre, 2024'te dünya genelinde 282 milyon sıtma vakası görülürken, hastalık nedeniyle 610 bin kişi hayatını kaybetti."
+    },
+    {
+      "title": "Sağlık Bakanı Memişoğlu'ndan İran'a gönderilen tıbbi malzeme yardımına ilişkin paylaşım",
+      "source": "Anadolu Ajansı — Sağlık (TR)",
+      "url": "https://www.aa.com.tr/tr/saglik/saglik-bakani-memisoglundan-irana-gonderilen-tibbi-malzeme-yardimina-iliskin-paylasim/3914998",
+      "published": "Wed, 22 Apr 2026 19:05:28",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
+    },
     {
       "title": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" - www.turizmdays.com",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
@@ -184,13 +211,13 @@
       "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "البنك المركزي الألماني: لولا التوسع الصيني لكانت صادراتنا أعلى بـ20% - الجزيرة نت",
+      "title": "تطور الذكاء الاصطناعي يدفع الأوروبيين للاحتفاظ بالنقد في المنازل - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPWnY2SGVScDZRS0R2QlVOY2xsZ0tLS0V4aWJkOFpxSnItdFJGcFZLdXl0X1VyNTItbk01R1pPaTh4cjNnczBleFNwMXRGZzdlZl94M1c1dHpTcnN2dndLaGZERkVwWTdhTVI2YkE5N3VwZW9SbkFWdUd1UlNpemgya1hIXzhRclBRb3cxbDVEYTE5b2pTZFlMRHdvUUVhNTRuUDNzU2xSb2V0OXdoV1ZibktBZW9VY29Sc01OcW1IUnVGdDZiS1h2c1hnSjdOZVdQQ1NZZ2VYeUVmSHJUaFBBcnY4YkxqNUZxbjZCUkZjVTZ4Q1RnaHBVYXE4QlRPUmlDUEdkaHlMWk5wS1AtdlhRcUxPSmotbmQ3SjZnSmh0aWxtWWw4ZXI2LVZIcmZSLUVzWXprblNpYnNZTlg1MFNwRUpnMFl1RS1QVFRtbndHR0I?oc=5",
-      "published": "Mon, 21 Dec 2026 17:02:21",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMThHQ0dwSlB4TTZRZDdwNk8zMEF1bXhJRDVoVUhXdUdRdW1mRDJyRV9oelJmQTd3X3ZSOE8xcGtQZld1OHEtTzA0RUlueVNBMXZNOHhnMGpQLWdIZlpVcmZpZjJFQlRHYlhhU0tMRjRyVjRBaGlfQ3lrSThNME1oZ19Nb0NFNDlsYlpJS1c0UjZFcEZ5aFd0dUw0ak52dllrUDQ4UmprOFR0VW1tc28yOVh6QlBkZ2FGYW1MN3BEOTdDdll0aWlxd0wxTTlhUWdtY1pvTTRYWVVyaWg0d1JqZGM1NTZrRWpsREV1SnpHaUdkNFpGZllRamVBR1AtM19FNmZVeGduSGZBTy1aRmxIdEhhbXR2Qjg?oc=5",
+      "published": "Tue, 22 Dec 2026 15:57:38",
       "lang": "AR",
       "lane": "international",
-      "summary": "البنك المركزي الألماني: لولا التوسع الصيني لكانت صادراتنا أعلى بـ20% &nbsp;&nbsp; الجزيرة نت"
+      "summary": "تطور الذكاء الاصطناعي يدفع الأوروبيين للاحتفاظ بالنقد في المنازل &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "مسؤولة بالمركزي الأوروبي لصحيفة ألمانية: احتفظوا بالنقد في منازلكم تحسبا لهجمات سيبرانية - الجزيرة نت",
@@ -200,6 +227,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "مسؤولة بالمركزي الأوروبي لصحيفة ألمانية: احتفظوا بالنقد في منازلكم تحسبا لهجمات سيبرانية &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "فايننشال تايمز: أبراموفيتش ساعد الكرملين في الالتفاف على العقوبات الغربية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNbDR4ZENiTy1sYW9XUFdFTjc2V2JRUzJRYVlzVkNRVlI1SnZJVHA5Sk96NG9nOWUyNFloc3dyd3Q5ZGVxSU5jcGl6RnFIQi1YQzg3ekdWWWl5U3U2SGlVZTl1c2tzWm13bUF2Ym9ZRDFiSXpSZXFXSUtNOFlfNDYwSU5NbUlMY1dFWU83OFY1aU5ocGtOYU5lT0dRcEpPaFhYZGZsbzBDZ2xtQlRjdXNneFlQQjZoWkFSVXQxTjF2ZW9RdG9NOWY2am55cFNobDNVdDRvajE3N2hUX2JFbl8xUUtiNHBEM0t5SnJ6ZVhRSDBuTmdaUWF4eHM1bG9Nc3dMOUJoRHVWSVRaZHY1V2o0NEtyOC1BRUI4b0JpaWtKcllCSkVYYXZKcHNUcmk3YlhBZ0s2SlhhSQ?oc=5",
+      "published": "Mon, 21 Dec 2026 20:24:36",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "فايننشال تايمز: أبراموفيتش ساعد الكرملين في الالتفاف على العقوبات الغربية &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "\"فيتش\" و\"إس آند بي\" تتوقعان خفض الفائدة في تركيا إلى 29% وتراجع التضخم في 2027 - الجزيرة نت",
@@ -220,22 +256,13 @@
       "summary": "العملات المشفرة تفقد 2.5 تريليون دولار من ذروتها وبيتكوين تتجه لخسارة سنوية ثانية &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "تراجع الغطاء النباتي في سوريا والعزوف عن الزراعة بسبب شح الأمطار - الجزيرة نت",
+      "title": "النفط يقفز 3.7% مع تصاعد الهجمات على الناقلات - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNOGtJS1NMclZBSmJTYW9LTWpxWWJBbmF0MVcxeWtWVl91eDJaT0dRcE9Hd1Mzd2s5OXRxZTZFSFFOUUdCbVhLaWU1MHctSXpKaDJFeDlST3ZvY2stRXBuSmVTMjZPTTN6VzBDajVvdVRWV2ZRek45ZFpmYXlwWUpqR3FFd1FFUE5UR2FVdjVFQU1UTVJtd3ZUbUI4b1NVVGZLUURpa2tIQlJKeDg4dERMTEpldndlQmM4X1doaEwtYnJHSHpjLWNWaVlqUUViRnk3T0IwUnBpRmdfMlNITm1zMEVTdlpHTUxpc0w4b2ZRQ2NKaGJBeTBPQUNzeklkRldKMnJWS0VBVEVvMWFZUHpPWEY3eFExR3prS2ZJMGUxYUtsUl9oSm1PMmFuUWt2VzFhZGpsLUNPZ0pvY2JLNUMxTWNJMEZIdmdCRmRfdVBJY2tMRjdyaEU1Q2lGU25BaDgzSGc?oc=5",
-      "published": "Mon, 21 Dec 2026 21:10:42",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNY3o4N3dGSFpmbWctaUk1aUgwcGlJRUk0VTRhSml1aUtBQXRlX1hXMVczdG5xUzdidlpQNmxEZWxaelNKMVJYTzB2a0JfV0taczhpQWt3WGk0TWJSMXVFYkxBbG0tdGY0WVhIY3J4bEFYd1Y4X241NjhQRnYtVHNnWGNFTU03WFExVS05NDBnNXYyM0ViVFpQMU4yZVBGTlc0YkhjU1hUM3Y1NU5jTHYwLVhPZEVuVTBXRHBNSkM1bVJ6OVk0ZnZkb216alhuWWJiRlowSjVLSC1OTG1fcVl2WndfUm5FRmVDTE9EdnpDbU02OTBmZkxRSmJWU2QtZVEwbUVERnM4djdQQVBwd3ctNGJkMWtMcG5yUGdXUEhwS1g4T0JyVGtha05PekQ0M3lyYktfeVNZTVMtSjNZYWZxMTlR?oc=5",
+      "published": "Tue, 22 Dec 2026 10:44:03",
       "lang": "AR",
       "lane": "international",
-      "summary": "تراجع الغطاء النباتي في سوريا والعزوف عن الزراعة بسبب شح الأمطار &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "من الجيب إلى شاشة الهاتف.. هكذا تراجع النقد في حياة الإيرانيين - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOb2xVY01wSXF6amRMOE9sZ0pfamRhbTVaTlFsd3FLR0h1bWFBTERldWdSS2ItcWY5UEE4Wk4wTllWalFuWUFOd2tIV3RmR2hVZmNETGJJNG4zV1NiMzNKbnhxbVA2MjRycVpGWFhqTzU1NDN5eG5yY0w2NlNHWGRSbmRTS2IyUmJFNUVqY0M3dWdxWE1vZlNYLTJsN2xFRHRnQmZ3ZlllUEpSeHhXUmZPQXZQVlVrY0pkVzU3VWUzdDBiM0VGWFpKWkdkRGJJd1M2RlY2UTQ2QW1xZjVGenNXQm1FUUM2djM0YzlaQk5mcW94M2FUd2RVUnJZYnJJZldOUlItZnNScWkyenZWMDJoNDhSaldKLVRFMXlOVkRGUEQweXZxRzVoYWZxWl92dFBieTk5Ulo0MlJlejMyYjZJNUIyWEN1MkFKVGtZ?oc=5",
-      "published": "Mon, 21 Dec 2026 16:33:43",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "من الجيب إلى شاشة الهاتف.. هكذا تراجع النقد في حياة الإيرانيين &nbsp;&nbsp; الجزيرة نت"
+      "summary": "النفط يقفز 3.7% مع تصاعد الهجمات على الناقلات &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "Китайские инвесторы увеличили покупки недвижимости в Турции почти на 59% - РБК Компании",
@@ -245,15 +272,6 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Китайские инвесторы увеличили покупки недвижимости в Турции почти на 59% &nbsp;&nbsp; РБК Компании"
-    },
-    {
-      "title": "В Турции частично обрушился шестиэтажный дом - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBldXM4VDg0MEUtVXJMM3FvTllSNUw4U1lNbUFJLUhPSXE0TVlkM2t1ZWIxM21YZHNZRXVzRVBOVUxDM2pXWW9mSFRRZVNDR3hCQmJVQzlpX1RIdktBaXNmaW80TE96YXgzLXVRcEdPSFEzcEtDS2I1a0otVQ?oc=5",
-      "published": "Mon, 21 Dec 2026 11:26:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "В Турции частично обрушился шестиэтажный дом &nbsp;&nbsp; РБК"
     },
     {
       "title": "Россияне снова стали лидерами по покупке жилья в Турции - РБК Недвижимость | Новости рынка недвижимости на сегодня",
@@ -290,6 +308,15 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Почему состоятельные покупатели выбирают Турцию для второго дома &nbsp;&nbsp; РБК Компании"
+    },
+    {
+      "title": "Турция закроет часть неба над Черным морем - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaOHMycE5tQ2w0b0h1MURWUEpYeTRvc2Y1S0tYXzNTOVQ2cm5EWmV6dVpQaW1zSXpUdTRDVTZIS2M4X3YzX2NFMzlnZVU2Q3doOFBqVWtvTEVwdERzWnl3dFN1UGdnb2tDZlZVR2hwbFo?oc=5",
+      "published": "Sun, 20 Dec 2026 07:12:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Турция закроет часть неба над Черным морем &nbsp;&nbsp; РБК"
     }
   ]
 }
