@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T09:40:34Z",
+  "generatedAt": "2026-12-23T12:38:27Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -103,6 +103,15 @@
       "summary": "İstanbul Turizm Derneği Başkanı Kalender Tokat'ta sağlık turizmi hedeflerini açıkladı &nbsp;&nbsp; Son Dakika"
     },
     {
+      "title": "Sri Lanka",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
+      "published": "2026-12-23T10:26:40+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including Detention and prison sentences, Using cameras, binoculars and drones in secure areas, Religion, Road travel and Taxis and Tuk Tuks ('Safety and securi"
+    },
+    {
       "title": "Azerbaijan",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
@@ -146,15 +155,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "Removal of information about heightened police presence ('Warnings and insurance' page)."
-    },
-    {
-      "title": "Philippines",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/philippines",
-      "published": "2026-12-21T16:40:34+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about the Mayon Volcano alert level (‘Safety and security’ page)."
     },
     {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
@@ -220,13 +220,22 @@
       "summary": "قيود تصدير الرقائق تهبط بأسهم التكنولوجيا الأمريكية عند الإغلاق &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "تطور الذكاء الاصطناعي يدفع الأوروبيين للاحتفاظ بالنقد في المنازل - الجزيرة نت",
+      "title": "بيرول: حرب إيران ستعيد تشكيل أسواق الطاقة لمدة ربع قرن - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMThHQ0dwSlB4TTZRZDdwNk8zMEF1bXhJRDVoVUhXdUdRdW1mRDJyRV9oelJmQTd3X3ZSOE8xcGtQZld1OHEtTzA0RUlueVNBMXZNOHhnMGpQLWdIZlpVcmZpZjJFQlRHYlhhU0tMRjRyVjRBaGlfQ3lrSThNME1oZ19Nb0NFNDlsYlpJS1c0UjZFcEZ5aFd0dUw0ak52dllrUDQ4UmprOFR0VW1tc28yOVh6QlBkZ2FGYW1MN3BEOTdDdll0aWlxd0wxTTlhUWdtY1pvTTRYWVVyaWg0d1JqZGM1NTZrRWpsREV1SnpHaUdkNFpGZllRamVBR1AtM19FNmZVeGduSGZBTy1aRmxIdEhhbXR2Qjg?oc=5",
-      "published": "Tue, 22 Dec 2026 15:57:38",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQSVhnakJhdUJNOWoxUnl1OXVTVTdidzBjeVppUHQwYm1mZTN4V1VPenVYRGhFMFQ2akJIcE9aQVlPaUtqbnJCLWFUa3dMeWhCUFhIb2FadUhuUW5lNjJMbVk5elR3REd3V2NISVE4dlVMNUxHelZBVDNvazFQMGwxWmtxS0Nvc1JKX2t4Y0VNcTQ4QUMxTVJiT29tdkdITmlYVjlWbHlQYXNEd1BZUHhGM3FSRDI4Y0FGaW9nSXh3NjdKSlltdEY3TUIzSm5JUGxNRkxhc3ZXY29KbzE0amR2MmFGZC1lNmVlRmt0NVRVWWpaNUFleE13ZDloQ2dibUVvVXRzVFF5TlJkcjJjaWk1TzZ0WWQxRk1EZ2dJUlhWUWMtMEtocHRMbHJqamxyTXN5ckFLOVI4eFduX2JjVnVka3pR?oc=5",
+      "published": "Wed, 23 Dec 2026 10:00:12",
       "lang": "AR",
       "lane": "international",
-      "summary": "تطور الذكاء الاصطناعي يدفع الأوروبيين للاحتفاظ بالنقد في المنازل &nbsp;&nbsp; الجزيرة نت"
+      "summary": "بيرول: حرب إيران ستعيد تشكيل أسواق الطاقة لمدة ربع قرن &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "الذهب يواصل انخفاضه وسط ترقب بيانات التضخم الأمريكية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxObGdVcS1jdzZneGZWcjJBM2ZYUlg1RGJabE1HT0NTR0xuZ3gwSmxtcl9LRk4wUFZNQk50YXp0d1lKMUdGZjVTRlBoUnZGaXptX19DUEszSnhXR2Zzb2xSZDlTLXNIdlRFMG9Va3lnV0VXemFfY0Y4ZDJDRDQyWkc5VHloWkc3Y1c4N2haWmthRzhSbm1rT2ZsQnJOVGppOXJUSHlGZ3VMc3cwamlPWnRfVVd1N01BVFBvZTRVLWlaN1BQNjRUam9iTU11OENYNGRDVU13cG1WSi1Jc2pJdmtzdGVzM09zZnhNcTZHTV9EejZKQTBHdWVVX2lYUHBIUnkyMW5DVVg2cWVUVGFnOWJlcVhHSzZiUnNVTmlnR2Z2TjhvY1BjeGg1bEIxMm9QdjVZaTd4MGVMbHVnSnZuSEw2c1NwY2Jnb2E5bkt2bDF6M1FWUQ?oc=5",
+      "published": "Wed, 23 Dec 2026 07:32:40",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "الذهب يواصل انخفاضه وسط ترقب بيانات التضخم الأمريكية &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "اليورو يتجه إلى أكبر تراجع سنوي منذ 10 سنوات بسبب فرنسا والحرب - الجزيرة نت",
@@ -247,22 +256,13 @@
       "summary": "الإنفاق العسكري يهدد برفع ديون إسرائيل إلى 93% من حجم اقتصادها &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "توقعات باستمرار ارتفاع تكاليف شحن النفط في 2027 - الجزيرة نت",
+      "title": "الذكاء الاصطناعي يرفع الإنفاق على بناء مراكز البيانات الأمريكية إلى 11 ضعفا في 5 سنوات - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNYlQ1V0Z5bG5RMFpzRmh5RlRhdzM0dEExNmpkZmNrVW9fNERNTHRtX0NDQlBILXU3NXlwYk5tX3hWLVQyX2J0NEYyRExGUjg2bE9WSTZ1NVlIWW95clNoeHpxb0dfNURxRDlnekE2OUtjRUt2bzhXM21NY1hwV3pzbzVjcVNyZTFTZFU5Z2xEVkN5ZnNNc0kwV3RlMl8zX005dndJdTBjVHJjRjZ5SlJ6alNBWjVacXdkQlpKTnBTazkwY054V0dSMDFLNXBoeDNVVW00OFIzTG9XYjFJdjRYZENCajB4YnN5b01XdngwSVJyeGlXY2hVdFpWY1pqQkh3UUV3c0lYVmt4djlrV0VCZVd5ZkRPYXozSHMxbnQtNFRXazNLNFhiTlNWN2xCNGN1LW83X1A1VTFjN213RXU0WGZVTExMSUYxRnd0RUtQaHhkVWswUk9PX3lVMGZjcjE5Vmc?oc=5",
-      "published": "Tue, 22 Dec 2026 18:00:20",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxORGR4b1dlV2l2NVhrS0k0akQ3d2dPVXgxLUdyakZwcHUwWTBwUVFhUUJKczRJclFJd1pTM1ZKRFZoSG4zTnNKWHpHQ05GQkcwNkJfdW9uM1hvYVdBcDQ4cHRJb05nbU51NElfMXJHdnNWeUV3WjdXU0tUU1AyU0h0c3V6aUY3ckpXMi14ZU9xXy1laUdNZmpnV3FnQ0JubHNfdDR6NElFVHFaSGE5aGlWdkRucmhwTTBVR21nSWR4Ti1BS285aEQ3TldsZW1JbzRzR2JRRjRocnNOTnNET19qeTgwM1Ryb055WmdzTm0zeVlkYjFlLWVtOEcySXZjSE56TnFLRHRodmlOelE0T19YeWxYanhzWVJROXN3dHNEcXlhNnJTekZJRmNrNk9xMGZiUmlDWHYydkkyQjg3Z1ZkSDdLcnFZTzQ4?oc=5",
+      "published": "Tue, 22 Dec 2026 19:07:53",
       "lang": "AR",
       "lane": "international",
-      "summary": "توقعات باستمرار ارتفاع تكاليف شحن النفط في 2027 &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "عجز الحساب الجاري البريطاني يتسع إلى 18.1 مليار دولار في الربع الثالث - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUDZNQk1RMGxPQXZmUDNHZEFldXV3aGM2Sl9KSkRGSk94Qkh1MnJvY3BLOEYwTE5tSDRoRW9yMk5jOGhmY3hTSTI5NzN3MVVyaVVraHl5M1BaWkxFQ2tNZTY3SDZhUkdobGQtc3podzM1YUJyRWtXaVY3RUdHRFJ4NGppclNOWkFDa0o4ZVFkcTRTX0RWMjUyTm5XS3dVZTdwWHVwRjgtZ1pFSnpLR3hBNEJjQTFka2NtZC0tc3g2RkNoSXFhQllSVXc4eEpZY1BUM3ZmVFlfUFNGdVA2MkVBV1lmdkI5YWVubUlHRDVYVXd2aWd0M0Zkc0g0TElkcEhPVEJxYlZkSXhUN3BFeUtkNnpZZzY0YnJVaGxjdXlTNGtKUjBxWVZSVlMtOHpvMXFXRWpRcVhmUlVsMThlUW9lRnA2ZXRKVk1tSk1WNUdLSzdoMTJPaXlMblFSTlh1ZG5u?oc=5",
-      "published": "Tue, 22 Dec 2026 17:19:15",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "عجز الحساب الجاري البريطاني يتسع إلى 18.1 مليار دولار في الربع الثالث &nbsp;&nbsp; الجزيرة نت"
+      "summary": "الذكاء الاصطناعي يرفع الإنفاق على بناء مراكز البيانات الأمريكية إلى 11 ضعفا في 5 سنوات &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "В Турции задержали двух человек, объявленных Россией в розыск - РБК",
@@ -281,6 +281,15 @@
       "lang": "RU",
       "lane": "international",
       "summary": "В Турции частично обрушился шестиэтажный дом &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Anadolu раскрыло «дорожную карту» по отказу Турции от С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nU2ZmT25VM1F5X3R2VS0yV25MMXlKUmZtQ3VNNVNTY0xndUpMcUZrV2I1aEE0ZlNwcUl5UFhKODR0cVVqUTF2SEstTzJnWGg2ZVVncnpTSW1qVTR0RGg5aWdheXFlOEVWX1BDa0dUNHU?oc=5",
+      "published": "Sat, 19 Dec 2026 08:03:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Anadolu раскрыло «дорожную карту» по отказу Турции от С-400 &nbsp;&nbsp; РБК"
     },
     {
       "title": "Китайские инвесторы увеличили покупки недвижимости в Турции почти на 59% - РБК Компании",
@@ -308,24 +317,6 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Почему состоятельные покупатели выбирают Турцию для второго дома &nbsp;&nbsp; РБК Компании"
-    },
-    {
-      "title": "Как меняются образовательные маршруты: тренд на обучение в Турции - РБК Компании",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXJvdkJQUE1fbkhPRE9LUkdybUFOVWhwQk5QRW1kcHIzZVBnNGhMN0VRZy01eXc4M2plQXRSYkpGTDB2ZTdaMS1BOHpvV3F5ZmlyTHlRYzlJNTRFMUltY1NnNjd3ZVJpT3J0ZzRWdVlZZDhncXY5V2IwTXJNZExoYU1meElEX0RWSWFfQnh1aERpc3hXWW9iYnJsSFNuRFFDMHN4OWlkSk9uOUhMb2d6MF9Pd9IBe0FVX3lxTE1TekxmVnJQN3NHWl9QVExGWW4wN3ZIMFNVSkZYZWwzNk1mdFppQUdnNTlldXhRMGZqZWtrX3hTUXNPVm5wTEt1MUJhT3RTcjRaUF9PVTJQdXlRczhmbjdYR1RCT3IwUEMxczVkRE9pcXp5RFdCVmVsMkNvZw?oc=5",
-      "published": "Mon, 21 Dec 2026 18:29:22",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Как меняются образовательные маршруты: тренд на обучение в Турции &nbsp;&nbsp; РБК Компании"
-    },
-    {
-      "title": "رئیس دانشگاه سیتی استانبول: دانشگاه‌ها باید فراتر از تولید علم عمل کنند",
-      "source": "ISNA Persian",
-      "url": "https://www.isna.ir/news/1405100200647/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B3%DB%8C%D8%AA%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%A8%D9%88%D9%84-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%B9%D9%84%D9%85",
-      "published": "Wed, 23 Dec 2026 09:16:18",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "رئیس دانشگاه سیتی استانبول ترکیه با تأکید بر ضرورت گسترش همکاری‌های علمی میان دانشگاه‌های آسیایی گفت: دانشگاه‌ها باید فراتر از تولید علم عمل کنند و با ایجاد پل‌های ارتباطی میان دانش و منابع انسانی، زمینه‌ساز اکتشافات مشترک و همکاری‌های پاید"
     }
   ]
 }
