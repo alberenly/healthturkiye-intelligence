@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:37:27Z",
+  "generatedAt": "2026-12-23T18:34:13Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -31,6 +31,15 @@
       "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
     },
     {
+      "title": "Greek hospitals under mounting pressure as respiratory infections surge",
+      "source": "Anadolu Ajansı — Health (EN)",
+      "url": "https://www.aa.com.tr/en/health/greek-hospitals-under-mounting-pressure-as-respiratory-infections-surge/4168965",
+      "published": "Wed, 23 Dec 2026 19:05:08",
+      "lang": "EN",
+      "lane": "turkiye",
+      "summary": "Weekly influenza-related hospital admissions jump 156%, while COVID-19 admissions rise 40%"
+    },
+    {
       "title": "Nearly 900 hospitalized in Italy as COVID-19 cases surge",
       "source": "Anadolu Ajansı — Health (EN)",
       "url": "https://www.aa.com.tr/en/health/nearly-900-hospitalized-in-italy-as-covid-19-cases-surge/4168885",
@@ -49,15 +58,6 @@
       "summary": "Total rises to 28 as health authorities expand screening and continue infection control measures"
     },
     {
-      "title": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" - www.turizmdays.com",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1c4ZHdvek83S0p3OTBEcXdzcF9icVpWa1FFWGRWM3VZSzdCbFBfNjkwTnAzQzhMNTEzX2o1YVJxTExnaVBOMUFfSVBfQnVReml5NFpwRWs2eXJUMWdmMDRydjZnZk1fY1hGc24zZnFhMUd6bm9NVmRuZVM3bGVKSTVrNTJoZl9uTDIwZHRiNXl1MVFIZ3pCaEVmRU5RTDA?oc=5",
-      "published": "Fri, 11 Dec 2026 02:25:07",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" &nbsp;&nbsp; www.turizmdays.com"
-    },
-    {
       "title": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak - 61SAAT",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTBiOTIwZXYybFByT0lQSmExRWloRG9fUFlTbDRJeWVKUC1KY2lodUZnQVhENnl3T1V1dkhTckxfLU12SUt2YnF1ZjZuTU1kZmJ6SXRFc21GaVRrODZkT3VoemNxck1JVTlFcHEzSmFrNEI3a09xcjlvX2NyQ0JUWWQwUUN2anJKUXc?oc=5",
@@ -65,6 +65,15 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak &nbsp;&nbsp; 61SAAT"
+    },
+    {
+      "title": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" - www.turizmdays.com",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd1c4ZHdvek83S0p3OTBEcXdzcF9icVpWa1FFWGRWM3VZSzdCbFBfNjkwTnAzQzhMNTEzX2o1YVJxTExnaVBOMUFfSVBfQnVReml5NFpwRWs2eXJUMWdmMDRydjZnZk1fY1hGc24zZnFhMUd6bm9NVmRuZVM3bGVKSTVrNTJoZl9uTDIwZHRiNXl1MVFIZ3pCaEVmRU5RTDA?oc=5",
+      "published": "Fri, 11 Dec 2026 02:25:07",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Dr. Türkay Belen: \"İklim dostu Sağlık Turizmi modeli kurmalıyız\" &nbsp;&nbsp; www.turizmdays.com"
     },
     {
       "title": "Bakan Memişoğlu'ndan Türkiye-Malta İş Birliği Vurgusu: Sağlık Turizmi ve Dijital Sağlıkta Ortak Adımlar - Sağlık Aktüel",
@@ -121,6 +130,33 @@
       "summary": "Sağlık Turizminde Yeni Hedef: Hasta Sayısı Değil, Kalite Ve Güven &nbsp;&nbsp; Turizm Gazetesi"
     },
     {
+      "title": "Ethiopia",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia",
+      "published": "2026-12-23T16:58:30+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "FCDO now advises against all but essential travel to West Arsi Zone and the A7 road in East Shewa Zone. FCDO continues to advise against all travel and all but essential travel to other parts of Ethiopia (‘Warnings and insurance’ and ‘Regio"
+    },
+    {
+      "title": "Pakistan",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/pakistan",
+      "published": "2026-12-23T16:11:06+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "New information about political activity and updated information about dual nationals (‘Safety and security’ and ‘Getting help’ pages)."
+    },
+    {
+      "title": "Maldives",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/maldives",
+      "published": "2026-12-23T16:06:30+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about illegal drugs penalties, including reference to the death penalty ('Safety and security' page)."
+    },
+    {
       "title": "Slovakia",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/slovakia",
@@ -146,33 +182,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including Detention and prison sentences, Using cameras, binoculars and drones in secure areas, Religion, Road travel and Taxis and Tuk Tuks ('Safety and securi"
-    },
-    {
-      "title": "Azerbaijan",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
-      "published": "2026-12-22T15:12:00+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about entry and exit requirements (‘Entry requirements’ page)."
-    },
-    {
-      "title": "Serbia",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/serbia",
-      "published": "2026-12-22T13:00:58+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about the explosion in Barič, Obrenovac, on 12 December ('Warnings and insurance' page)."
-    },
-    {
-      "title": "Iraq",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/iraq",
-      "published": "2026-12-22T09:44:04+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated emergency services contact details in Iraq and the Kurdistan region of Iraq (‘Health’ and 'Getting help' pages)."
     },
     {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
@@ -229,15 +238,6 @@
       "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "تركيا ترفع الحد الأدنى للأجور إلى 710 دولارات في 2027",
-      "source": "Al Jazeera Arabic",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/23/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%aa%d8%b1%d9%81%d8%b9-%d8%a7%d9%84%d8%ad%d8%af-%d8%a7%d9%84%d8%a3%d8%af%d9%86%d9%89-%d9%84%d9%84%d8%a3%d8%ac%d9%88%d8%b1-%d8%a5%d9%84%d9%89-710?traffic_source=rss",
-      "published": "Wed, 23 Dec 2026 14:32:50",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "وزير العمل التركي وداد إيشيق خان يعلن رفع صافي الحد الأدنى للأجور بنحو 30%، ليبلغ 36 ألفا و521 ليرة تركية شهريا (710 دولارات) اعتبارا من عام 2027."
-    },
-    {
       "title": "هوندا تنهي شراكتها مع جنرال موتورز بعد 27 عاما - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNaW53cnF0Ri13bE9UeV9jMzMwWWtBUVd0Zm9XMWRhaWRYdGo1czRQRVlmNERFS0w4RmdEWThNRWhKeTRzM2dKR1cwS1dYcklEZXNnbzBTU0ZLLUZzNnc4Y1hIWTRqRHpROTBTbm5pSUN4Y0xhcUlZd2tfUHpwUmxydC1Ub2dqSGdiNTFBS0VTWWJBcFpvSDFfSVRSSnU5MUQ3eVZGNm5ialVxNTJHdjFSMXJaVjQ1TFZZLXVRX19WTkl3RDdMM2JUY3JIekxWRnBXNlZvdHBENUZWa1BVdkhIS3FNb0tXcGZRV3p3ekNCRF84QWR4MF9hUldBY2ZfWlZQOHRYcTYzbVVrcFBwMHF5dTJfaEI3ZkFxRERKLUg3ejlIamIxVFp5NGN4YV9TaDZQNmFrNldTZGpHZTJjUmFESTZVUDZfUlFmQTlTZlRMM3FVRzFaeFhTNFhfRTdVNThIalJ3?oc=5",
@@ -274,13 +274,22 @@
       "summary": "بيرول: حرب إيران ستعيد تشكيل أسواق الطاقة لمدة ربع قرن &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "اليورو يتجه إلى أكبر تراجع سنوي منذ 10 سنوات بسبب فرنسا والحرب - الجزيرة نت",
+      "title": "الذكاء الاصطناعي يرفع الإنفاق على بناء مراكز البيانات الأمريكية إلى 11 ضعفا في 5 سنوات - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNdEd4UFNQRTA0d0ZUUFhLc2lYVE45WU9XZmxnaHNBb01HbW1La1FfOG1xUTF1Qmx6emRwMHRIbzJzUERGNllicE9icnBmcGFmMDNHLUdUTEFHeEtLNy1PUzJiY2xjcVFvS0FQSjItTW42elJRcUlXbWN6czg2eE1FVU5nNzJrV1BQQ1ZrOTUzM2JtNWQwY0FaeXE4NGdReFFrS0Z6czZtMTBtZ2RMMTR0UURSR0lacUJ4RkRZemVHMUo0NG5lbFRmVGtZcmZvbHBCblB1NzB5cnIyRVp0QnJSYzMzaE9fSGRGSWh4U0U4Wk9MTW1lSkt6SkFvVWpNTHNRM0pmN2lTQzQ0VlRVcGw2a2lJQWxmWmFHSzFHc1dOWUN6Nk9hdUs0a2hPMVJPOXkycWtWTXdLYUZrY3NpWjllbUhUOEJIMVhuM0dYTjhRZw?oc=5",
-      "published": "Tue, 22 Dec 2026 16:34:04",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxORGR4b1dlV2l2NVhrS0k0akQ3d2dPVXgxLUdyakZwcHUwWTBwUVFhUUJKczRJclFJd1pTM1ZKRFZoSG4zTnNKWHpHQ05GQkcwNkJfdW9uM1hvYVdBcDQ4cHRJb05nbU51NElfMXJHdnNWeUV3WjdXU0tUU1AyU0h0c3V6aUY3ckpXMi14ZU9xXy1laUdNZmpnV3FnQ0JubHNfdDR6NElFVHFaSGE5aGlWdkRucmhwTTBVR21nSWR4Ti1BS285aEQ3TldsZW1JbzRzR2JRRjRocnNOTnNET19qeTgwM1Ryb055WmdzTm0zeVlkYjFlLWVtOEcySXZjSE56TnFLRHRodmlOelE0T19YeWxYanhzWVJROXN3dHNEcXlhNnJTekZJRmNrNk9xMGZiUmlDWHYydkkyQjg3Z1ZkSDdLcnFZTzQ4?oc=5",
+      "published": "Tue, 22 Dec 2026 19:07:53",
       "lang": "AR",
       "lane": "international",
-      "summary": "اليورو يتجه إلى أكبر تراجع سنوي منذ 10 سنوات بسبب فرنسا والحرب &nbsp;&nbsp; الجزيرة نت"
+      "summary": "الذكاء الاصطناعي يرفع الإنفاق على بناء مراكز البيانات الأمريكية إلى 11 ضعفا في 5 سنوات &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "ترمب: قيود تصدير الرقائق قد تضر بصناعتها في أمريكا - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQcThzUndOb2FuclFGYjFmN2pveFpXRUZ0Qkd2ejBFXzdNTkJYVzFnaGw5aDF5M2VFa0RCc2FPRmpVZHZzVS11RlhKVi14UDhTLWV2eW81RHZCNXpFVmUyNDhYUVZicERHYjdmeTNJelVNSmdVbkZaVFNoZFRLNnJ1MmJZQUZWZXp5RWJlQUl2UHRhTzZTZFVVOEhwSW9kUXVBN0xIUmFqd3MwN3FkV0hRbFRXcGdPWmN3WXZSVUhUallSbkIzNm5TY1hwb0pfbnNnVjh3SnR5eVF1MHo3RUVCSnNWVFBMOWRRTGZoR2g1amtfYnpUSUtHanc5RS1oNk45VEoyWkJMWTUtc2piYlFKLUFYTFF0enFEWTNFUUtqMTFfaUdQVmd1blRWcDFLN3l1TFNodUlxMUx4NmlkdGxXck5faTRkMXBNMWtUc0JsUTZqUlhocEotclNXTQ?oc=5",
+      "published": "Wed, 23 Dec 2026 10:43:47",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "ترمب: قيود تصدير الرقائق قد تضر بصناعتها في أمريكا &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "В Турции частично обрушился шестиэтажный дом - РБК",
@@ -328,22 +337,13 @@
       "summary": "Россияне снова стали лидерами по покупке жилья в Турции &nbsp;&nbsp; РБК Недвижимость | Новости рынка недвижимости на сегодня"
     },
     {
-      "title": "Почему состоятельные покупатели выбирают Турцию для второго дома - РБК Компании",
+      "title": "В Турции футбольный матч прервали из-за появившейся в воротах кошки - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQkw4TkZmOVZRMXc2MVE5aDJlQ3dEdVJXTEJ6QzdCVzlrbDFJTUo3alhTM25qd2xObkEwb3hFaW15SVdiRXJ0Ty1fcVRZUEdqcnkxbUxOdEN0bFpEX20zYTR5R2pmZmlHdy1iaFhxRTVjQTlmYVdoeWk0cmpoR2lXMkZ5dGpKalBMVDh1VmVjMXNPQ1Q0S24zc0RuZnZqUmRLeDRhSEhvTkwxVXoyY1RsMDRxONIBe0FVX3lxTE0zNHhPcGRsQ1RWbUFxZDd5VElzMDJJY193NXBxc21xVmluc0MydER1Y0ZMOTRZNTRUNWptT3IyVHU3X1F2Nk5JV0dmT3NFcHJJYUV3SFFHYmJMem1SNDdjbW9ieGIzc3dpMUpfa1VkNlRTVjVGRmpzZ3J5Yw?oc=5",
-      "published": "Mon, 21 Dec 2026 13:31:58",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5S2pVMmpxT3FoTjZLYjBBYVFIYnhlcHhmUjdudXFRUTNkbHBzdFdvZ2NadXkxOXVIUGVuaFA1QW44WmowQmhfN29vZ1F1UWRzd1NNTEFiOHlhTUFzMkVFQmh0LXhlbWFZWEtwdNIBd0FVX3lxTE5qd1VIdzFWWmZ1MERhN01ESm9PRmhiZ082dGF6NjhiRXlYeTliaWM2ZXp5MXlSVi02cVFwNk1KcjFyaVd4OExwbVhGWERJbVk2QUJIdkt3aW84WEZNVlhDUElGZklYd3pGcy1KUXpYY1dVeFhhLUd3?oc=5",
+      "published": "Sun, 20 Dec 2026 03:53:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "Почему состоятельные покупатели выбирают Турцию для второго дома &nbsp;&nbsp; РБК Компании"
-    },
-    {
-      "title": "ترکیه و عربستان به‌دنبال تولید مشترک جنگنده «کاآن»",
-      "source": "Tabnak All News (~194 posts/day)",
-      "url": "https://tabnak.ir/fa/news/4210081/%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D9%88-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%AC%D9%86%DA%AF%D9%86%D8%AF%D9%87-%DA%A9%D8%A7%D8%A2%D9%86",
-      "published": "Wed, 23 Dec 2026 14:10:59",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "ترکیه و عربستان سعودی در حال بررسی فرصت‌های تولید مشترک و انتقال فناوری در حوزه صنایع دفاعی هستند. در این گفتگوها، جنگنده نسل پنجم «کان» و پهپادهای «آنکا» ساخت ترکیه نیز در دستور کار قرار گرفت."
+      "summary": "В Турции футбольный матч прервали из-за появившейся в воротах кошки &nbsp;&nbsp; РБК"
     }
   ]
 }
