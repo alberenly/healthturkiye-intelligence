@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:30:30Z",
+  "generatedAt": "2026-12-23T03:39:22Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -67,15 +67,6 @@
       "summary": "Pamukkale Üniversitesi Hastanesi 'Sağlık Turizmi Yetki Belgesi' aldı &nbsp;&nbsp; Medimagazin"
     },
     {
-      "title": "Antalya'ya bu kez deniz için değil, sağlık için geliyorlar - Haber Antalya",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcllvVlV2bnZ2MC1rZzVrODFVSkI3dXBoWENGV2ZqaTlMRWZldENSaVo0d3JsVmFzT21aSjJLelMzeUxNWTJOdUdLdG4xN3AzM0ZFOHdSOUM5Ul8xbjUxZ0JfenFnQzhLalFKR18taGQ1OF9weE5mbVpFUGNOc1NaMndZcTJMa3NJMk1IbVBSbDBZbjJMalRJ0gGcAUFVX3lxTE1jX3RqNWZNc3oxUW5ubE1PMHBOTkZWT1RLUWZPX214Y3FjNE5EdE5aYXktTjNUSktoX1dTcDJud0RIbklqcTRadGZ5WGZYMVNVSXdWckxnVkpGZjd1RDFGWk5ia0t0eGpibC0tWUFjc25jNW40TnhiOXdCak9TbWRaM2ZLZm1JQzJJY2pBVFpQSGpaMjhkOU1HMEozNw?oc=5",
-      "published": "Sun, 20 Dec 2026 09:53:41",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Antalya'ya bu kez deniz için değil, sağlık için geliyorlar &nbsp;&nbsp; Haber Antalya"
-    },
-    {
       "title": "Sağlık Turizminde Dijital Güven ve Sürdürülebilir Kalite Ön Plana Çıkıyor - Turizm Proje Dergisi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQXzVBOEZuT2FMYzNvRlF5ZkJqNzAtb01reU9oNjFoaDY0YWZNMlVMQkhfdXo5SGduR1NCVFpzVUZtY24zZkJ6SFZfdGR3RjA5SnA0bkVxQWpJY21jT3IyQzkxWG4tOXVBd0VYMFZHemhYS1U5X3JLYXhzOWFtNEZtTTFaTnNYVWhIQzNaWElTRWEyRF9hZk44YjZ0d1JKSS05UFZqdG1SVHlFTC1wa0tUbWlORmFqeWlyMzJqSzV0Q3h0LU0?oc=5",
@@ -101,6 +92,15 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "İstanbul Turizm Derneği Başkanı Kalender Tokat'ta sağlık turizmi hedeflerini açıkladı &nbsp;&nbsp; Son Dakika"
+    },
+    {
+      "title": "Metehan Karataş’ın üç kitabı, yapay zekâ çağında bulunabilir olmayı anlatıyor - İndigo Dergisi",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10VERFOVVjQXlqTWhzcGFyRGhoYV9FeUE0N3FBTVViV3pTRFNYQUE1VWVDcXpDaW85Q0RqZ2dOSFRsNE1jZmJMSFVBMUJWbnZhbEtkUXRBbmM5Y2owd3pkMklmeGZNcy1LVzRGcA?oc=5",
+      "published": "Tue, 22 Dec 2026 04:30:15",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Metehan Karataş’ın üç kitabı, yapay zekâ çağında bulunabilir olmayı anlatıyor &nbsp;&nbsp; İndigo Dergisi"
     },
     {
       "title": "Azerbaijan",
@@ -157,15 +157,6 @@
       "summary": "Updated information about the Mayon Volcano alert level (‘Safety and security’ page)."
     },
     {
-      "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-      "source": "Tagesschau (ARD)",
-      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
-      "published": "Tue, 22 Dec 2026 13:28:56",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert"
-    },
-    {
       "title": "Ab Januar gelten geringere Festzuschüsse zum Zahnersatz",
       "source": "Deutsches Ärzteblatt (Medical Press)",
       "url": "https://www.aerzteblatt.de/news/ab-januar-gelten-geringere-festzuschusse-zum-zahnersatz-a84bc19d-d124-49e6-9d47-4f96bf032af2",
@@ -211,6 +202,15 @@
       "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
+      "title": "Komplikationen bei Behandlungen im Ausland - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtiQ2tSbEp6Q09SRHRhY0RwX0U5VkhMVVFydFZkck1MY3hyUHhxT1Jxb0R6cE9VVDFxR2lELWdEMndjRkgwbEdMMGdaeGl4VmVwUEtWbllUdnRYWHRXMm01c0dOcmtpTnQ3d3Y5SzFTc1RReUl2VWswczdnTVdwZkRHREIweHRDUHdxcllyZW1QRTg2UTVWa21BU1MtUnZpMDZKcTRaSWRnc0tVZEZ4RTZIUzFKS0lLbU5JQVo0QXZuSXVLSjhGNmpyODI?oc=5",
+      "published": "Tue, 09 Jun 2026 12:41:20",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
       "title": "تطور الذكاء الاصطناعي يدفع الأوروبيين للاحتفاظ بالنقد في المنازل - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMThHQ0dwSlB4TTZRZDdwNk8zMEF1bXhJRDVoVUhXdUdRdW1mRDJyRV9oelJmQTd3X3ZSOE8xcGtQZld1OHEtTzA0RUlueVNBMXZNOHhnMGpQLWdIZlpVcmZpZjJFQlRHYlhhU0tMRjRyVjRBaGlfQ3lrSThNME1oZ19Nb0NFNDlsYlpJS1c0UjZFcEZ5aFd0dUw0ak52dllrUDQ4UmprOFR0VW1tc28yOVh6QlBkZ2FGYW1MN3BEOTdDdll0aWlxd0wxTTlhUWdtY1pvTTRYWVVyaWg0d1JqZGM1NTZrRWpsREV1SnpHaUdkNFpGZllRamVBR1AtM19FNmZVeGduSGZBTy1aRmxIdEhhbXR2Qjg?oc=5",
@@ -227,6 +227,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "اليورو يتجه إلى أكبر تراجع سنوي منذ 10 سنوات بسبب فرنسا والحرب &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "توقعات باستمرار ارتفاع تكاليف شحن النفط في 2027 - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNYlQ1V0Z5bG5RMFpzRmh5RlRhdzM0dEExNmpkZmNrVW9fNERNTHRtX0NDQlBILXU3NXlwYk5tX3hWLVQyX2J0NEYyRExGUjg2bE9WSTZ1NVlIWW95clNoeHpxb0dfNURxRDlnekE2OUtjRUt2bzhXM21NY1hwV3pzbzVjcVNyZTFTZFU5Z2xEVkN5ZnNNc0kwV3RlMl8zX005dndJdTBjVHJjRjZ5SlJ6alNBWjVacXdkQlpKTnBTazkwY054V0dSMDFLNXBoeDNVVW00OFIzTG9XYjFJdjRYZENCajB4YnN5b01XdngwSVJyeGlXY2hVdFpWY1pqQkh3UUV3c0lYVmt4djlrV0VCZVd5ZkRPYXozSHMxbnQtNFRXazNLNFhiTlNWN2xCNGN1LW83X1A1VTFjN213RXU0WGZVTExMSUYxRnd0RUtQaHhkVWswUk9PX3lVMGZjcjE5Vmc?oc=5",
+      "published": "Tue, 22 Dec 2026 18:00:20",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "توقعات باستمرار ارتفاع تكاليف شحن النفط في 2027 &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "\"قطر للطاقة\" توقع اتفاقية لتوريد مليوني طن غاز لكوريا الجنوبية - الجزيرة نت",
@@ -256,24 +265,6 @@
       "summary": "العراق يفتتح مشروعا لتخزين الغاز المسال بطاقة 12 ألف متر مكعب &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "السعودية تمنح سيتي بنك ترخيصا للأعمال المصرفية - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQY1JIOXkzbEhObTQycVByMmtHNkFoXzhQdTdYcXJoR2lRV09nY09DTlNwTk5KS0tEM195eGtfNzJzdy1fTnBZZkNUR2tXaVhQWWxuTFFtSmJfYi1GY3lKT2dVclpfTkk0RXZ2bF9Bb2haUjBncng5amtWc1M1Zjh6RjgyMlZ1dGI5UVVqV2tkeldCeENkb19TQ09KQzVfNlhmTzJwek1hQ0JjZjVSLWZnQVpGM1JMbHJPandWVjJ5c0s0VEFCSHVncTVfbmt2c212RG1fUTVnajB6NkprUF9UQUQ1VVVpVkpBYnQ4eHpFRUxvVUthNUtrYklxbVNDMUM0bUUyUzVlMWpIbC12ZVNkaVdkQU9xYUVRWHlSUzFKMmpaSEVoSXRQS05VOW9QVldHeGJFRkJicTlkeS1yZmNyNVNXOTRua0M2aEVZT1pYMmxNeWRla2gxRkU0Yzd0M2xyMVE?oc=5",
-      "published": "Tue, 22 Dec 2026 16:52:49",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "السعودية تمنح سيتي بنك ترخيصا للأعمال المصرفية &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "Трамп не допустит роста напряженности между Турцией и Израилем",
-      "source": "TASS",
-      "url": "https://tass.ru/mezhdunarodnaya-panorama/28444553",
-      "published": "Wed, 23 Dec 2026 03:24:49",
-      "lang": "RU",
-      "lane": "international",
-      "summary": ""
-    },
-    {
       "title": "В Турции задержали двух человек, объявленных Россией в розыск - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Nd2N3OUNJN1NmN2taY3Vac2ZsWC11WG9PRzFreDdJTzN1UzJJWXJ6dE1kRDNIblFhdmN6YVJoYjQ4LTMweUtoaGFuR24wNTkzaWY0Zm5ZdW5NVF9lcFEweGN6REthZ9IBcEFVX3lxTFBBTjk0VkwtSVk4ajJHOW1lTnp2Zk9Lb1ExdE5ad0ZhRmJieWZhRDZxZVBITXg4UkhZRF9KUnRXOWJtZGdaeW9VTkdKZVZHQ2F1WVVfaDNfai1pZkR5MS1xbkZJRl9XNVpDQ0J5WTh1UVE?oc=5",
@@ -285,11 +276,20 @@
     {
       "title": "В Турции частично обрушился шестиэтажный дом - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFaXROMzZFX05BVFBqaDdscGlYUTNiazhqb2tsYzlKTFRaQm5UcEx0WUJ4RVVXR1hfSV9UYkdiU1V6R0hURUxKRUZNR2JyUS0zaXJBNHhLY1A5U21fXzREemJFcGJSZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFaXROMzZFX05BVFBqaDdscGlYUTNiazhqb2tsYzlKTFRaQm5UcEx0WUJ4RVVXR1hfSV9UYkdiU1V6R0hURUxKRUZNR2JyUS0zaXJBNHhLY1A5U21fXzREemJFcGJSZ9IBcEFVX3lxTE5GdUdTY1BTZGhiSGxLcVIzcG9NdmlydExjVGZWX3pVTVExZEJaSUNzWU5QSTB0aF94WjlydFlZanB1SDl1d1hwYW8zaTU0emFYWXRLSmljUWZkZy1JUmZnUk1GeVRxeGNlY2RiZDlBNEs?oc=5",
       "published": "Mon, 21 Dec 2026 11:26:00",
       "lang": "RU",
       "lane": "international",
       "summary": "В Турции частично обрушился шестиэтажный дом &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО «ЗДОРОВЬЕ» - РБК Компании",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbXIzLW1kbVdid0NzbHpsaUNWand1d0FlbnplbHg1UXFFelc0MVJXOGM0ay15MmVVMDRxM2RiWDV1NkJBN01jRzgzRm9PaExxZFhNWExnZk5lSVFfTl9WeHRTa05YWjRVSDJvUUpRNTBmUnlaOWFybjVUdlRCVWhIbnNZdWFieEdfT19UNQ?oc=5",
+      "published": "Mon, 21 Dec 2026 13:53:46",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "ОТКРЫТОЕ АКЦИОНЕРНОЕ ОБЩЕСТВО «ЗДОРОВЬЕ» &nbsp;&nbsp; РБК Компании"
     },
     {
       "title": "Китайские инвесторы увеличили покупки недвижимости в Турции почти на 59% - РБК Компании",
@@ -301,22 +301,22 @@
       "summary": "Китайские инвесторы увеличили покупки недвижимости в Турции почти на 59% &nbsp;&nbsp; РБК Компании"
     },
     {
-      "title": "Россияне снова стали лидерами по покупке жилья в Турции - РБК Недвижимость | Новости рынка недвижимости на сегодня",
+      "title": "Как меняются образовательные маршруты: тренд на обучение в Турции - РБК Компании",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hcFppbHBHdlY0ZmthVmk2anRCZ0k5RHpVNmd3d1ZkSVhFbjd6OGgxaXJCWjAwTE5oZWRWREN0WnRublMtVWVYSlJYcF9mV3Ztc0NzbF9paFZ2YUNscFdBetIBZkFVX3lxTE9VdG5wVkdQeWJHVnFvbm5fT0ZQZENHR25jN09heXl1ZUxJR3FHSXQ2OWZoTXBxZThQYXVNQlY0UEw4SWNkbUU2SFcyR3R2M3ZJYlZscDY2SmpvZXdjd3lxNWl0ZjhMQQ?oc=5",
-      "published": "Thu, 17 Dec 2026 07:40:04",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXJvdkJQUE1fbkhPRE9LUkdybUFOVWhwQk5QRW1kcHIzZVBnNGhMN0VRZy01eXc4M2plQXRSYkpGTDB2ZTdaMS1BOHpvV3F5ZmlyTHlRYzlJNTRFMUltY1NnNjd3ZVJpT3J0ZzRWdVlZZDhncXY5V2IwTXJNZExoYU1meElEX0RWSWFfQnh1aERpc3hXWW9iYnJsSFNuRFFDMHN4OWlkSk9uOUhMb2d6MF9Pd9IBe0FVX3lxTE1TekxmVnJQN3NHWl9QVExGWW4wN3ZIMFNVSkZYZWwzNk1mdFppQUdnNTlldXhRMGZqZWtrX3hTUXNPVm5wTEt1MUJhT3RTcjRaUF9PVTJQdXlRczhmbjdYR1RCT3IwUEMxczVkRE9pcXp5RFdCVmVsMkNvZw?oc=5",
+      "published": "Mon, 21 Dec 2026 18:29:22",
       "lang": "RU",
       "lane": "international",
-      "summary": "Россияне снова стали лидерами по покупке жилья в Турции &nbsp;&nbsp; РБК Недвижимость | Новости рынка недвижимости на сегодня"
+      "summary": "Как меняются образовательные маршруты: тренд на обучение в Турции &nbsp;&nbsp; РБК Компании"
     },
     {
-      "title": "Почему состоятельные покупатели выбирают Турцию для второго дома - РБК Компании",
+      "title": "САНМОСДЕЗ подвела итоги работы с предприятиями медицинской отрасли - РБК Компании",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQkw4TkZmOVZRMXc2MVE5aDJlQ3dEdVJXTEJ6QzdCVzlrbDFJTUo3alhTM25qd2xObkEwb3hFaW15SVdiRXJ0Ty1fcVRZUEdqcnkxbUxOdEN0bFpEX20zYTR5R2pmZmlHdy1iaFhxRTVjQTlmYVdoeWk0cmpoR2lXMkZ5dGpKalBMVDh1VmVjMXNPQ1Q0S24zc0RuZnZqUmRLeDRhSEhvTkwxVXoyY1RsMDRxONIBe0FVX3lxTE0zNHhPcGRsQ1RWbUFxZDd5VElzMDJJY193NXBxc21xVmluc0MydER1Y0ZMOTRZNTRUNWptT3IyVHU3X1F2Nk5JV0dmT3NFcHJJYUV3SFFHYmJMem1SNDdjbW9ieGIzc3dpMUpfa1VkNlRTVjVGRmpzZ3J5Yw?oc=5",
-      "published": "Mon, 21 Dec 2026 13:31:58",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNFB2U1pfNFQyaGRCYzUtd0ctdFJWb0RHUElLVkxBd09OYTNCalV6dWZBUWhnMHRTOHlDblNnUEFuQWk3b1ZfeldoOVVWaV92UENoVVo4dzZkVUtXdGV1QkRvNmszSFY5c0w4UE9LSzFwMmR1YTB4R3FTVzlTUDdhSnp6LVFNZUFpS0VuRUM2Y1g4ekVvMkg5OFFJVEJwMXFpMVRqZjI3cXNmMlR5UGFuYnR30gF7QVVfeXFMTVdTVUFVTFVMY0Ywc0poeGxLb2trQWhRZlJrT1o0eVpWMlRtTDRSRnZfYjdUMV9sMWpjbmZNTUNaYzFZdmlyb0dndlkyczdDMTFLWG82ZF8ydi1mSk5VRlZDbW9rNXA1M19CSVpOdFdhNkYtVFdiT1dCWTBF?oc=5",
+      "published": "Mon, 21 Dec 2026 15:14:32",
       "lang": "RU",
       "lane": "international",
-      "summary": "Почему состоятельные покупатели выбирают Турцию для второго дома &nbsp;&nbsp; РБК Компании"
+      "summary": "САНМОСДЕЗ подвела итоги работы с предприятиями медицинской отрасли &nbsp;&nbsp; РБК Компании"
     }
   ]
 }
