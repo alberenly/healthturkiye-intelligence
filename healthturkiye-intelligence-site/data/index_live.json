@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-22T21:24:56Z",
+  "generatedAt": "2026-12-23T00:29:54Z",
   "source": "Live GitHub Actions Sync (World Bank WDI v2 + open.er-api.com)",
   "liveSynced": true,
   "fx": {
     "base": "USD",
     "rates": {
       "USD": 1.0,
-      "TRY": 51.4697,
-      "EUR": 0.9346,
-      "GBP": 0.7825
+      "TRY": 51.484,
+      "EUR": 0.9344,
+      "GBP": 0.7818
     },
-    "updatedAt": "Tue, 22 Dec 2026 00:02:31 +0000"
+    "updatedAt": "Wed, 23 Dec 2026 00:02:31 +0000"
   },
   "indicatorsByIso3": {
     "ARE": {
