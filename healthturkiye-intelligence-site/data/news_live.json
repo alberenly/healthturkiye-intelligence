@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:43:14Z",
+  "generatedAt": "2026-12-23T09:40:34Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -157,15 +157,6 @@
       "summary": "Updated information about the Mayon Volcano alert level (‘Safety and security’ page)."
     },
     {
-      "title": "Ab Januar gelten geringere Festzuschüsse zum Zahnersatz",
-      "source": "Deutsches Ärzteblatt (Medical Press)",
-      "url": "https://www.aerzteblatt.de/news/ab-januar-gelten-geringere-festzuschusse-zum-zahnersatz-a84bc19d-d124-49e6-9d47-4f96bf032af2",
-      "published": "Tue, 22 Dec 2026 12:56:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Berlin – Die Festzuschüsse zum Zahnersatz betragen seit dem 1. Januar 2027 wieder 50 Prozent der jeweiligen Regelversorgung. Sie waren 2020 auf 60 Prozent erhöht worden, wurden mit dem GKV-Beitragssatzstabilisierungsgesetz vom Gesetzgeber a"
-    },
-    {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
@@ -211,6 +202,24 @@
       "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
+      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
+      "published": "Tue, 09 Jun 2026 14:17:13",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "قيود تصدير الرقائق تهبط بأسهم التكنولوجيا الأمريكية عند الإغلاق - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeDVYRVFKR0JLbC1aSnlqaUxZSmFxcWlqaWl1Q2VkMXRmcUhBci1ZS2p5Z1BxUjU2enI4cmZPaks5aDhzOGNCd1BWTU8wdmQzekZtcUxZOEhzT3UwSHRMVGNldUgzZkJucWZRbEU4YkNVSHZQT3lKdnJVbDFfSXBZcDB2bTZQYnBvX2ItdnF0LUxCQnRtRm5nVk1IeWt2ald3SkxUbUw0aVN4bDBLLWlhMEFpWl9zOXpfQW1uTl9vemp6QWlDbGxpM2FsRHJFaDRZeUVZR29ORzhLZzRXUERKcUhVRFlobk5GWDhtLTNqQUV5a1RYNGNqeUhFejRucTdsSG9VSTdzNFEwdFZObzZ2bERxTS15bU1POEpFdXFPTzNYR2haQ000cg?oc=5",
+      "published": "Tue, 22 Dec 2026 23:51:37",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "قيود تصدير الرقائق تهبط بأسهم التكنولوجيا الأمريكية عند الإغلاق &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "تطور الذكاء الاصطناعي يدفع الأوروبيين للاحتفاظ بالنقد في المنازل - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQMThHQ0dwSlB4TTZRZDdwNk8zMEF1bXhJRDVoVUhXdUdRdW1mRDJyRV9oelJmQTd3X3ZSOE8xcGtQZld1OHEtTzA0RUlueVNBMXZNOHhnMGpQLWdIZlpVcmZpZjJFQlRHYlhhU0tMRjRyVjRBaGlfQ3lrSThNME1oZ19Nb0NFNDlsYlpJS1c0UjZFcEZ5aFd0dUw0ak52dllrUDQ4UmprOFR0VW1tc28yOVh6QlBkZ2FGYW1MN3BEOTdDdll0aWlxd0wxTTlhUWdtY1pvTTRYWVVyaWg0d1JqZGM1NTZrRWpsREV1SnpHaUdkNFpGZllRamVBR1AtM19FNmZVeGduSGZBTy1aRmxIdEhhbXR2Qjg?oc=5",
@@ -247,31 +256,13 @@
       "summary": "توقعات باستمرار ارتفاع تكاليف شحن النفط في 2027 &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "\"قطر للطاقة\" توقع اتفاقية لتوريد مليوني طن غاز لكوريا الجنوبية - الجزيرة نت",
+      "title": "عجز الحساب الجاري البريطاني يتسع إلى 18.1 مليار دولار في الربع الثالث - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNMVM2WHdSQ3R0TUNrM3A3YUtpNnVDOXBrWXpXRE44b1Bqdk01eVJNYjlBY3JTdjdRRlAzLVdrbC1GelNERkRLWTBBMTJVWEwzelZDeG91a2tVSm16bzdldmpUbHNhRlZ4LTBZaktGTVd3T3Aza2dYT0NGakoxekZSV3BaTkVLSkRNN3J0eG1QT2hHZ1RDSU1ydXRpVDRja0p6dUZTcU5XZ2dWSEZwajJpMWs5UnFPMXhRT2FmdUZ5ZTdOanVuZW03QUNDYURBb3J4azNpajZFVjRuem5kYWtmVGZQdFdlOEFvNV9nUVRhZEVMb0VlSGZxQk41bEZnWnUzaS1IOUMyR0c2VktRcWloN0RKX0o3aWx3OXcwMC14NGhDUkhyUWhlQVQ0LWV2TzJwcmJHeG1vSmpHdFg4amp0S096aUM1cnBRZzJROTVsb1dWUUtWMFFIM0hVUEVJOVVWbVE?oc=5",
-      "published": "Tue, 22 Dec 2026 11:25:28",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUDZNQk1RMGxPQXZmUDNHZEFldXV3aGM2Sl9KSkRGSk94Qkh1MnJvY3BLOEYwTE5tSDRoRW9yMk5jOGhmY3hTSTI5NzN3MVVyaVVraHl5M1BaWkxFQ2tNZTY3SDZhUkdobGQtc3podzM1YUJyRWtXaVY3RUdHRFJ4NGppclNOWkFDa0o4ZVFkcTRTX0RWMjUyTm5XS3dVZTdwWHVwRjgtZ1pFSnpLR3hBNEJjQTFka2NtZC0tc3g2RkNoSXFhQllSVXc4eEpZY1BUM3ZmVFlfUFNGdVA2MkVBV1lmdkI5YWVubUlHRDVYVXd2aWd0M0Zkc0g0TElkcEhPVEJxYlZkSXhUN3BFeUtkNnpZZzY0YnJVaGxjdXlTNGtKUjBxWVZSVlMtOHpvMXFXRWpRcVhmUlVsMThlUW9lRnA2ZXRKVk1tSk1WNUdLSzdoMTJPaXlMblFSTlh1ZG5u?oc=5",
+      "published": "Tue, 22 Dec 2026 17:19:15",
       "lang": "AR",
       "lane": "international",
-      "summary": "\"قطر للطاقة\" توقع اتفاقية لتوريد مليوني طن غاز لكوريا الجنوبية &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "النفط يقفز 3.7% مع تصاعد الهجمات على الناقلات - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNY3o4N3dGSFpmbWctaUk1aUgwcGlJRUk0VTRhSml1aUtBQXRlX1hXMVczdG5xUzdidlpQNmxEZWxaelNKMVJYTzB2a0JfV0taczhpQWt3WGk0TWJSMXVFYkxBbG0tdGY0WVhIY3J4bEFYd1Y4X241NjhQRnYtVHNnWGNFTU03WFExVS05NDBnNXYyM0ViVFpQMU4yZVBGTlc0YkhjU1hUM3Y1NU5jTHYwLVhPZEVuVTBXRHBNSkM1bVJ6OVk0ZnZkb216alhuWWJiRlowSjVLSC1OTG1fcVl2WndfUm5FRmVDTE9EdnpDbU02OTBmZkxRSmJWU2QtZVEwbUVERnM4djdQQVBwd3ctNGJkMWtMcG5yUGdXUEhwS1g4T0JyVGtha05PekQ0M3lyYktfeVNZTVMtSjNZYWZxMTlR?oc=5",
-      "published": "Tue, 22 Dec 2026 10:44:03",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "النفط يقفز 3.7% مع تصاعد الهجمات على الناقلات &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "РФ за 10 месяцев увеличила экспорт шоколадных изделий в Турцию почти в два раза до 580 т",
-      "source": "Interfax",
-      "url": "https://www.interfax.ru/business/1138353",
-      "published": "Wed, 23 Dec 2026 08:22:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "РФ за 10 месяцев этого года экспортировала в Турцию 580 тонн шоколадных кондитерских изделий, что почти в два раза больше, чем за аналогичный период прошлого года."
+      "summary": "عجز الحساب الجاري البريطاني يتسع إلى 18.1 مليار دولار في الربع الثالث &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "В Турции задержали двух человек, объявленных Россией в розыск - РБК",
@@ -317,6 +308,24 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Почему состоятельные покупатели выбирают Турцию для второго дома &nbsp;&nbsp; РБК Компании"
+    },
+    {
+      "title": "Как меняются образовательные маршруты: тренд на обучение в Турции - РБК Компании",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXJvdkJQUE1fbkhPRE9LUkdybUFOVWhwQk5QRW1kcHIzZVBnNGhMN0VRZy01eXc4M2plQXRSYkpGTDB2ZTdaMS1BOHpvV3F5ZmlyTHlRYzlJNTRFMUltY1NnNjd3ZVJpT3J0ZzRWdVlZZDhncXY5V2IwTXJNZExoYU1meElEX0RWSWFfQnh1aERpc3hXWW9iYnJsSFNuRFFDMHN4OWlkSk9uOUhMb2d6MF9Pd9IBe0FVX3lxTE1TekxmVnJQN3NHWl9QVExGWW4wN3ZIMFNVSkZYZWwzNk1mdFppQUdnNTlldXhRMGZqZWtrX3hTUXNPVm5wTEt1MUJhT3RTcjRaUF9PVTJQdXlRczhmbjdYR1RCT3IwUEMxczVkRE9pcXp5RFdCVmVsMkNvZw?oc=5",
+      "published": "Mon, 21 Dec 2026 18:29:22",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Как меняются образовательные маршруты: тренд на обучение в Турции &nbsp;&nbsp; РБК Компании"
+    },
+    {
+      "title": "رئیس دانشگاه سیتی استانبول: دانشگاه‌ها باید فراتر از تولید علم عمل کنند",
+      "source": "ISNA Persian",
+      "url": "https://www.isna.ir/news/1405100200647/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B3%DB%8C%D8%AA%DB%8C-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%A8%D9%88%D9%84-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%87%D8%A7-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D8%B9%D9%84%D9%85",
+      "published": "Wed, 23 Dec 2026 09:16:18",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "رئیس دانشگاه سیتی استانبول ترکیه با تأکید بر ضرورت گسترش همکاری‌های علمی میان دانشگاه‌های آسیایی گفت: دانشگاه‌ها باید فراتر از تولید علم عمل کنند و با ایجاد پل‌های ارتباطی میان دانش و منابع انسانی، زمینه‌ساز اکتشافات مشترک و همکاری‌های پاید"
     }
   ]
 }
