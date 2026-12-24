@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T03:40:27Z",
+  "generatedAt": "2026-12-24T06:44:23Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -56,6 +56,15 @@
       "lang": "EN",
       "lane": "turkiye",
       "summary": "Total rises to 28 as health authorities expand screening and continue infection control measures"
+    },
+    {
+      "title": "Kemer Devlet Hastanesi’ne uluslararası sağlık turizmi yetkisi - Antalya Hürses",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRldxOVBKcHpzYWZ3WWRlQzRWTjZVZndZTmNtRTljeU9McVBGNnN4UjgxSE9LbURmZDgyaWRGeEx1bUVHY1dreEljMzhWYmVCX25sVnJsZzAwSWk3UVdfS2dzaVJHTWU0ZlZLWVJ1VEJjMWg3YXpzMW1xdEdRTDZHREtqNlFaNVcxU2ZTWHZSYWdtTl90MjJyOXhYUkREQQ?oc=5",
+      "published": "Sun, 13 Dec 2026 09:10:26",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Kemer Devlet Hastanesi’ne uluslararası sağlık turizmi yetkisi &nbsp;&nbsp; Antalya Hürses"
     },
     {
       "title": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak - 61SAAT",
@@ -119,15 +128,6 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık Turizminde Yeni Hedef: Hasta Sayısı Değil, Kalite Ve Güven &nbsp;&nbsp; Turizm Gazetesi"
-    },
-    {
-      "title": "Sağlık kuruluşları için 31 Aralık kritik tarih! Sağlık turizminde akreditasyon zorunluluğu - Haberton",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOY0M2bW1JZ0l2T29NQnF4MHpIeWtVRTBIRTNneG85bGNKOXZVNTJzR2RYNVc3aExwT0xkRGVnQWliMEgzVDRGeUhINE8zUHlLMG9rT0tESGN0NkRpXzg3X29QeG9sbkEta1dSOVNXZlVVay1Ld0s4S2VBYWRKb29JOUFRQS1vWXNTbnZxWkxibURSOGphdU03NkZKcWRPSHAxcm03b0U4dVc5WExZOUxZVg?oc=5",
-      "published": "Wed, 23 Dec 2026 12:56:42",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Sağlık kuruluşları için 31 Aralık kritik tarih! Sağlık turizminde akreditasyon zorunluluğu &nbsp;&nbsp; Haberton"
     },
     {
       "title": "Ethiopia",
@@ -247,15 +247,6 @@
       "summary": "روسيا تفقد مكاسب حرب إيران بأقل إنتاج نفطي منذ 23 سنة &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "منافسة تويوتا ونيسان تتحول إلى شراكة في وجه السيارات الصينية - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxONlJXb2JYdWU1VEx2RDkyUW16TDNTOG9NZThMckhDSHdNTkJPZDl1OC1EOUJ1M2xvMmp6N3VXV2x1VVJaeWFBWmpJSDBwUjRRQ285RTNzMi1ockZQNlpheHlPa3g5YldZaVA5UDRFOU9EZkVYc0pUZW5MdnllUTVXaDdrQThwNTlqZEVoNGtSMVdQM25wVWE3ZG9wU1gyb3FSZUg3SEdzYXJCM2lOWnJqQU9iVEJfS0UtbWVtU0ZUMGFMLTgyYTM1aVBxeHB6NGJuaHVTUXZJMTRJdk45MnVpTERhOG5OaVVJaTdzcnNuR1dQUG5WMWdqdHltMnEzT2IyY3d1QnRsRlE3eUpYa0F3SVFwNnllM1hORDZoWGNucGg5YVZHc0FvLWsyT2FWbGdYcXVTb1NkM2NWNGdJSnJLZHRJaHJ3U2REcFd0Rkd3b2h4Ni1RQkk2NDBR?oc=5",
-      "published": "Wed, 23 Dec 2026 15:02:27",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "منافسة تويوتا ونيسان تتحول إلى شراكة في وجه السيارات الصينية &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "الذهب يواصل انخفاضه وسط ترقب بيانات التضخم الأمريكية - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxObGdVcS1jdzZneGZWcjJBM2ZYUlg1RGJabE1HT0NTR0xuZ3gwSmxtcl9LRk4wUFZNQk50YXp0d1lKMUdGZjVTRlBoUnZGaXptX19DUEszSnhXR2Zzb2xSZDlTLXNIdlRFMG9Va3lnV0VXemFfY0Y4ZDJDRDQyWkc5VHloWkc3Y1c4N2haWmthRzhSbm1rT2ZsQnJOVGppOXJUSHlGZ3VMc3cwamlPWnRfVVd1N01BVFBvZTRVLWlaN1BQNjRUam9iTU11OENYNGRDVU13cG1WSi1Jc2pJdmtzdGVzM09zZnhNcTZHTV9EejZKQTBHdWVVX2lYUHBIUnkyMW5DVVg2cWVUVGFnOWJlcVhHSzZiUnNVTmlnR2Z2TjhvY1BjeGg1bEIxMm9QdjVZaTd4MGVMbHVnSnZuSEw2c1NwY2Jnb2E5bkt2bDF6M1FWUQ?oc=5",
@@ -263,6 +254,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "الذهب يواصل انخفاضه وسط ترقب بيانات التضخم الأمريكية &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "النفط يتراجع بأكثر من 3% بعد استبعاد ترمب تحركا عسكريا ضد إيران - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPMnFMWkVSZlFaOXZaeW1OeFZBT2tWNDh2aHVrQjZuSktnYnVBckZtYTdMQXFzWDI0cDU0X3YwWnVzaTQ0VVVYS2plZEJmSGZDOUJkME9mSEVmTHlfMmlRV1VOOG5TWEw3WWtHZzRvTS0taEhFcTFSeTJPc2FjYTRCQ05DNWFLLVlwWG8zRGhyZ2JiOFhlLU5xSkRPdVVhUVhqd21IQ0Jnb05XTlBQTWpoMTBkVEVBTWhMd1ZUeC1iVnZYTzNXRV9zdS1fRGxia2xQOTdPNmwzMU1weGlNN1g2MkljMWdyREhzTWhoV2VCRWFtTnpJYUZuVnhTQ2hPU1p1VzFIMC0xeGVzMXFJZERPU0xjR0NnUlBxYjBCLVFMczMxSjcwOXltdVlnWWhnYkpXVmlVUm1lMFdQbEc3Z3dFTmVaaVN0QkZuM0YybUQzWElQdV8yVmpxZzFaZGZJdjI0VEpPLWd3?oc=5",
+      "published": "Wed, 23 Dec 2026 20:41:26",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "النفط يتراجع بأكثر من 3% بعد استبعاد ترمب تحركا عسكريا ضد إيران &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "بيرول: حرب إيران ستعيد تشكيل أسواق الطاقة لمدة ربع قرن - الجزيرة نت",
@@ -290,6 +290,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "ثروة إيلون ماسك تقفز 203 مليارات دولار في 2026 &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "Турция предложила ввести двухнедельный безвиз для своих граждан в России",
+      "source": "Kommersant",
+      "url": "https://www.kommersant.ru/doc/9207622",
+      "published": "Thu, 24 Dec 2026 08:59:21",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Министр культуры и туризма Турции Мехмет Нури Эрсой предложил разрешить турецким гражданам приезжать в Россию без виз на срок до двух недель. Он также обсудил с министром экономического развития РФ Максимом Решетниковым подготовку к туристи"
     },
     {
       "title": "В Турции частично обрушился шестиэтажный дом - РБК",
@@ -328,15 +337,6 @@
       "summary": "Новый год на Юге: размещение в южных санаториях подорожало на 7-10% &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Россияне снова стали лидерами по покупке жилья в Турции - РБК Недвижимость | Новости рынка недвижимости на сегодня",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1hcFppbHBHdlY0ZmthVmk2anRCZ0k5RHpVNmd3d1ZkSVhFbjd6OGgxaXJCWjAwTE5oZWRWREN0WnRublMtVWVYSlJYcF9mV3Ztc0NzbF9paFZ2YUNscFdBetIBZkFVX3lxTE9VdG5wVkdQeWJHVnFvbm5fT0ZQZENHR25jN09heXl1ZUxJR3FHSXQ2OWZoTXBxZThQYXVNQlY0UEw4SWNkbUU2SFcyR3R2M3ZJYlZscDY2SmpvZXdjd3lxNWl0ZjhMQQ?oc=5",
-      "published": "Thu, 17 Dec 2026 07:40:04",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Россияне снова стали лидерами по покупке жилья в Турции &nbsp;&nbsp; РБК Недвижимость | Новости рынка недвижимости на сегодня"
-    },
-    {
       "title": "Турция закроет часть неба над Черным морем - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaOHMycE5tQ2w0b0h1MURWUEpYeTRvc2Y1S0tYXzNTOVQ2cm5EWmV6dVpQaW1zSXpUdTRDVTZIS2M4X3YzX2NFMzlnZVU2Q3doOFBqVWtvTEVwdERzWnl3dFN1UGdnb2tDZlZVR2hwbFrSAXtBVV95cUxQMzlpQ1Fld3dUN0RmUmtTWHVYLTNYQnYyWEZERjZCSklvckhtSjNMdERERTFEYzRjVktRZktZeU9FQXprYnFYOEcxZU1zaUdCQndCd09UQjFQY1FlbjkzSkxsdGp4UHQ3ZjJYdkdYbjJFLWdwLWFGX01xZ1U?oc=5",
@@ -344,15 +344,6 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Турция закроет часть неба над Черным морем &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "اختلافات نظامی میان سوریه و عربستان درباره نحوه رویارویی در یمن",
-      "source": "ISNA Persian",
-      "url": "https://www.isna.ir/news/1405100300897/%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D9%85%DB%8C%D8%A7%D9%86-%D8%B3%D9%88%D8%B1%DB%8C%D9%87-%D9%88-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D9%86%D8%AD%D9%88%D9%87-%D8%B1%D9%88%DB%8C%D8%A7%D8%B1%D9%88%DB%8C%DB%8C-%D8%AF%D8%B1-%DB%8C%D9%85%D9%86",
-      "published": "Thu, 24 Dec 2026 01:23:24",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "وب‌سایت «ترکیه تودی» به نقل از مقام‌های سوری گزارش داد اختلاف‌نظر میان افسران سوری و سعودی درباره شیوه‌های مقابله در یمن، موجب بازگشت شماری از مستشاران نظامی سوری به کشورشان شده است."
     }
   ]
 }
