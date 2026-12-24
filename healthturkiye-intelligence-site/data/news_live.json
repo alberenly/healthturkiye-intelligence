@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:40:38Z",
+  "generatedAt": "2026-12-24T15:37:03Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -130,6 +130,33 @@
       "summary": "Pamukkale Üniversitesi Hastanesi 'Sağlık Turizmi Yetki Belgesi' aldı &nbsp;&nbsp; Medimagazin"
     },
     {
+      "title": "Kenya",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/kenya",
+      "published": "2026-12-24T13:52:22+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "New information about Ebola screening (‘Entry requirements’ and 'Health' pages)."
+    },
+    {
+      "title": "Somalia",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/somalia",
+      "published": "2026-12-24T13:36:22+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including to the Terrorism, Political situation, Crime and Public offences sections (‘Safety and Security’ page)"
+    },
+    {
+      "title": "Mozambique",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/mozambique",
+      "published": "2026-12-24T12:59:53+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "FCDO now advises against all but essential travel to the district of Nipepe in Niassa Province. FCDO continues to advise against all and all but essential travel to other parts of Mozambique (‘Warnings and insurance’ and ‘Regional risks’ pa"
+    },
+    {
       "title": "Ethiopia",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/ethiopia",
@@ -155,33 +182,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "Updated information about illegal drugs penalties, including reference to the death penalty ('Safety and security' page)."
-    },
-    {
-      "title": "Slovakia",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/slovakia",
-      "published": "2026-12-23T15:13:32+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Addition of Mountain Rescue emergency service number in Slovakia ('Getting help' page)."
-    },
-    {
-      "title": "Uganda",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/uganda",
-      "published": "2026-12-23T13:56:57+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated link to Ugandan Ministry of Health guidance on information about precautionary measures in response to the Ebola outbreak in the region (‘Health’ page)."
-    },
-    {
-      "title": "Sri Lanka",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
-      "published": "2026-12-23T10:26:40+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including Detention and prison sentences, Using cameras, binoculars and drones in secure areas, Religion, Road travel and Taxis and Tuk Tuks ('Safety and securi"
     },
     {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
@@ -238,13 +238,13 @@
       "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "تركيا ترفع الحد الأدنى للأجور 30%.. هل يصمد أمام تكاليف المعيشة؟",
-      "source": "Al Jazeera Arabic",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/24/%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%aa%d8%b1%d9%81%d8%b9-%d8%a7%d9%84%d8%ad%d8%af-%d8%a7%d9%84%d8%a3%d8%af%d9%86%d9%89-%d9%84%d9%84%d8%a3%d8%ac%d9%88%d8%b1-30-%d9%87%d9%84-%d9%8a%d8%b5%d9%85%d8%af?traffic_source=rss",
-      "published": "Thu, 24 Dec 2026 11:03:16",
+      "title": "مذكرة تفاهم تركية عراقية بشأن تنفيذ وتمويل «طريق التنمية»",
+      "source": "Asharq Al-Awsat — Economy",
+      "url": "https://aawsat.com/node/5356501",
+      "published": "Thu, 24 Dec 2026 13:56:34",
       "lang": "AR",
       "lane": "international",
-      "summary": "رفعت تركيا الحد الأدنى للأجور 30% إلى 36.5 ألف ليرة لعام 2027، لكنه يظل دون حد الجوع وتكاليف المعيشة، مع استقرار التضخم قرب 30% وترقب زيادات جديدة في الضرائب والرسوم الحكومية."
+      "summary": "وقّعت تركيا والعراق مذكرة تفاهم حول خطوات تنفيذ وتمويل مشروع «طريق التنمية» تمهيداً للبدء فيه خلال الأشهر الأولى من العام المقبل"
     },
     {
       "title": "النفط يتراجع بأكثر من 3% بعد استبعاد ترمب تحركا عسكريا ضد إيران - الجزيرة نت",
@@ -256,15 +256,6 @@
       "summary": "النفط يتراجع بأكثر من 3% بعد استبعاد ترمب تحركا عسكريا ضد إيران &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "روسيا تفقد مكاسب حرب إيران بأقل إنتاج نفطي منذ 23 سنة - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQMVJPWUVCRzBmLXpWYnJ5NEhHcGk4TFUyYnhVMGJoc3duX3RLcGtQUkpCeFQ5azJheTFfYjgzbWpCbUhieG1BSXZwZTh0WGNxZmhVSHUzWWJaQnRWWm9fQVZPREZVVVZCcHpDemNUVE5Zbkk1NFloYXRqSDMtQmpISWtmWUY2c3pxbkpUemFpY2pvSHlKc0JxOEdVbHBpN1NjcWRQZnVvN1FFVmVOdDRrWFR5NUVRWmd4bUNqNkxqejNmZmQ5Y0xMSEhlUjFHb0JMYnpob2g2MkFDSVdES3Y2NHVwN0JZYl80RDVQSlY0TnBtdHhXbDZ6UlFwUzV1bkd4R3cyUFZ1Ql9yZFdBOVR6QlIwRmdaOG02em9TQVdLZnBmMTVmRy1YekwyX1VkSlVqT0RSbl9HZ255d1hhRE9jUlZBSGU2QldPNWZsdnNOeU8xRVRnVHBVQ09rMA?oc=5",
-      "published": "Wed, 23 Dec 2026 14:08:26",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "روسيا تفقد مكاسب حرب إيران بأقل إنتاج نفطي منذ 23 سنة &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "ليبيا تعيد فتح خط نفط \"الحمادة – الزاوية\" بعد خسائر تجاوزت 56 مليون دولار - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOY3owZWpJbUpfNm9mem5YZmllMjFnd0VCNVJsM3hDMVpQRDRXMmtucklGUm1WRWF5RnJ2R1Z6dTN3WDBIVHRFX3dYaFlFaWVCUWU5Vk16ek4wTi1mR0QydmtMZU5USWhhMmhsbjNNejNXcTV1Yl83UFhjVFNKeHd5VVdVUEFyS3Vmb19MbnJhX01TWWN6Vnl5MU1YeXNrMVlCazJVMTM5WXZNRVJwVXZfQXFSYjc2MjhieHBDM19DVFZybXFxUHBpYnIzSHF1ZWIzY1E1eUdKeXltN283MXowMmN5ZUxIMHBLdERsMHA5UC1NamNXNkpaVlh1VmppMngtRzZZUVozcElGSE9aQkgxcmhUN3hSclBXTm9waURDeW9Kdw?oc=5",
@@ -272,6 +263,24 @@
       "lang": "AR",
       "lane": "international",
       "summary": "ليبيا تعيد فتح خط نفط \"الحمادة – الزاوية\" بعد خسائر تجاوزت 56 مليون دولار &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "خُمس الذهب بأفغانستان.. تنظيم للقطاع أم عبء جديد على المستثمرين؟ - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQcUdCbFZfeE1fX25LUVBfckdhNkNVTHBLbWpOQkxGcjVkc1R1TU9Nam5vVlhWN1hQMXBUZGNRMUpVUXZhQ1NEd0VpdUY1LUdqSTZzN0tZRlZSMXpCbGpfVlg0XzZtUTZ2VXA1YUZ3WG1hMjl2Y09ONFNKcDFRZWdFTkVIRUFFQXNscW5GMWpTc254b1FxNDlMU3RpMTdyWHhlalpYZXNMbUhqbFBXYlE0cnZWV3NqMF9DOE1HX2tBVFZPT3l2MFBYYTJnb2xfcllOZTVPQ2hGOGNYTG5pMTVvekF2WlJQQjJhOGViRG93UDRjWVcxMzduaWhlTndIQlR5N0JlbHVhV0h1LUo5MGtwWTRXeUVoV2Ziak12N0xSbGFzaDNYRXBhT0VpMTRVN05McWRpM3FyU1dMQ3VJSFdrcVJ0QVZKalVtRHc1YndnQjJBdVFNX242UmNR?oc=5",
+      "published": "Thu, 24 Dec 2026 12:20:49",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "خُمس الذهب بأفغانستان.. تنظيم للقطاع أم عبء جديد على المستثمرين؟ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "تركيا ترفع الحد الأدنى للأجور 30%.. هل يصمد أمام تكاليف المعيشة؟ - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPcTlxMHZKcWF1OGRZdEtJYmp6SUVqai1PemcxTVJpcGNnUGFJRzdMOTM4cWRLU0hMU0pGME5FVXo0ZThBb0FMVnF0aTVHVE1PMW5TOTVsUzFOMEx1X2h6R3VLMHRtNHp2cXZjbWhPeG51c0lqV1Jub2RnRkdseDRRZU12T1FiWUxZb2dwQUllbGs2YnE2alM5eEprVVlCRlV6a1F3TXhKeEFLWDktMGQ5SWtxem9vX3VQcUZIWGw3U1RvOVlPcjF1TW9JOTIxYnpGN1U5RU5XS2wzQ2lXQXJWdVVhV2l0SXRsanVibjE1RGpzZ0R6cWVBdC12V3BheWRoUl84OHR6RHZsYTBERG5lV0ExbEcwQ1JBb2xkcGlrT1hJTWZLbERLRnUwOE1YT3FMaUxES3A5WERtWGhIdHplSk1ocExWdk5pSHMzZW9aNE5fMkx2MENhZ1hsLWlRMEk?oc=5",
+      "published": "Thu, 24 Dec 2026 11:03:16",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "تركيا ترفع الحد الأدنى للأجور 30%.. هل يصمد أمام تكاليف المعيشة؟ &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "ثروة إيلون ماسك تقفز 203 مليارات دولار في 2026 - الجزيرة نت",
@@ -283,42 +292,6 @@
       "summary": "ثروة إيلون ماسك تقفز 203 مليارات دولار في 2026 &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "تركيا ترفع الحد الأدنى للأجور إلى 710 دولارات في 2027 - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNY0l6bjJlbF9Od3VLRHFFa19LVTc4dnJxd0oyM3plc3NwaUZVYzh5UXJBVmlRbVJDNEIzcEhtYmMyWDU4WXpHbzNJOHJxTWFWQmFmeFNPeHdhZjRjaXhkTjRTdy1ncVRjTC1SMnE3ZzJNU1EtMjdfNjRsZmN0cllKekZ0bk0yOXA2VG1BbVd3eGwycmF1LUdzNU9OeWpUZkNyaHFMOUc1NTBHb2VpMzh5dEh0UXRLS1R0VzkyR0ZEdlBrTTJzM1pWazNUNU95ZDRldXdXLXB3TkxIYjl5OU9BX0laSDZJUHUxc0VvODFXeGkyaVRVN2dUZEI4dkxnc2R4UGY5QzRMTVdlYWdwY1FVd1Z4RFJOZHBibEZobU9WZGUyYW9ONUZjUjZCSnVMaDZDdWc1SUQ2VXlYOEtpM1dJQmdSS08wODg?oc=5",
-      "published": "Wed, 23 Dec 2026 14:32:50",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "تركيا ترفع الحد الأدنى للأجور إلى 710 دولارات في 2027 &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "Минобороны Турции объявило о начале процедуры передачи российских С-400",
-      "source": "Kommersant",
-      "url": "https://www.kommersant.ru/doc/9208104",
-      "published": "Thu, 24 Dec 2026 14:45:31",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Министерство обороны Турции начало процедуру передачи российских зенитно-ракетных комплексов С-400 для того, чтобы США сняли со страны санкции и включили Турцию в программу производства истребителей F-15. Об этом пишет Turkiye Today со ссыл"
-    },
-    {
-      "title": "Очередная встреча в формате 3+3\" пройдет в Баку в 2027 году",
-      "source": "Interfax",
-      "url": "https://www.interfax.ru/world/1138729",
-      "published": "Thu, 24 Dec 2026 15:10:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Очередная встреча в формате \"3+3\" (Азербайджан, Армения, Россия, Турция, Иран, Грузия) пройдет в Баку в 2027 году, заявил глава МИД Азербайджана Джейхун Байрамов.\"Не исключено, что в следующей встрече в формате \"3+3\" в Баку в 2027 году прим"
-    },
-    {
-      "title": "\"Росатом\" в ближайшие дни начнет этап физпуска на I энергоблоке АЭС \"Аккую\" в Турции",
-      "source": "Interfax",
-      "url": "https://www.interfax.ru/russia/1138720",
-      "published": "Thu, 24 Dec 2026 14:38:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "\"Росатом\" в ближайшие дни начнет этап физического пуска на первом энергоблоке АЭС \"Аккую\" в Турции, сообщил гендиректор госкорпорации Алексей Лихачев на ежегодном Дне директора."
-    },
-    {
       "title": "В Турции частично обрушился шестиэтажный дом - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFaXROMzZFX05BVFBqaDdscGlYUTNiazhqb2tsYzlKTFRaQm5UcEx0WUJ4RVVXR1hfSV9UYkdiU1V6R0hURUxKRUZNR2JyUS0zaXJBNHhLY1A5U21fXzREemJFcGJSZw?oc=5",
@@ -326,6 +299,15 @@
       "lang": "RU",
       "lane": "international",
       "summary": "В Турции частично обрушился шестиэтажный дом &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "В Турции предложили ввести безвиз для поездок на две недели в Россию - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZXNPNkRwVE45a2VmZGcyLW1hellaT2tRUjhzeHRNb0pwNzF5R3FCS3NEbWJYT3QyUlJuSmYyV1FsaFZsaUpkSTlqTGpzVTA5NDViNW1BaDZBcUxjWk4tNDB1T3Z1RW4yd2FNOThfaFlkWl9oRk1mN3JlX2JQVUVBblJB0gF6QVVfeXFMTWppRU1ueEdOVkdpbkJRYUQtWWxxdTFfcEhoS2tVRXBoUTNMMEFjODVtaTRZZ0xvUGdBak1WM3N0dmo0a2JVVTdNQ0J4QnZGQmpIVlBibjJSN3dDdk9RUFRpUUJ3NldoRnJ0VU14ajg4bmF5b1hNZGVOOVE?oc=5",
+      "published": "Thu, 24 Dec 2026 08:15:49",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "В Турции предложили ввести безвиз для поездок на две недели в Россию &nbsp;&nbsp; РБК"
     },
     {
       "title": "Anadolu раскрыло «дорожную карту» по отказу Турции от С-400 - РБК",
@@ -344,6 +326,24 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Китайские инвесторы увеличили покупки недвижимости в Турции почти на 59% &nbsp;&nbsp; РБК Компании"
+    },
+    {
+      "title": "Турция закроет часть неба над Черным морем - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaOHMycE5tQ2w0b0h1MURWUEpYeTRvc2Y1S0tYXzNTOVQ2cm5EWmV6dVpQaW1zSXpUdTRDVTZIS2M4X3YzX2NFMzlnZVU2Q3doOFBqVWtvTEVwdERzWnl3dFN1UGdnb2tDZlZVR2hwbFrSAXtBVV95cUxQMzlpQ1Fld3dUN0RmUmtTWHVYLTNYQnYyWEZERjZCSklvckhtSjNMdERERTFEYzRjVktRZktZeU9FQXprYnFYOEcxZU1zaUdCQndCd09UQjFQY1FlbjkzSkxsdGp4UHQ3ZjJYdkdYbjJFLWdwLWFGX01xZ1U?oc=5",
+      "published": "Sun, 20 Dec 2026 07:12:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Турция закроет часть неба над Черным морем &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Почему состоятельные покупатели выбирают Турцию для второго дома - РБК Компании",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQkw4TkZmOVZRMXc2MVE5aDJlQ3dEdVJXTEJ6QzdCVzlrbDFJTUo3alhTM25qd2xObkEwb3hFaW15SVdiRXJ0Ty1fcVRZUEdqcnkxbUxOdEN0bFpEX20zYTR5R2pmZmlHdy1iaFhxRTVjQTlmYVdoeWk0cmpoR2lXMkZ5dGpKalBMVDh1VmVjMXNPQ1Q0S24zc0RuZnZqUmRLeDRhSEhvTkwxVXoyY1RsMDRxONIBe0FVX3lxTE0zNHhPcGRsQ1RWbUFxZDd5VElzMDJJY193NXBxc21xVmluc0MydER1Y0ZMOTRZNTRUNWptT3IyVHU3X1F2Nk5JV0dmT3NFcHJJYUV3SFFHYmJMem1SNDdjbW9ieGIzc3dpMUpfa1VkNlRTVjVGRmpzZ3J5Yw?oc=5",
+      "published": "Mon, 21 Dec 2026 13:31:58",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Почему состоятельные покупатели выбирают Турцию для второго дома &nbsp;&nbsp; РБК Компании"
     }
   ]
 }
