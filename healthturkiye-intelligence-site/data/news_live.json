@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T12:31:53Z",
+  "generatedAt": "2026-12-25T15:31:48Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -31,6 +31,15 @@
       "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
     },
     {
+      "title": "Flu, COVID-19 hospital admissions rise sharply in Greece",
+      "source": "Anadolu Ajansı — Health (EN)",
+      "url": "https://www.aa.com.tr/en/health/flu-covid-19-hospital-admissions-rise-sharply-in-greece/4171068",
+      "published": "Fri, 25 Dec 2026 16:40:17",
+      "lang": "EN",
+      "lane": "turkiye",
+      "summary": "Influenza admissions jump 68% in 1 week, COVID-19 hospitalizations increase 38%"
+    },
+    {
       "title": "Greek hospitals under mounting pressure as respiratory infections surge",
       "source": "Anadolu Ajansı — Health (EN)",
       "url": "https://www.aa.com.tr/en/health/greek-hospitals-under-mounting-pressure-as-respiratory-infections-surge/4168965",
@@ -49,13 +58,76 @@
       "summary": "899 people with COVID-19 hospitalized including 25 in intensive care units, up from 705 patients in previous week"
     },
     {
-      "title": "Norwegian hospital reports 9 new antibiotic-resistant bacteria cases",
-      "source": "Anadolu Ajansı — Health (EN)",
-      "url": "https://www.aa.com.tr/en/health/norwegian-hospital-reports-9-new-antibiotic-resistant-bacteria-cases/4168869",
-      "published": "Wed, 23 Dec 2026 17:41:01",
-      "lang": "EN",
+      "title": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak - 61SAAT",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTBiOTIwZXYybFByT0lQSmExRWloRG9fUFlTbDRJeWVKUC1KY2lodUZnQVhENnl3T1V1dkhTckxfLU12SUt2YnF1ZjZuTU1kZmJ6SXRFc21GaVRrODZkT3VoemNxck1JVTlFcHEzSmFrNEI3a09xcjlvX2NyQ0JUWWQwUUN2anJKUXc?oc=5",
+      "published": "Wed, 23 Dec 2026 15:21:00",
+      "lang": "TR",
       "lane": "turkiye",
-      "summary": "Total rises to 28 as health authorities expand screening and continue infection control measures"
+      "summary": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak &nbsp;&nbsp; 61SAAT"
+    },
+    {
+      "title": "Kemer Devlet Hastanesi’ne uluslararası sağlık turizmi yetkisi - Antalya Hürses",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRldxOVBKcHpzYWZ3WWRlQzRWTjZVZndZTmNtRTljeU9McVBGNnN4UjgxSE9LbURmZDgyaWRGeEx1bUVHY1dreEljMzhWYmVCX25sVnJsZzAwSWk3UVdfS2dzaVJHTWU0ZlZLWVJ1VEJjMWg3YXpzMW1xdEdRTDZHREtqNlFaNVcxU2ZTWHZSYWdtTl90MjJyOXhYUkREQQ?oc=5",
+      "published": "Sun, 13 Dec 2026 09:10:26",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Kemer Devlet Hastanesi’ne uluslararası sağlık turizmi yetkisi &nbsp;&nbsp; Antalya Hürses"
+    },
+    {
+      "title": "11 ülkeden sağlık turizmi için Trabzon’a geldiler! Trabzon'dan yaylara yatırım çağrısı - Haber61",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOWNxNmVOZ3B5OXpUNE1DRWV0ODFvQWU0ZGxsd0NmTU1rT0FPWXZsWHZOREYxNE93R3Zua2tSSWNlSGY1ckhGU2VCTGFuMld4YXhfUFFMLXVGZlQzZDNkSHJneWZlbzc5YXRnRlFEYW5RWUxlYk1FeUZOUGs2RU1HT1VPQTNFbGE5dE9ucThuQmhYOERickNENzRnUkMtZw?oc=5",
+      "published": "Thu, 24 Dec 2026 08:30:54",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "11 ülkeden sağlık turizmi için Trabzon’a geldiler! Trabzon'dan yaylara yatırım çağrısı &nbsp;&nbsp; Haber61"
+    },
+    {
+      "title": "Sağlık turizmi için Körfez ve Kuzey Afrika'dan 11 ülke temsilcisi Trabzon'da buluştu - Haberler",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSXZjcTByT1AzVFBmWDd5UlRzTGkzYk12aURjZTF1S2ZiNUI0bjVfWmZ5ZkJQZWxnaE9MaWt1MVhod1NYelBNb2VFakdpSmF4UHdkUnVPNUlzSi1JZks4TkZKRTBUOERVV3dKMHAyQlk1N3ZhcVBMUWFaSVhkcDVwSmw3NDRmWG5FMWFtWEh6UlU2YkNkemxYbXg0YW1YUXRG0gGbAUFVX3lxTE5rbEpQQ2N6X0Y4NjZicFlRcGlJWkJEc3lOcHphTU9DM0VDTXNHQ3VGVmlaTUhQRWExT0lyTmFZeFZkakRwMXVPRG43Rml1UDZfUzVXMmxUQjQwTGVWUjh6eXJZckw0MkVnbVVNal9LcWNwNlV4Ql9abWV2UHZZN3RHX2JvTTRZZ0J5dTJQRUhnUmh6RWdjdThnT0tV?oc=5",
+      "published": "Thu, 24 Dec 2026 10:36:04",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Sağlık turizmi için Körfez ve Kuzey Afrika'dan 11 ülke temsilcisi Trabzon'da buluştu &nbsp;&nbsp; Haberler"
+    },
+    {
+      "title": "Trabzon'da 11 ülkeden sağlık turizmi temsilcileri panel ve iş görüşmelerinde buluştu - Son Dakika",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQM1Y3Vk5DZkJEY25UclZzU0dEbW1GZEN4TEFQV2hpeDlDUXhDZFdUU0ZQSDhGazRIWkRRdjA3cDdNczJ5R2JXQURpVUxPa2gzRFRaZ3VXY1Jsc2tZajZYVnlhdDlKVHJRdVN1eV9qWmdHUko3MFVicGhaQkNudVRYV09mckZZZ3ZNU1BXQjItZmJHU0Q4TWFJbi1xdml5UUXSAZsBQVVfeXFMTzM3RFYwRWo3SFduRFhIREFzY3JiQ01wSkVIQjJ5QkluZ05xa01GYnViZm1yMVNtZnRfLWtoMENMTmJqTEZpNUd5TVNnR21GNnZiZVA5QnBlNXFNaG1NQTVtandJSmRobVpmbEk1Wno2M0xpeXh2S0k0aUZWWnFab1FQdno5UXBoSXlfNVpVdVEtU3B5RmhpeVZBcFU?oc=5",
+      "published": "Thu, 24 Dec 2026 10:41:41",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Trabzon'da 11 ülkeden sağlık turizmi temsilcileri panel ve iş görüşmelerinde buluştu &nbsp;&nbsp; Son Dakika"
+    },
+    {
+      "title": "Dr. Özgen Aytaç: İzmir’in sağlık turizmi potansiyeli yüksek - Ege Saati",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMk9RRnduUXp5ZGQtZlM4TG5XMmpBVmY1ZW5hdFJMRFZzUTQwNDlUREpaZWExMFR4Ukc5ck9QSEJRVFlqZEoyZUc3aUU2aW1KTldrUWcxQUxGZzJoWXR3NUFKcWRCMGpXeWVRMlRUUDZtQlUzU2lLWHo0Wlc4d0FselpZRjFhVmQ3YjNSVg?oc=5",
+      "published": "Fri, 25 Dec 2026 08:41:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Dr. Özgen Aytaç: İzmir’in sağlık turizmi potansiyeli yüksek &nbsp;&nbsp; Ege Saati"
+    },
+    {
+      "title": "Trabzon'da Sağlık Turizmi İçin Uluslararası İşbirlikleri Geliştiriliyor - Mersin Haber",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZVlfcnNuQlRrMVBGY2NlOXR0c1hoOXB6ck9LVnprOFBTVmpQTEFhUDNkbXZ6aWxHZ3hsZFlHR180dV9pUXBldnB2N2U3bVI5U1oxSENOejMzM1VvazI4eldWaDU0N0xpR094MnpiazBZVG8xS090OEVqbWE1XzNNTlZaOFllWHF5STFwcGVQdUlsU2hBaU1vYTBtUGdjOEI5WTB0aUdsaXlHRFI0ZnlWTdIBV0FVX3lxTFBqQ1JTZ1VtM3RYcGlHVEc5anh4VlpJZ3FzalI5cjB0RnJkSlZyNVVOSVZTYkNFcGx4VXVia1EzaUtac0F1NGhkLU0zVXExaW5yVGFkWlZ3OA?oc=5",
+      "published": "Thu, 24 Dec 2026 10:36:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Trabzon'da Sağlık Turizmi İçin Uluslararası İşbirlikleri Geliştiriliyor &nbsp;&nbsp; Mersin Haber"
+    },
+    {
+      "title": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu - www.turizmdays.com",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzN2SXBBS21RWXNKWlVob0pXcjdiTEdVUENOd245bmVhNUJmYVp6LWluRmM1aGJBbkZQU04tNmVfdmZmaTBCYXBWSk00S01QVlhqS1piQjMyMkpkYVRIcU5jMGhuRkVnUG5XN1VuLTVQQWpDb3NmNHRPaXZDeUlEQzJDNmt0dw?oc=5",
+      "published": "Tue, 15 Dec 2026 23:13:17",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Avrupa Sağlık Turizmi İTM Tuzla’da Buluştu &nbsp;&nbsp; www.turizmdays.com"
     },
     {
       "title": "Kenya",
@@ -124,7 +196,7 @@
       "title": "Falsche Anwaltsbriefe zu Lotto und Gewinnspielen - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3NSOTlaOGpJWjBySUxnOEp4aFhUb0VGWGxvZWFMRWFDOGd1TFItSWZ0WEZXLUFRWnBiQkVMbnpXYjViT0hOZEpRd0Joem55Sk1rNjYyQjBDZ2MyVXZmek5vY2JPa2VLTnNnd2lBdzY1eTJlSVBuRklXRFEycWNrOGwwZGZMWGJmZnl5bXN3Rm1zdEJ3SHJrUHFEaENpTTY2R2VQV3hkUG42LU95Y0hMYU9ZM0dLeG9XSHdxSWRHWGxqUE5C?oc=5",
-      "published": "Wed, 23 Dec 2026 15:59:19",
+      "published": "Wed, 23 Dec 2026 08:00:00",
       "lang": "DE",
       "lane": "international",
       "summary": "Falsche Anwaltsbriefe zu Lotto und Gewinnspielen &nbsp;&nbsp; Verbraucherzentrale"
@@ -166,6 +238,15 @@
       "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
+      "title": "صادرات الغاز الروسي إلى الصين تتجه لمستوى قياسي في 2026 - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQYkpOR0VJUGk0b1JpQXQ2TTE0S1RZTnoyQjVIZS1XNmk0ZDdPbW9QTmduQmxFMjNzdzRsdFlwRERNQ0hWTGQzUFR4MkZyUnh2UXZyZzVGcGloUi1iTFhNeFVSenNPMUNCYWZxWnJYQnFwczNTWDhyN290Qk85YmluZTVVQUl1WmU5LTE4eW9nUXlwM3dGemJjZGpnd3dMSzF3dExnMGtMdkozMmdSaFU4NFpvYUJlX2VSRGJkSllmN2xpMUg3U00tY1VWdkd3T2w4bFAyc2Y3S2k3Q2VuQS16OE9hUzFqRk1IdnJPSFVwcWhKZ3N6OGhkOXhBbVlWbEt0THRNeGhkU054bGRNX1FtRXRtdHNxNnpWbWthc0N2dksxSzlOeW5Xdi05aXhKOEdNSHZsN2ctQ3BGZEVRdm5icDRaYVhfZFkyVWc?oc=5",
+      "published": "Thu, 24 Dec 2026 21:45:38",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "صادرات الغاز الروسي إلى الصين تتجه لمستوى قياسي في 2026 &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "هل يصبح النحاس نفط الأردن؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRnpuYXpZbGpQb21jZXdGRHRpejVVM1dQVmNYV2MtcjhEdjVZNGJpVVBqUWpLd2xRdjNUX0NkVm9lcFNPcV9jU2lRajJfMTNxUXMwejM2Z3VQQnljUHQydXdpM21sUWo2X3NwM3lfX2psY0p4andUNWVhclpLVU5JUGp4WW10VGZBd05VUlZnV3d6UkhVSUpna3JpOU1FUWd0bXVWVjVWM1IxanhfZjdhbkRtdnFpYzg1eWJxdldMZGFnZnAzVERXenNfYjFrdWR0LWswU2dhTUhLZFZZUWJZQ2FkaEcwd0VsdzlLUGxnU002bENHT3lXVWF6TGpHTzV2TDZJNEFoR2E?oc=5",
@@ -173,6 +254,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "هل يصبح النحاس نفط الأردن؟ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "الذهب يسجل خسارة أسبوعية ثالثة على التوالي - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOOXA0UnBBSWZfOWhPTE1hT0NfcDgtQXJyZ1g1bmJxSEFOaWYxYVNPbm5DVElmVFFOQ0hqLTdJTWNFUkc1NS1ZQW5KNlhMTk8tVUhxWFJiMWtDNS03OTNBdmppTmJtMGZ3dXdiVmtEODV3RDRuMW53bDNadVJzNlBRcS1EeTdWNy11RDJvQVVtWVRkWFVwMU41Vm5uMzhhYXBZRGxnSmI1bUhmenRMOE9yWE5Ud1VraGZkdkp5NjNHbDZ6LWNocl9pNXROSXgwWWFxcDhtUnZBZ0I4LTJfSkJvMEZXSVJnZmREVVpLWTM4SHNzbW9hX1REVEdackhvd2x1eE1SMXlKbmJkN0hKVnF5OVV0cjhGR3dzUUpQLTBzbk5MeWlpTDhwYzBPSlRVRzRIZ3VVMjVXQUxsX1hWbTBDSVdXUEhnTlhhakE?oc=5",
+      "published": "Fri, 25 Dec 2026 11:30:58",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "الذهب يسجل خسارة أسبوعية ثالثة على التوالي &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "الدولار يتجه إلى تسجيل أفضل أداء سنوي منذ 2022 - الجزيرة نت",
@@ -184,33 +274,6 @@
       "summary": "الدولار يتجه إلى تسجيل أفضل أداء سنوي منذ 2022 &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "صادرات الغاز الروسي إلى الصين تتجه لمستوى قياسي في 2026 - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQYkpOR0VJUGk0b1JpQXQ2TTE0S1RZTnoyQjVIZS1XNmk0ZDdPbW9QTmduQmxFMjNzdzRsdFlwRERNQ0hWTGQzUFR4MkZyUnh2UXZyZzVGcGloUi1iTFhNeFVSenNPMUNCYWZxWnJYQnFwczNTWDhyN290Qk85YmluZTVVQUl1WmU5LTE4eW9nUXlwM3dGemJjZGpnd3dMSzF3dExnMGtMdkozMmdSaFU4NFpvYUJlX2VSRGJkSllmN2xpMUg3U00tY1VWdkd3T2w4bFAyc2Y3S2k3Q2VuQS16OE9hUzFqRk1IdnJPSFVwcWhKZ3N6OGhkOXhBbVlWbEt0THRNeGhkU054bGRNX1FtRXRtdHNxNnpWbWthc0N2dksxSzlOeW5Xdi05aXhKOEdNSHZsN2ctQ3BGZEVRdm5icDRaYVhfZFkyVWc?oc=5",
-      "published": "Thu, 24 Dec 2026 21:45:38",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "صادرات الغاز الروسي إلى الصين تتجه لمستوى قياسي في 2026 &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "أسعار الغاز في أوروبا تتراجع مع توقعات بطقس معتدل - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPNmlfeG9ZOGVHZmV1RHNWbFQzZ3ByaWtseUVSN1FfaktwT0RyWTUyU2dVdjlpTm03Ulk0SWNic2ZYR2R1WjF4cjMtR3NSUnY5V3pMUHgyN192VWxiTEYyNjhiMGE1cUJrQ1IyWTBneGc3M2RhQk9lRkJETmlOOHhwUjZpSFl2dnJnUW8yLWx1eXI1YWd4c3BYX1d2Z21hcm5aM1AxS3V6dDZHWHdtQ004VEttUXpPVkpuaXRxd1loWFlTZHF0NkdvQ1ozaFhjQ1ZSbU1CdUxFUUpSOG5qdDZ2a2pPSFdXX2dPWVVyekpjemg0dU9XQUstTjNfeW5zem12ZTQ4WmJDRm9aSUlIS1JfUUxpYWJqdlZxVlRMOVoxT3VxNkZOUHh1SWRCckVFSFNESVBpWEdKbnhhQzZSZTZtYzZUSG9DeXU0SThrdEdqazlFWWRiLU1McWlYQU9iSkdwdWRz?oc=5",
-      "published": "Thu, 24 Dec 2026 14:12:50",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "أسعار الغاز في أوروبا تتراجع مع توقعات بطقس معتدل &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "الديزل في أمريكا دون 5 دولارات للغالون لأول مرة منذ يوليو - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPNVpzQkVSX3pseW9FVVIxUldMWFY1bU9kZ19BUkpzc3hGLWVXNnBUal83Wkt0cWp1c1NJWmtTWHYyVFl6VlZHbUMwSW9hbndTN2NBMVZkeEVkTlBOQl9IMnJGWC1xNmU4ckpOUkVPSmt5YklaejVNTHdtckV1dFZzUnVoMDJFR1FHWWxYd1pBSERYTGxvMU5iZl9uOFh2UmFuYjJFUTFWMUhFeDJaQ3dxNFhlV0p2M3BqY0l5S0FIMDQtS01jT0xMSm5vVE5sNXc5b3ZsVE9FVV9QcUJtdXFpdGZUVU9SR0xUSjl3UEdPZHFfV1RaU2lORkRJbTBuRlU3VUNydXJJcWVBc1F5elgxM1d4UVhDZGtUaS10SW1zMjBDZ1hYT1FfTEFObklyWl9FR2ExUm0zUVhoVDNtMUxRRzZkMHd1RlNzU0ZPVDNyWnRaaVI5NnVVSW1WUnA?oc=5",
-      "published": "Thu, 24 Dec 2026 15:15:30",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "الديزل في أمريكا دون 5 دولارات للغالون لأول مرة منذ يوليو &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "الصين تعتزم زيادة الإنفاق الحكومي في 2027 لدعم النمو وتحفيز الاستهلاك - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQZFhWb3ZUZ0k1bEVONjFpUUJEdGo2UzFQTEFOc29iZ2VULXNhUTRtTzBiR1ZBWVBkQUVpdVFPSlRHV1h0QXU2TFpzUlFDblhDdDVRZUxfaHU0ZUNjel9xUDU5dEV1ZGk2MnRRdFlkbjB3SDE0eG5obDZtTkY0ODI3VmtJYWl2WF91MDc4RUthU3NwVlFCeXlBQVlvVEgwX0FxMEZvN3J6VDU3Z0t2eWFyY05PemtrNlNYWjBUMlRwZnNIa3d5S2xweElENFZjWlJrbmJnd05GTHI1aXVPT2w2TVdfWFdRU3MzX0ZyZ1N0OWVUOF8zWHcxYk81NWJyS1NrNGd2OVlXNWtnWjRoYmJIUEx0dDFhUDhVeUx3U0FPT19EUElJVW9nNWdOX0VtNVlwVGVmbUxTQlJ1bmZpZWtOdzhTV25pZUxJRUx4WHdxMzdEZlVMVy0tMlljYWdVam41?oc=5",
@@ -218,6 +281,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "الصين تعتزم زيادة الإنفاق الحكومي في 2027 لدعم النمو وتحفيز الاستهلاك &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "اقتصاد - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xeXlDa3VjUmhhemppbk0ybURFallGSVpPa2o1Ty1IQkZPT3hPQW1rMThyRVpGcy1UZV90U2ZidTlhT1lNUWtTWVdWWVA?oc=5",
+      "published": "Thu, 01 Jan 1970 00:00:00",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "اقتصاد &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "В Турции частично обрушился шестиэтажный дом - РБК",
@@ -236,6 +308,15 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Турция начала процедуру отказа от российских С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Турция закроет часть неба над Черным морем - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaOHMycE5tQ2w0b0h1MURWUEpYeTRvc2Y1S0tYXzNTOVQ2cm5EWmV6dVpQaW1zSXpUdTRDVTZIS2M4X3YzX2NFMzlnZVU2Q3doOFBqVWtvTEVwdERzWnl3dFN1UGdnb2tDZlZVR2hwbFrSAXtBVV95cUxQMzlpQ1Fld3dUN0RmUmtTWHVYLTNYQnYyWEZERjZCSklvckhtSjNMdERERTFEYzRjVktRZktZeU9FQXprYnFYOEcxZU1zaUdCQndCd09UQjFQY1FlbjkzSkxsdGp4UHQ3ZjJYdkdYbjJFLWdwLWFGX01xZ1U?oc=5",
+      "published": "Sun, 20 Dec 2026 07:12:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Турция закроет часть неба над Черным морем &nbsp;&nbsp; РБК"
     },
     {
       "title": "В Турции предложили ввести безвиз для поездок на две недели в Россию - РБК",
@@ -263,24 +344,6 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Иностранцы возвращаются на рынок недвижимости Турции: тренд или всплеск &nbsp;&nbsp; РБК Компании"
-    },
-    {
-      "title": "Спецпроект РБК: Выпуск за 07:09, 17 сентября 2025 смотреть онлайн на РБК-ТВ - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UbkFPMlBmbTl5Q2s5UVpEdmgwVkwzOFJHNXNOQlVRXzM1NTdZRFRfbmp0WnRKc0xsYm5kM0pOYWQ0UFZSeHJIbDlWLTMxYlVCWVppbU5WdU9HUUotWFRBUUozX3lmdkw1?oc=5",
-      "published": "Tue, 16 Sep 2025 07:00:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Спецпроект РБК: Выпуск за 07:09, 17 сентября 2025 смотреть онлайн на РБК-ТВ &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "سهم آموزش عالی از اقتصاد ایران به ۰.۳ درصد رسید/ ترکیه ۳ تا ۴ برابر ایران هزینه می‌کند",
-      "source": "ISNA Persian",
-      "url": "https://www.isna.ir/news/1405100401578/%D8%B3%D9%87%D9%85-%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%B9%D8%A7%D9%84%DB%8C-%D8%A7%D8%B2-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%DB%B0-%DB%B3-%D8%AF%D8%B1%D8%B5%D8%AF-%D8%B1%D8%B3%DB%8C%D8%AF-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%DB%B3-%D8%AA%D8%A7-%DB%B4",
-      "published": "Fri, 25 Dec 2026 12:19:23",
-      "lang": "FA",
-      "lane": "international",
-      "summary": ""
     }
   ]
 }
