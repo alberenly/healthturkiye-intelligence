@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:38:48Z",
+  "generatedAt": "2026-12-28T18:34:18Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -112,6 +112,15 @@
       "summary": "Pamukkale Üniversitesi Hastanesi 'Sağlık Turizmi Yetki Belgesi' aldı &nbsp;&nbsp; Medimagazin"
     },
     {
+      "title": "Erdoğan: 2026’da sağlık turizmi için 196 ülkeden 3 milyon başvuru yapıldı - Adliye Haber",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3dNRlNWUWZ4TjBDMzE2a2hNOXVXWWdSWTZNQ29TRDBaYW5ZaUJQY0tibEMtUTYyQVljZDQ3b1VQU25tMS11OFJ2YmZfVVlyWTdoWUN0WG5LbU1mU3lSWGNaTFpCcEdQNkJUR2JKM3hNLXlJWHJBRHNDUTVwcHptbDl3T1NsTEp0cXh0c3FtNmFKb1QxN0tFZHUwWGJRN2FXUmttaHBR?oc=5",
+      "published": "Mon, 28 Dec 2026 14:36:59",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Erdoğan: 2026’da sağlık turizmi için 196 ülkeden 3 milyon başvuru yapıldı &nbsp;&nbsp; Adliye Haber"
+    },
+    {
       "title": "Trabzon'da 11 ülkenin sağlık turizmi temsilcileri bir araya geldi - Milliyet",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR0hqOE43UFBzbGUwa2dTVENKdTd6di1TU2NXQmJDcDIwaW00Nmdtajl6MHBINEk0cnJSbVNWcWNwSENDMmZTaVVxNkEzX0doTXZPa0V3bWlMSTd0Z1Vpb1c2TXIwOXZ3aDNlNW0yWXN6dWR0VHpCSXVCNktJUVhObnY2a2FHN0ZpSmN4bmZQdmh1UV9jWEUwTUczNERaM2E5aHdrbGNPRlc?oc=5",
@@ -121,13 +130,13 @@
       "summary": "Trabzon'da 11 ülkenin sağlık turizmi temsilcileri bir araya geldi &nbsp;&nbsp; Milliyet"
     },
     {
-      "title": "Erdoğan rakam verdi: 196 ülkeden 3 milyon başvuru - Turizm Güncel",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUhWTXNIQWpGbE95M2Yza04tMUdKaGo5MVdldERNSHZzSFNyT0l3OGJMNW1PNE1Vd3hMU3dVVEpxWnR2cDZoNDN6NUVoMGVseDBld3F4S3NQYmRZdG4tUGdCT0JxTmF3MlM0UFNET3FWcy1zMFM2Ukp1Q2JqU1ZvQ2ZmOFA4ZVZkT0RsNFZlQ0RtenYwc1NVVjJ3?oc=5",
-      "published": "Mon, 28 Dec 2026 11:30:00",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Erdoğan rakam verdi: 196 ülkeden 3 milyon başvuru &nbsp;&nbsp; Turizm Güncel"
+      "title": "Bangladesh",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
+      "published": "2026-12-28T18:13:36+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Information on the risks related to an increase in political unrest in parts of Bangladesh (‘Warnings and insurance’ and 'Safety and Security' pages)"
     },
     {
       "title": "Cuba",
@@ -173,15 +182,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "FCDO now advises against all but essential travel to the district of Nipepe in Niassa Province. FCDO continues to advise against all and all but essential travel to other parts of Mozambique (‘Warnings and insurance’ and ‘Regional risks’ pa"
-    },
-    {
-      "title": "Ethiopia",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/ethiopia",
-      "published": "2026-12-23T16:58:30+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "FCDO now advises against all but essential travel to West Arsi Zone and the A7 road in East Shewa Zone. FCDO continues to advise against all travel and all but essential travel to other parts of Ethiopia (‘Warnings and insurance’ and ‘Regio"
     },
     {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
@@ -256,13 +256,31 @@
       "summary": "أرباح شركات السيارات الصينية تهبط 28.5% رغم تجاوز الصادرات 10 ملايين سيارة لأول مرة &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "محافظ بنك إسرائيل يعلن استقالته ويحذر من تداعيات ارتفاع تكاليف الحرب - الجزيرة نت",
+      "title": "الذهب يتراجع مع توقعات رفع الفائدة الأمريكية وقوة الدولار - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNbGVTZTg5RUNkWm4tQXdLM0JvaVdITTZqRVRuSzVIdm9vc3VydDRpRjM1MFBPc2g2YkFGNFFlU3lhcVVOWjNMMTJPV2QxdmpXdGZBU0VVeS1vSUxFNWpHUEdCVTlKdWlMYkhIb3hpVUJTOVBwSjVuck05MDFGYmg4RkxBTkZVSUtlSkpocEI3Y2VKNUxlb0NxUlRUUjFycUVzSFNOVkNEYjdYcVlLMms2VnNFek9ydFE0RmgwdVhTaC11RkdvNzdfUmtLU2FKczZVWHoxc1NVX0hGWUNXQzBqTG9ubkVoeUZYNnVhVWoxWUxYcUp1b0FHeTA0M1NIeWxhUkRwNDQ1dHhmZjUxTnpaMjhFTEtZYlF3STJzOFRkZ0h6c3VkQ3N5ZmU4dUc3TlhxYXJ5T3BBanFXRGxkdE9LSVN1cnR0T05vcVdKN2d6UTUwd3VCZF9PeEJRcG40QlRablE?oc=5",
-      "published": "Sun, 27 Dec 2026 16:38:16",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQLVNJM1NzUXp3S3hTRWlzWDd3RDZTZnZyLVZ0UUhUbVNYNHR6T09qVGg3Z1VMRlIwTG1mV0hnZzh2VUhVSS1PRHU3bTRaWm5XcFZEc09nU1IweTlabV8wR0JLVzhzUkQyY1pBd240R212ZlRPdHdubHFpMUlsN2dsanRDRFEyZlpLRGp5V0N6TUxmajVjRnZZaXU1b2VnbWNiTHdCa1NSSk55WVdPQ3lwYWZnUjVyWHBTNlZUdnI3Y216QWFLdjdyejlNSXNaZFBXN0lYYk9LdEU2Z1VMWDNVeWtrWEtJWE81c2ExbVZoR1Nyc3kyYWVLWHBpcVlKdGFNaEhUd2hwQm1tZ2k5Ry1WMl9lZHZmQW13STliUUsxblRKTkY5TXdOazJ0OGhVMFNkTWNSTXh1UnRPQWo4OTc4OXQ5OE9QaXd3M1E?oc=5",
+      "published": "Mon, 28 Dec 2026 07:59:44",
       "lang": "AR",
       "lane": "international",
-      "summary": "محافظ بنك إسرائيل يعلن استقالته ويحذر من تداعيات ارتفاع تكاليف الحرب &nbsp;&nbsp; الجزيرة نت"
+      "summary": "الذهب يتراجع مع توقعات رفع الفائدة الأمريكية وقوة الدولار &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "ترمب: الاحتياطي الفدرالي أخطر أعداء الولايات المتحدة - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQNDdhLXBscjR4S3JUVEVwY1g1VXB6WXBWdnVDQkhEdmJXemlNUjlEUDFLSjFRYWo4LWhKcFhlOEJicmRUbnFKVkFOcDhQQ3BPX2ppbHZ0a0pTRkdsTTJNN1lxMUd1ZWxnWk1OMWhNeTd4QmdEWGpRcVNKeXltSlc0Rzg2OVhqamIyQUphblZnM0QtOXlJZzV5cnRQek5PYm4xQjJuM014N2dkbE9NMldMQkpVMnpvMXMtUTNYdEVONTd3N0lfb28tZ0FIcVpwWkk2R0F2VUdoeVFQQ0xMcUIyOGY5ZkgwVnhuX0s4ellyZm1kTGpDNGV4QWxwMWNtU3BLWUIwSkFZbDJ0NjFZVnR6M2RvT0g5TC1YS0hmaFZSZ2FqdXhaWE9uTkdVaUxteDRDMnduVmN5OFpGbVF0UjM3RWJzNTk5YzhwTzlvM3hyeEk?oc=5",
+      "published": "Mon, 28 Dec 2026 11:36:38",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "ترمب: الاحتياطي الفدرالي أخطر أعداء الولايات المتحدة &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "اقتصاد - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xeXlDa3VjUmhhemppbk0ybURFallGSVpPa2o1Ty1IQkZPT3hPQW1rMThyRVpGcy1UZV90U2ZidTlhT1lNUWtTWVdWWVA?oc=5",
+      "published": "Sun, 27 Dec 2026 20:45:30",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "اقتصاد &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "\"لن أوقعه\".. ترمب يسمح بتمرير قانون تقييد صادرات الرقائق للصين - الجزيرة نت",
@@ -274,22 +292,22 @@
       "summary": "\"لن أوقعه\".. ترمب يسمح بتمرير قانون تقييد صادرات الرقائق للصين &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "اقتصاد - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xeXlDa3VjUmhhemppbk0ybURFallGSVpPa2o1Ty1IQkZPT3hPQW1rMThyRVpGcy1UZV90U2ZidTlhT1lNUWtTWVdWWVA?oc=5",
-      "published": "Sun, 27 Dec 2026 19:50:47",
-      "lang": "AR",
+      "title": "İHA: в Турции на берег выбросило беспилотник",
+      "source": "TASS",
+      "url": "https://tass.ru/proisshestviya/28462005",
+      "published": "Mon, 28 Dec 2026 21:19:05",
+      "lang": "RU",
       "lane": "international",
-      "summary": "اقتصاد &nbsp;&nbsp; الجزيرة نت"
+      "summary": "Дрон нашли на пляже в районе Коджаали в провинции Сакарья"
     },
     {
-      "title": "قبل شراء الألماس.. كيف تختار قطعة لا تفقد قيمتها؟ - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOWklMeGYya2l3Yk5OUjdaVTlJV3lub1hWb2pZTmlNbmNDTzBiU1gyRF9lS3FLZzRpcGNoM2lMSGJNSzhWN1BLbWlLcDR0dXJfLUtWeFNYSmhTVS00NkwyS1dGbFB0dlpVeHpJcnlyRDBCYVphdWYyTWhJT0ZNLTdzNzQ1bVZkbVlLNi1IUTlKSFV6eXdPNDlrVGRNYTFBb3c0V3ZaeHI3SzUyUXhoanVGT2xCeWc1U3BwVnJrNGdlZFE2T2F1TFdIVENSamVSVFh0dVFTNmRTTHNSVUY5am0zMTRiREQ0TDR3dDhoUWFfWnpLazRJMk90Wks1aU9pbEtWZW41SG1DUTZDUHcyWVhWWHJyUUlsT1JfdGNLSzZNTzZvSUZWTzhlWGF6NTlzaTlybnFNR0d2d3pUT01IZXdVWmg3dw?oc=5",
-      "published": "Sun, 27 Dec 2026 16:41:03",
-      "lang": "AR",
+      "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции",
+      "source": "Kommersant",
+      "url": "https://www.kommersant.ru/doc/9226001",
+      "published": "Mon, 28 Dec 2026 20:59:03",
+      "lang": "RU",
       "lane": "international",
-      "summary": "قبل شراء الألماس.. كيف تختار قطعة لا تفقد قيمتها؟ &nbsp;&nbsp; الجزيرة نت"
+      "summary": "«Росатом» начал физический пуск первого энергоблока АЭС «Аккую» в Турции. Этап предполагает переход к работе на действующем топливе, сообщил гендиректор госкорпорации Алексей Лихачев."
     },
     {
       "title": "Индонезия опровергла сообщения о поставках российских С-400 из Турции - РБК",
@@ -328,24 +346,6 @@
       "summary": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Reuters сообщил, что Турция начнет передачу С-400 в «ближайшие часы» - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jUmZuaW5UaWxUN3RPX0RaSDAyUUEtdEpQT2QyNE1DUE52Q2xUS2hsRHQyYVRjc1FObDNUZmtlamhFTkx3X2tPN1c0X3dfczNBWHJ2WjVrdE1XcUhfeGNWY3VYU3RFRlFJc2N1eGVZVVrSAXtBVV95cUxOZVpVdDFfeUlITE5KdGphM0tjSDF1LWhpRW5zLXlkb3BUaDhYRmU3WFA4dGMtRzcyc1RRUTJOcnVhQ3NOdFRXc0lYNkx6UE9GenR1aFluUEpXODVfOE42VjNtcTFmLUhDY1YtajhEcjVkZHpzeVhlZHZ2WTg?oc=5",
-      "published": "Thu, 24 Dec 2026 09:43:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Reuters сообщил, что Турция начнет передачу С-400 в «ближайшие часы» &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному - РБК Компании",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkQ0R0pSTVFNZTRhdm45VE5OS2FybzQ5cHhaSzBNUVQ4bWp2WXdaaHd5WjEtQ3FnamhoNENMTUxZUnVITTU5U1YxTGQ3S0ZuZ2lObGRJN05YN3h4eXhpWWJrSE95MUlxOUp6QVFrNmJaVDF4UWhwdlpmU094aXVjbk9qR3RvRjVOX1FxbnZpeG5nWGQ1czMwTWJjbTRYRFBuaTBKd1hhR3RWdFRuYmstMzFPRzTSAXtBVV95cUxQbnlTcUpIRGRaNC1RRXd1WkR0ZEZWOU9RcDZPTUFFMG94VzZYa213WVdadlRRVkJsMWVQblZFSDlyVnNEU1ozQTZRV0ZEUGpOenNaZG5JMDV6cEVpZDVVNWRyRmJBc2RYVEZCQk1oNzUybFZOcFJrTVc4Mjg?oc=5",
-      "published": "Fri, 25 Dec 2026 11:02:52",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному &nbsp;&nbsp; РБК Компании"
-    },
-    {
       "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
       "source": "Mehr News English Economy",
       "url": "https://en.mehrnews.com/news/250428/Iran-s-non-oil-exports-to-Turkey-up-22-in-8-months-TPOI",
@@ -355,13 +355,13 @@
       "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
     },
     {
-      "title": "سخنگوی حزب عدالت و توسعه ترکیه: آنکارا با حملات آمریکا به کوبا مخالف است / هیچ کشوری نباید با هدف تغییر نظام حکومتی‌اش از سوی کشور دیگری مورد حمله قرار گیرد",
-      "source": "Entekhab All News",
-      "url": "https://www.entekhab.ir/fa/news/954815/سخنگوی-حزب-عدالت-و-توسعه-ترکیه-آنکارا-با-حملات-آمریکا-به-کوبا-مخالف-است-هیچ-کشوری-نباید-با-هدف-تغییر-نظام-حکومتی-اش-از-سوی-کشور-دیگری-مورد-حمله-قرار-گیرد",
-      "published": "28 Dec 2026 18:02:09 +033",
+      "title": "دیدار مشکوک حسین مرعشی با ویتکاف در ترکیه",
+      "source": "Tabnak All News (~194 posts/day)",
+      "url": "https://tabnak.ir/fa/news/4211157/%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D9%85%D8%B4%DA%A9%D9%88%DA%A9-%D8%AD%D8%B3%DB%8C%D9%86-%D9%85%D8%B1%D8%B9%D8%B4%DB%8C-%D8%A8%D8%A7-%D9%88%DB%8C%D8%AA%DA%A9%D8%A7%D9%81-%D8%AF%D8%B1-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87",
+      "published": "Mon, 28 Dec 2026 16:44:51",
       "lang": "FA",
       "lane": "international",
-      "summary": "سخنگوی حزب عدالت و توسعه ترکیه با حملات آمریکا به کوبا مخالف کرد و گفت: هیچ کشوری نباید با هدف تغییر نظام حکومتی‌اش از سوی کشور دیگری مورد حمله قرار گیرد."
+      "summary": "حسین مرعشی در ترکیه اخیراً دیداری با استیو ویتکاف داشته است."
     }
   ]
 }
