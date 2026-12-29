@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:36:15Z",
+  "generatedAt": "2026-12-29T21:29:50Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -106,7 +106,7 @@
       "title": "Sağlık Turizmi Acentelerine Risk Esaslı Denetim Geliyor - Turizm Gazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYS11Y2oyaFBlbTJ2Z0JYcW93bEdaa2tGekNhOUhnbHl2RUJ4dklMTzBfWlJqU0VuXzJadmszNlBNaFY5RUVDOW9XdWFUN0tlQXByOGd0UUJGaXdRbjg3aEpKN25YelhXem1fWHk2UXhiQ1N3WHRwQ09NSkZPYjBUWGl0Rkw4TTdIaENLMWxTeHg1UXhIVDBXd2JWSC1qMDg?oc=5",
-      "published": "Tue, 29 Dec 2026 14:12:47",
+      "published": "Tue, 29 Dec 2026 19:59:43",
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık Turizmi Acentelerine Risk Esaslı Denetim Geliyor &nbsp;&nbsp; Turizm Gazetesi"
@@ -184,15 +184,6 @@
       "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including to the Terrorism, Political situation, Crime and Public offences sections (‘Safety and Security’ page)"
     },
     {
-      "title": "Istanbul: Wohnhaus stürzt auf Autobahn",
-      "source": "Zeit Online",
-      "url": "https://www.zeit.de/video/2026-12/istanbul-einsturz-tt-riegel-1",
-      "published": "Tue, 29 Dec 2026 14:26:01",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Bei Abrissarbeiten stürzten Teile eines elfstöckigen Hauses auf eine befahrene Autobahn."
-    },
-    {
       "title": "Falsche Anwaltsbriefe zu Lotto und Gewinnspielen - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3NSOTlaOGpJWjBySUxnOEp4aFhUb0VGWGxvZWFMRWFDOGd1TFItSWZ0WEZXLUFRWnBiQkVMbnpXYjViT0hOZEpRd0Joem55Sk1rNjYyQjBDZ2MyVXZmek5vY2JPa2VLTnNnd2lBdzY1eTJlSVBuRklXRFEycWNrOGwwZGZMWGJmZnl5bXN3Rm1zdEJ3SHJrUHFEaENpTTY2R2VQV3hkUG42LU95Y0hMYU9ZM0dLeG9XSHdxSWRHWGxqUE5C?oc=5",
@@ -238,6 +229,15 @@
       "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
+      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
+      "published": "Wed, 04 Dec 2024 08:00:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
       "title": "السعودية و5 دول تؤكد محورية استقرار السودان وتدعو لاحتواء التصعيد",
       "source": "Asharq Al-Awsat — Gulf",
       "url": "https://aawsat.com/node/5357477",
@@ -247,13 +247,58 @@
       "summary": "شددت السعودية ومصر والكويت وباكستان وقطر وتركيا، الأحد، على أن صون استقرار السودان يمثل ركناً أساسياً من ركائز أمن القرن الأفريقي."
     },
     {
-      "title": "Индонезия опровергла сообщения о поставках российских С-400 из Турции - РБК",
+      "title": "تراجع الادخار وتمدد الاقتراض.. هذا ما ينتظر ميزانيات الأسر العربية في 2027 - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPWVp4bGtJbWNpUnRPcTNQS2xvNDFWci1JTjJaNmp3aVRubExrUC1DMVdWZ3k0MkdjeFdNbTNsMmpmWERVT3hHeGttYlpQOGNpRWZ5cjRXVGZaZmhrNTJRS0dsbzZWaGtxd19xWTZFSkpSMUJYMUJXdFVyQjh1Q0dLNnRTOTlxQlp2OUR2bDAzeXdKSUd1Q0tZX2d0TFlfOFJhZGJQOFlTQlZCaEtBOHJVdTFHVU9fS3dwampxUDNJcktqS2ptV282dmQwYlRFYWJ6YTNtMnpscGtORU9vbV8zTlNwbE1YOTZRamZxUXA0UUp6d1I0U2Q1cUFUY1BpZjRCN0VVTmp6RFJrSXQzU2lDY2lwWHF6RHV3NS1WYTJkNkZudEFoYTk5OEFUN3VIZldjalIzcUV1SXI4dUJxeDNabFdmUm5NMlJBVnBISzlRQWZOZw?oc=5",
+      "published": "Tue, 29 Dec 2026 06:00:00",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "تراجع الادخار وتمدد الاقتراض.. هذا ما ينتظر ميزانيات الأسر العربية في 2027 &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "الشمس في مواجهة الحصار.. هكذا تدعم الصين كوبا أمام الضغوط الأمريكية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQTHVLdm5iZW5DNlBwbU45ZHZKdlpUNVZwMzRJYWNJSG1kdUpTa1lYSVdrS190UWlSLTlCcUk3S3ViREVZVXV6bzhWMnVNQVhyZ2lqV19PQjNlMHlzVVlNbG5QbXN3R2YxREttTUt2Z1o3b19GTmxnYjdLRmx4TGxsRDlsdFZzRWNock1BZHd0M29oYWJ4bGpkRFp4S2Y5TmZJUWVndGJ2dWs0dm1GbDBabURpT1Z6X2k4M2RSZk9sbGRWV1lLeTY2bUxvQW5menZwQVQ3RFNYRFB0RFFsakszTGxsMVlkakZDa196bUMxakQtS0dKSVRWaE9OY3Bjejc3Sk1mQmt5aS00Vkh2OWpnMUtZZjNRTVB4SENkZFVpTWw3MVRFOFdzUlpCRXprenFmNFZMTFVONWFqMmlnN3ZQV2V3MHpFUjA2djNTTmhxUWtqQnFsNWk0dTF0amp1V2I0dno0?oc=5",
+      "published": "Tue, 29 Dec 2026 15:57:45",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "الشمس في مواجهة الحصار.. هكذا تدعم الصين كوبا أمام الضغوط الأمريكية &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxObER4VDVUd3ZZbzQ0eWhXMkxNSkVjZlF6YnpFYWZ6MklCNWlxNklMdEVmRlpkQmlfYnpJYjNlM1hrM3FlSzlHczByWVdaeUVHaEoyMUJ5LVpzM1M0NFdpaEJ3SmE1aE5aRDVJNU5uMkVGa3VRRzVIY3UzTFc1SmV4alRFcEpzWVVOc29KUlh5TU43V1pmRGZEUlZZZVJxallpWExfZHZpczZEc3hpNVNGeGw5ejlfT2lrdzdTUDBuN2hxUHFVSjhPLWpsMUJWS1VfQnhyekVvVDQtWEttdnNiMXZva2ttWmJwTFY1b2xEQzNzTFJlMUw0dWQtNV94UEJrUEZoWk95dWp0dUxoZkZZZXpPa2pIQUZCYXZJajNjQmpUX3hyUkpZV0dnZmpQWTNLQXpSSEs2Z0VrMUw5SHhvQUM1bEIySlpDODR3?oc=5",
+      "published": "Tue, 29 Dec 2026 16:00:32",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "النفط يرتفع مع تصاعد مخاوف الإمدادات في مضيق هرمز - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPNnFXaFRVMDlVWVdYcDNYVWNkWERIR2xwN3dQdklRWkxUSVh1XzBZTlBQbEthVFRGN2NsTXlkNzhXWnFWRGpfbTgtUUxKamF1ZTBreUVhS09rLWVIdGRTV19UVng2aWcyZTQ1a1FMNGdac2VMUGZReC10OU9HS1BxcGFvSW1jbUp3WDVkNm5FOFQ2N01wRHNkSURzRW95NUFia09rZGgxUm9UU1poV0xqRWNCeTZJTG1HY0RtdThMS3JOckFFbzRIeE5UVUJmaEZUcGpOd2xKRkpObzdnRHRtREtPajZvdTJaWTJpenhqUmVCUWNzcl9ubEdzU2ZkbUtDQmdqeTBfUjlwNDhJUWZIUUZ2X0NyNnZCc1pfTkU3bTlILXZBQm9Fd3dYTHFLbFNFYTVsU3hFZC1CeHlaMDZxQVhnX2U0b1RXekpQR0duYjNNMXlvMkhBSFZR?oc=5",
+      "published": "Tue, 29 Dec 2026 07:33:19",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "النفط يرتفع مع تصاعد مخاوف الإمدادات في مضيق هرمز &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "اقتصاد - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xeXlDa3VjUmhhemppbk0ybURFallGSVpPa2o1Ty1IQkZPT3hPQW1rMThyRVpGcy1UZV90U2ZidTlhT1lNUWtTWVdWWVA?oc=5",
+      "published": "Tue, 29 Dec 2026 06:09:51",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "اقتصاد &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "На горнолыжном курорте в Турции более 60 человек застряли на подъемнике - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmRFQk9jMVNrbWNTMnl5TUFfUWp6eElWdnBsWU5PWUVlWVBGTm1abE9oTVdESHJtd3E1aEpwLVhmREtickctelJHcllUY3E0OGhhampTY1ZDMHAwQU5USGxESkpZcEZ3XzZZYW96YnUtYjlPemhrejJVSjIwSV9tZ1JUUQ?oc=5",
-      "published": "Sat, 26 Dec 2026 07:15:26",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Nd1hqdk13LUJEQmYtMXZrS2NQMWVtZDMxVjlzeHZ0T0F4bjhUekp4SWp4amZ1bmozMHctVnNJV3JNVmgtazZueEc5VHFwaDUwMWMwQ0pxZE0xWkJGOFktcC1fMlJZQdIBcEFVX3lxTE9vRHNGN3hndERjZF9QMUcyUldYZi12MGZtV3hYTFc2Q2dobG41WEFaNk9WalpXOTZUemJzSllQaXFHelVVVHF3VkZ0eDRveWpIMjJOV0JsUXFmazJlcVJVaGItcGlQZVNFUHBTelRMdEg?oc=5",
+      "published": "Sat, 26 Dec 2026 11:50:40",
       "lang": "RU",
       "lane": "international",
-      "summary": "Индонезия опровергла сообщения о поставках российских С-400 из Турции &nbsp;&nbsp; РБК"
+      "summary": "На горнолыжном курорте в Турции более 60 человек застряли на подъемнике &nbsp;&nbsp; РБК"
     },
     {
       "title": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу - РБК",
@@ -263,6 +308,15 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cU0zX3pYWkhTYnQxYmJfemlLaXBQbTZVdnFVT2hwNGhSMW45RmpScXVlQUVPbWpBNFJLNW1vV2ZsTHNvSExaTE9qTWV5cENMZGlqbTVaTEp6NzVaMVFQUF9ycjU2QdIBcEFVX3lxTFBTbVZ2QVVKRXNQcTdHaGhkRWpOV1o3Yk1yN3FvVHpEVTRhVHlpQmpjNmozY1FnU2ItZW9vbGxiYWRsRWJfVTZiM0tGS19oRVRxOHR4bThIUGRSYWtaWEV2LTNWTTd5d0RyUFNSSnpFQkk?oc=5",
+      "published": "Mon, 28 Dec 2026 06:20:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
     },
     {
       "title": "Турецкий ученый допустил землетрясение магнитудой 7,5 в провинции Ван - РБК",
@@ -292,15 +346,6 @@
       "summary": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному &nbsp;&nbsp; РБК Компании"
     },
     {
-      "title": "Иностранцы возвращаются на рынок недвижимости Турции: тренд или всплеск - РБК Компании",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXdWeWJUc1BqM245U2VVa1ZQdmVQM0JxZ2JnNWVqSHpyLVBLV2ZXREk2UXJhQ3RuWEdKbjBaOW9UMFNyNzFJaE56dWJyVnNpWC1NUTd4eEU5RE1TcmNpQkFsYkJNeFVlZmRsMDBfeTdKbnpNUGFhak1FV1Z2U19vbmwtVHJSRDRTUmNBdTAtaHlUNW5hZzdIdU5zenBpUWJfYi1lWUJoVV9OZlZIc1FyOEFBZlZBZE1pOHVBbEF30gF7QVVfeXFMUG9qd0VNUTVkODlXZmxtZmR1WDBHd2tieTRHeG1fbkQwSU5ZTVRxSTJ4QjVUd3ZfY2J0UVQzRkloOXRWRFZVbHliUngyYmlaZGhJRE9semUxSDFSUjFLMzRFdVdBd1JLenVNOUxtTE1yVC1lUzEwb0dJSnRV?oc=5",
-      "published": "Tue, 22 Dec 2026 21:06:17",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Иностранцы возвращаются на рынок недвижимости Турции: тренд или всплеск &nbsp;&nbsp; РБК Компании"
-    },
-    {
       "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
       "source": "Mehr News English Economy",
       "url": "https://en.mehrnews.com/news/250428/Iran-s-non-oil-exports-to-Turkey-up-22-in-8-months-TPOI",
@@ -317,42 +362,6 @@
       "lang": "FA",
       "lane": "international",
       "summary": "&nbsp;&nbsp; روزنامه دنیای اقتصاد"
-    },
-    {
-      "title": "Iranian Companies Should Be Present as Investors in Iraq - روزنامه دنیای اقتصاد",
-      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNWmtKNjltVzBIX2p2ODRyaVNvVERleFBjRy1vUXJreWdkaFNGdlJ4MVN3SHZVNFlpOUJxUzdENTRqNFhadnhOUGxKX0pKQlVQY1VlVEtGTl95cUduY2Y2Ym1XcEhoUWRIU1Zoa0VnNEQxekZaVEU1RklhQWxJRERudFBtajdwQkhPeXgyN25JVkJMdld6M3I1VVBYV0t1eWFpeFZjRDNrTlRiOE9lOVAySU5tZHBqNEFjcmpOUnNpcjVLcnBHZnlqbDhfemZ5VlA0VjFFNjBiQW85X3FuSS1mWVBMSldjNUp3LWpoWkhpX2lXSFVRcHA0?oc=5",
-      "published": "Mon, 03 Mar 2014 08:00:00",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "Iranian Companies Should Be Present as Investors in Iraq &nbsp;&nbsp; روزنامه دنیای اقتصاد"
-    },
-    {
-      "title": "Iran Will Build 200,000 Residential Units in Iraq - روزنامه دنیای اقتصاد",
-      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0tuU2l4MUdHcnhPakhfbjhqZkxzX1ZTMzNKay1qSlMzcnI1V2pzTXYybkxfeDlDOGVaYVVyS25LLXNKaWdOZkd0T2NmUlNRUS1YRld6S2ZoQThoaDY4Q0tWVnY0aTR3NUQ1MXF0VkZGbklhZkV3WVVQc2dfSVFtT2FHa1NpR2hjQWxoOXBMT1FpZkVlTGhqbEg2OUxJV1RpYkFwYlFlVmlOT3Y2bFBadHRUYTByd1lDRmtrME9EdjhPazEwVFE1cF9OZ3BmMkZsdElMOEpsR2VReUhHcUFlNWhfN2VuaEFta3JNMGNR?oc=5",
-      "published": "Mon, 03 Mar 2014 08:00:00",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "Iran Will Build 200,000 Residential Units in Iraq &nbsp;&nbsp; روزنامه دنیای اقتصاد"
-    },
-    {
-      "title": "Mapna, General Contractor of Energy Projects in Iraq - روزنامه دنیای اقتصاد",
-      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVi1IaHVodFY2M1B4cU96RzBqb2hhdGdnMGRUNEhhbmFzcnV5cmpHaE5NNGktYnhQb3dKbk5mZGJNMUhhbG1fdFNGSXVtOUZhbjBlUXFTNTdZeFdEa0xoTmJ5RHBoY1lwc2ZYSjZHeUtiOUpEeGxsS2VZQXBMODhlM3NPRXZCbGFEdml1WThrZjRJLTY4OXA5dGExUDZuUWticldxYzhjR3g4bko4MnRmS0RVV3pHRDRENzZnT1FVbW96NE5FbmVLbFJiZGxqLTl2a28zNFpVWHRWNVZ1NGllWFU0WXhkT1liaUF4Y2VVZHo?oc=5",
-      "published": "Mon, 03 Mar 2014 08:00:00",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "Mapna, General Contractor of Energy Projects in Iraq &nbsp;&nbsp; روزنامه دنیای اقتصاد"
-    },
-    {
-      "title": "Iran-Iraq Agreements and Standard Cooperation Will Take Effect Soon - روزنامه دنیای اقتصاد",
-      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOS3F1UU5VbUxwYWdYTXBuSzQ3Y0liSUpPUHR4eGtZNGMzWkNhNU5PVzhYNi1FYmx0Mk5FbDdydFNFMHFGYWkyZWxfai01Ql9rSEt2NFVCY3FPdEFhVUdTZWd5enJKem5BM1BxYVk1a09rU2R5dTItRVJnTkpqV1NXeW9CWWZYb3dfOFVhZ0d4NFRDMVc2R1J3Tk1Yc3JGdk96SXJOSzV3N1ZQR05GN3RHTEh3Z3JkQlFlWVVpQ2xiMVNpMUFNWkdwUmRyTXZZY0pQSFlheDEzNGlVbGJCQTltQmFxU1JhY0s0SnZkVFFJTnozeVV6SUdqOEpEUE9uM0ZUZkJyc3dR?oc=5",
-      "published": "Mon, 03 Mar 2014 08:00:00",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "Iran-Iraq Agreements and Standard Cooperation Will Take Effect Soon &nbsp;&nbsp; روزنامه دنیای اقتصاد"
     }
   ]
 }
