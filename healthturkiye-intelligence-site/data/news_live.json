@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:42:58Z",
+  "generatedAt": "2026-12-29T12:41:07Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -130,6 +130,15 @@
       "summary": "Trabzon'da 11 ülkeyle sağlık turizmi buluşması &nbsp;&nbsp; Sağlık Aktüel"
     },
     {
+      "title": "Japan",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/japan",
+      "published": "2026-12-29T11:03:48+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Removal of information about Earthquake in Hokkaido and northeastern Japan ('Warnings and insurance' page)."
+    },
+    {
       "title": "Cuba",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/cuba",
@@ -173,15 +182,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including to the Terrorism, Political situation, Crime and Public offences sections (‘Safety and Security’ page)"
-    },
-    {
-      "title": "Mozambique",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/mozambique",
-      "published": "2026-12-24T12:59:53+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "FCDO now advises against all but essential travel to the district of Nipepe in Niassa Province. FCDO continues to advise against all and all but essential travel to other parts of Mozambique (‘Warnings and insurance’ and ‘Regional risks’ pa"
     },
     {
       "title": "Falsche Anwaltsbriefe zu Lotto und Gewinnspielen - Verbraucherzentrale",
@@ -256,15 +256,6 @@
       "summary": "الصين تطرح أول مشروع قانون شامل للذكاء الاصطناعي &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "تراجع الادخار وتمدد الاقتراض.. هذا ما ينتظر ميزانيات الأسر العربية في 2027 - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPWVp4bGtJbWNpUnRPcTNQS2xvNDFWci1JTjJaNmp3aVRubExrUC1DMVdWZ3k0MkdjeFdNbTNsMmpmWERVT3hHeGttYlpQOGNpRWZ5cjRXVGZaZmhrNTJRS0dsbzZWaGtxd19xWTZFSkpSMUJYMUJXdFVyQjh1Q0dLNnRTOTlxQlp2OUR2bDAzeXdKSUd1Q0tZX2d0TFlfOFJhZGJQOFlTQlZCaEtBOHJVdTFHVU9fS3dwampxUDNJcktqS2ptV282dmQwYlRFYWJ6YTNtMnpscGtORU9vbV8zTlNwbE1YOTZRamZxUXA0UUp6d1I0U2Q1cUFUY1BpZjRCN0VVTmp6RFJrSXQzU2lDY2lwWHF6RHV3NS1WYTJkNkZudEFoYTk5OEFUN3VIZldjalIzcUV1SXI4dUJxeDNabFdmUm5NMlJBVnBISzlRQWZOZw?oc=5",
-      "published": "Tue, 29 Dec 2026 06:00:00",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "تراجع الادخار وتمدد الاقتراض.. هذا ما ينتظر ميزانيات الأسر العربية في 2027 &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "بعد الضربات الأمريكية.. ما أبرز ثروات كوبا المعدنية وأهم صادراتها؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOTXFaRHU0UV9QenZGaGV6SU9pQ0VMcHhUWXJkQWItZEw5d0pPSndMTkVrSkpLMUJTbVRwa3AzbDNuZ3o4OG1ZZlVWalg5Z1VsVU9pcGdJenppT2RhWERjSF95TVM3YXVzTTczQnVEd3pCSXhmbTl0dHdNVEN1Sm1zUkYyZnpsZXNUaV9ta2FzNWhxRUpzYktUZmRwOGVFLW13NVE4MUg1UXNydnduRDJhdWFmendqanMxWTJaeEdKd3p2cFRCQ09naU81aXRGTmhkUm44QnpMajA5Y2s2YW9fZHB4RHBxLVh5dWF5SHpWWkJJNmxvOC1OYTcwcFU1ajNFZTR5MkRzUlhyaTJRcHJsSHhjN0pHb3BaU3p1bEhrUXVTcS1KZGpXeU1tQjVRaTYyV3dQWXc0SW5KVWJyS1dBX2dVQnl6TjZvWElrbW5PN3ZvZw?oc=5",
@@ -274,13 +265,22 @@
       "summary": "بعد الضربات الأمريكية.. ما أبرز ثروات كوبا المعدنية وأهم صادراتها؟ &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "ترمب: الاحتياطي الفدرالي أخطر أعداء الولايات المتحدة - الجزيرة نت",
+      "title": "النفط يرتفع مع تصاعد مخاوف الإمدادات في مضيق هرمز - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQNDdhLXBscjR4S3JUVEVwY1g1VXB6WXBWdnVDQkhEdmJXemlNUjlEUDFLSjFRYWo4LWhKcFhlOEJicmRUbnFKVkFOcDhQQ3BPX2ppbHZ0a0pTRkdsTTJNN1lxMUd1ZWxnWk1OMWhNeTd4QmdEWGpRcVNKeXltSlc0Rzg2OVhqamIyQUphblZnM0QtOXlJZzV5cnRQek5PYm4xQjJuM014N2dkbE9NMldMQkpVMnpvMXMtUTNYdEVONTd3N0lfb28tZ0FIcVpwWkk2R0F2VUdoeVFQQ0xMcUIyOGY5ZkgwVnhuX0s4ellyZm1kTGpDNGV4QWxwMWNtU3BLWUIwSkFZbDJ0NjFZVnR6M2RvT0g5TC1YS0hmaFZSZ2FqdXhaWE9uTkdVaUxteDRDMnduVmN5OFpGbVF0UjM3RWJzNTk5YzhwTzlvM3hyeEk?oc=5",
-      "published": "Mon, 28 Dec 2026 11:36:38",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPNnFXaFRVMDlVWVdYcDNYVWNkWERIR2xwN3dQdklRWkxUSVh1XzBZTlBQbEthVFRGN2NsTXlkNzhXWnFWRGpfbTgtUUxKamF1ZTBreUVhS09rLWVIdGRTV19UVng2aWcyZTQ1a1FMNGdac2VMUGZReC10OU9HS1BxcGFvSW1jbUp3WDVkNm5FOFQ2N01wRHNkSURzRW95NUFia09rZGgxUm9UU1poV0xqRWNCeTZJTG1HY0RtdThMS3JOckFFbzRIeE5UVUJmaEZUcGpOd2xKRkpObzdnRHRtREtPajZvdTJaWTJpenhqUmVCUWNzcl9ubEdzU2ZkbUtDQmdqeTBfUjlwNDhJUWZIUUZ2X0NyNnZCc1pfTkU3bTlILXZBQm9Fd3dYTHFLbFNFYTVsU3hFZC1CeHlaMDZxQVhnX2U0b1RXekpQR0duYjNNMXlvMkhBSFZR?oc=5",
+      "published": "Tue, 29 Dec 2026 07:33:19",
       "lang": "AR",
       "lane": "international",
-      "summary": "ترمب: الاحتياطي الفدرالي أخطر أعداء الولايات المتحدة &nbsp;&nbsp; الجزيرة نت"
+      "summary": "النفط يرتفع مع تصاعد مخاوف الإمدادات في مضيق هرمز &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "اقتصاد - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1xeXlDa3VjUmhhemppbk0ybURFallGSVpPa2o1Ty1IQkZPT3hPQW1rMThyRVpGcy1UZV90U2ZidTlhT1lNUWtTWVdWWVA?oc=5",
+      "published": "Mon, 28 Dec 2026 19:21:10",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "اقتصاد &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "اقتصاد دولي - الجزيرة نت",
@@ -290,6 +290,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "اقتصاد دولي &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "На горнолыжном курорте в Турции более 60 человек застряли на подъемнике - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Nd1hqdk13LUJEQmYtMXZrS2NQMWVtZDMxVjlzeHZ0T0F4bjhUekp4SWp4amZ1bmozMHctVnNJV3JNVmgtazZueEc5VHFwaDUwMWMwQ0pxZE0xWkJGOFktcC1fMlJZQdIBcEFVX3lxTE9vRHNGN3hndERjZF9QMUcyUldYZi12MGZtV3hYTFc2Q2dobG41WEFaNk9WalpXOTZUemJzSllQaXFHelVVVHF3VkZ0eDRveWpIMjJOV0JsUXFmazJlcVJVaGItcGlQZVNFUHBTelRMdEg?oc=5",
+      "published": "Sat, 26 Dec 2026 11:50:40",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "На горнолыжном курорте в Турции более 60 человек застряли на подъемнике &nbsp;&nbsp; РБК"
     },
     {
       "title": "Индонезия опровергла сообщения о поставках российских С-400 из Турции - РБК",
@@ -337,15 +346,6 @@
       "summary": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному &nbsp;&nbsp; РБК Компании"
     },
     {
-      "title": "Иностранцы возвращаются на рынок недвижимости Турции: тренд или всплеск - РБК Компании",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWXdWeWJUc1BqM245U2VVa1ZQdmVQM0JxZ2JnNWVqSHpyLVBLV2ZXREk2UXJhQ3RuWEdKbjBaOW9UMFNyNzFJaE56dWJyVnNpWC1NUTd4eEU5RE1TcmNpQkFsYkJNeFVlZmRsMDBfeTdKbnpNUGFhak1FV1Z2U19vbmwtVHJSRDRTUmNBdTAtaHlUNW5hZzdIdU5zenBpUWJfYi1lWUJoVV9OZlZIc1FyOEFBZlZBZE1pOHVBbEF30gF7QVVfeXFMUG9qd0VNUTVkODlXZmxtZmR1WDBHd2tieTRHeG1fbkQwSU5ZTVRxSTJ4QjVUd3ZfY2J0UVQzRkloOXRWRFZVbHliUngyYmlaZGhJRE9semUxSDFSUjFLMzRFdVdBd1JLenVNOUxtTE1yVC1lUzEwb0dJSnRV?oc=5",
-      "published": "Tue, 22 Dec 2026 21:06:17",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Иностранцы возвращаются на рынок недвижимости Турции: тренд или всплеск &nbsp;&nbsp; РБК Компании"
-    },
-    {
       "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
       "source": "Mehr News English Economy",
       "url": "https://en.mehrnews.com/news/250428/Iran-s-non-oil-exports-to-Turkey-up-22-in-8-months-TPOI",
@@ -353,15 +353,6 @@
       "lang": "FA",
       "lane": "international",
       "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
-    },
-    {
-      "title": "- روزنامه دنیای اقتصاد",
-      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxNWlJ1eDNMTVl4cFNrVEdZeVdHNUZmcE42M0ZvVnQ0VTlQd2drQXo4S0JuZ19CYTB5WmdiVlFGYVlQXzg5VTJxYndMZHJoT0xGdXQ1b0FLRk9pb1pXYkxNb1VWTjRZem00MXZ0czB3d1lQUGFKU0Nfei05YjZDZWFKdUlMbWUtOC1nSjlRTzBoTEdKYXJqUTJaaU5icUZseTVHY0YxVWtWR1lJSDZzN0xnOUpYRVk1aWNjQndQN25pRDk4RG1SallrZjNVcGdxek14a0lnUVZQT1dxbHhOd0NibjRpZmVMX204Y1NyTlpxZTduOFRvOEl5OVRCVnI0bV9UR2lDQzctbkdwRXRwcl93b21SMGNIbWxxeC04M0dmdzBRRExJSmpRdFphWlZJMi0xemNWU0h6NHlpVWduVmRrWGpqTEZGWnUzR2lQMUYxVU5NbzNVeDJjRzRaVlNVVHBReUd1bmJyXzlabU5BczA4VndsLW11UmphSWF4OVVjWUdkajhPQks3N2dGNElMMHpaM1JLb1JrRFRGZGF1MkFVWWdNcFBEMkJRWFE0clR5UlZEVlB6ZE5FSkxLYVZYTVJxRm40VXp6Y0wtMldYTWdWN3N2Vk9CSmRNRzhHLVJ3azIybUhkXzREQzBPc28tSDhWV09wb01zLWhKTWxkNDZYWWc2X0d5UzFtX2FxbnV0RE54c1N0Q085bGFZTC1ONk1scDV0OFJkQTczVmVaM0NCVkJocnRwWWZ5a2N6eFh2dTBrdGtUNzdKQjlxX09ITC1fMmRqWkZxamRqVnE2NnJFeUFPT1VxX1hfR24wTWJWa3NhTWJPZk95RllRcVJNOXFIRlRyM0NtZVBZMm4wLUNsZHZ3VlpsV1NFanY4LTA1WWktY0t6V0F5YmFWRjlHeW5CdW14Uy1BeDU2dTRjZ3RPVUFtekJBZjhyWTI3VFkwOXlJcDdUaEdwTFVhamRfYnc?oc=5",
-      "published": "Sun, 09 Nov 2025 06:01:18",
-      "lang": "FA",
-      "lane": "international",
-      "summary": "&nbsp;&nbsp; روزنامه دنیای اقتصاد"
     }
   ]
 }
