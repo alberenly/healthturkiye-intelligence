@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:35:34Z",
+  "generatedAt": "2026-12-30T15:38:46Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -139,6 +139,33 @@
       "summary": "Sağlık turizmi yönetmeliğinde hangi düzenlemeler yapıldı? &nbsp;&nbsp; Odakgazetesi"
     },
     {
+      "title": "Cuba",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/cuba",
+      "published": "2026-12-30T15:25:59+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about leaving Cuba (‘Warnings and insurance’ page)."
+    },
+    {
+      "title": "Bangladesh",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
+      "published": "2026-12-30T14:29:04+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about the risks related to an increase in political unrest in parts of Bangladesh ('Warnings and insurance' and 'Safety and security' pages)."
+    },
+    {
+      "title": "Mongolia",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/mongolia",
+      "published": "2026-12-30T14:09:09+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information about visiting Mongolia without a visa for tourism purposes (see ‘Visa requirements’ on the ‘Entry requirements’ page)."
+    },
+    {
       "title": "Japan",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/japan",
@@ -146,24 +173,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "Removal of information about Earthquake in Hokkaido and northeastern Japan ('Warnings and insurance' page)."
-    },
-    {
-      "title": "Cuba",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/cuba",
-      "published": "2026-12-28T22:15:09+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "FCDO advises against all travel to Cuba"
-    },
-    {
-      "title": "Bangladesh",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
-      "published": "2026-12-28T18:13:36+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Information on the risks related to an increase in political unrest in parts of Bangladesh (‘Warnings and insurance’ and 'Safety and Security' pages)"
     },
     {
       "title": "Lebanon",
@@ -182,15 +191,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "New information about Ebola screening (‘Entry requirements’ and 'Health' pages)."
-    },
-    {
-      "title": "Somalia",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/somalia",
-      "published": "2026-12-24T13:36:22+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including to the Terrorism, Political situation, Crime and Public offences sections (‘Safety and Security’ page)"
     },
     {
       "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
@@ -247,6 +247,15 @@
       "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
+      "title": "تركيا تخفف قيود صناديق الاستثمار وتشدد قواعد إفصاح ملكية الأسهم",
+      "source": "Asharq Al-Awsat — Economy",
+      "url": "https://aawsat.com/node/5358523",
+      "published": "Wed, 30 Dec 2026 14:30:24",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "أعلن مجلس أسواق المال التركي أنه خفف القيود المفروضة على حجم الاستثمارات التي يمكن لصناديق التحوط أن تضخها في الأسهم الفردية."
+    },
+    {
       "title": "السعودية و5 دول تؤكد محورية استقرار السودان وتدعو لاحتواء التصعيد",
       "source": "Asharq Al-Awsat — Gulf",
       "url": "https://aawsat.com/node/5357477",
@@ -254,6 +263,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "شددت السعودية ومصر والكويت وباكستان وقطر وتركيا، الأحد، على أن صون استقرار السودان يمثل ركناً أساسياً من ركائز أمن القرن الأفريقي."
+    },
+    {
+      "title": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxObER4VDVUd3ZZbzQ0eWhXMkxNSkVjZlF6YnpFYWZ6MklCNWlxNklMdEVmRlpkQmlfYnpJYjNlM1hrM3FlSzlHczByWVdaeUVHaEoyMUJ5LVpzM1M0NFdpaEJ3SmE1aE5aRDVJNU5uMkVGa3VRRzVIY3UzTFc1SmV4alRFcEpzWVVOc29KUlh5TU43V1pmRGZEUlZZZVJxallpWExfZHZpczZEc3hpNVNGeGw5ejlfT2lrdzdTUDBuN2hxUHFVSjhPLWpsMUJWS1VfQnhyekVvVDQtWEttdnNiMXZva2ttWmJwTFY1b2xEQzNzTFJlMUw0dWQtNV94UEJrUEZoWk95dWp0dUxoZkZZZXpPa2pIQUZCYXZJajNjQmpUX3hyUkpZV0dnZmpQWTNLQXpSSEs2Z0VrMUw5SHhvQUM1bEIySlpDODR3?oc=5",
+      "published": "Tue, 29 Dec 2026 16:00:32",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "الأسهم الأوروبية تسجل أطول سلسلة مكاسب في 19 شهرا - الجزيرة نت",
@@ -281,42 +299,6 @@
       "lang": "AR",
       "lane": "international",
       "summary": "الشمس في مواجهة الحصار.. هكذا تدعم الصين كوبا أمام الضغوط الأمريكية &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxObER4VDVUd3ZZbzQ0eWhXMkxNSkVjZlF6YnpFYWZ6MklCNWlxNklMdEVmRlpkQmlfYnpJYjNlM1hrM3FlSzlHczByWVdaeUVHaEoyMUJ5LVpzM1M0NFdpaEJ3SmE1aE5aRDVJNU5uMkVGa3VRRzVIY3UzTFc1SmV4alRFcEpzWVVOc29KUlh5TU43V1pmRGZEUlZZZVJxallpWExfZHZpczZEc3hpNVNGeGw5ejlfT2lrdzdTUDBuN2hxUHFVSjhPLWpsMUJWS1VfQnhyekVvVDQtWEttdnNiMXZva2ttWmJwTFY1b2xEQzNzTFJlMUw0dWQtNV94UEJrUEZoWk95dWp0dUxoZkZZZXpPa2pIQUZCYXZJajNjQmpUX3hyUkpZV0dnZmpQWTNLQXpSSEs2Z0VrMUw5SHhvQUM1bEIySlpDODR3?oc=5",
-      "published": "Tue, 29 Dec 2026 16:00:32",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "العالم فقد 2.8 مليار برميل نفط.. أزمة هرمز تخلق أكبر صدمة إمدادات في التاريخ - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWGdxV19tSjZKdUxTZ2M0bjI0U1ZhRjU4S25rS0IxamljYkQ5SlVFLTZHTWVySXBIYmhBdU9UOFVHRWhodjh2R3BOY3E0SXNoX0FLWmRSLWN0QlRUSUpzZmY5SF95MXUzQThSV2Q2eUZsckhQRWpFNmhoTQ?oc=5",
-      "published": "Tue, 29 Dec 2026 21:56:15",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "العالم فقد 2.8 مليار برميل نفط.. أزمة هرمز تخلق أكبر صدمة إمدادات في التاريخ &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "Кремль прокомментировал вывоз систем С-400 из Турции // Песков напомнил, что приобретённые Анкарой С-400 принадлежат Турции",
-      "source": "Kommersant",
-      "url": "https://www.kommersant.ru/doc/9227192",
-      "published": "Wed, 30 Dec 2026 13:55:21",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Турция обсуждала с Россией вывоз из страны зенитно-ракетных комплексов (ЗРК) С-400, заявил пресс-секретарь президента РФ Дмитрий Песков. Он отметил, что это турецкие системы, но российского производства."
-    },
-    {
-      "title": "Турция начала процедуру отказа от российских С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00aE9EdnVyc2h5WUtnMWJacXNFLXRVZF9tMjNRVTZvT0QwUWFBWTJKMGdkakU1dmVQejlUVTFmZEdIUmNELWJVYWw0VHpJdURnZEh2WGtRY2VKTElNQldXdU5hWXNaSl9WOXdBdXFhTGnSAXtBVV95cUxPM2FkRVNNcFVFOGlaV2N1TmpXVDhiTVBKWjZJcWdNSVNzcGd4NFhuajVuTEVsaUktcmp5ODdKakRfX2E1ZnJjaWpZX0lkcVhCYTJvdFNhbGNYV3JfVmtDdWpTaFFSY0FjOXhUYWt0SFRPeFJLbkM2MktkRkU?oc=5",
-      "published": "Thu, 24 Dec 2026 00:44:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Турция начала процедуру отказа от российских С-400 &nbsp;&nbsp; РБК"
     },
     {
       "title": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу - РБК",
@@ -353,6 +335,24 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному - РБК Компании",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkQ0R0pSTVFNZTRhdm45VE5OS2FybzQ5cHhaSzBNUVQ4bWp2WXdaaHd5WjEtQ3FnamhoNENMTUxZUnVITTU5U1YxTGQ3S0ZuZ2lObGRJN05YN3h4eXhpWWJrSE95MUlxOUp6QVFrNmJaVDF4UWhwdlpmU094aXVjbk9qR3RvRjVOX1FxbnZpeG5nWGQ1czMwTWJjbTRYRFBuaTBKd1hhR3RWdFRuYmstMzFPRzTSAXtBVV95cUxQbnlTcUpIRGRaNC1RRXd1WkR0ZEZWOU9RcDZPTUFFMG94VzZYa213WVdadlRRVkJsMWVQblZFSDlyVnNEU1ozQTZRV0ZEUGpOenNaZG5JMDV6cEVpZDVVNWRyRmJBc2RYVEZCQk1oNzUybFZOcFJrTVc4Mjg?oc=5",
+      "published": "Fri, 25 Dec 2026 11:02:52",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному &nbsp;&nbsp; РБК Компании"
+    },
+    {
+      "title": "Турецкий ученый допустил землетрясение магнитудой 7,5 в провинции Ван - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42bXV3QlUwNFN6RjIzdTc3OHFUd0J3M0hmQkpvMXU0OC1BUE5ZQkxVbm5EeHByOHFpd0FQT3p1eXk2MVA2cTJPckhjUDZTMzhDRHBJTWdLWTQ2TTBsU0ZOVVp0R2c3d9IBcEFVX3lxTE9tOEhfTnpCMk1vU2JfeEJOWnJzNlFHTzZGYkRyekpFXzdIN3p1WTlMWXFvYUd3VG5reS1DN0RwWUZUSzU5TjVQQndvRkYzc3BpeWptczFROWd2aUQxU1V1eWsteHBVYVl4d3U4WnJ6NUc?oc=5",
+      "published": "Sun, 27 Dec 2026 18:29:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Турецкий ученый допустил землетрясение магнитудой 7,5 в провинции Ван &nbsp;&nbsp; РБК"
     },
     {
       "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
