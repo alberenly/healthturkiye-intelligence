@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:39:55Z",
+  "generatedAt": "2026-12-30T12:35:34Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -29,6 +29,15 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık Bakanı Kemal Memişoğlu, ilaç ve tıbbi sarf malzemesi yüklü yardım tırlarının, 24 Nisan'da Gürbulak Sınır Kapısı'ndan geçerek İran'a ulaşacağını bildirdi."
+    },
+    {
+      "title": "Greek hospitals tighten restrictions as flu, COVID-19 infections surge",
+      "source": "Anadolu Ajansı — Health (EN)",
+      "url": "https://www.aa.com.tr/en/europe/greek-hospitals-tighten-restrictions-as-flu-covid-19-infections-surge/4175671",
+      "published": "Wed, 30 Dec 2026 13:35:36",
+      "lang": "EN",
+      "lane": "turkiye",
+      "summary": "Weekly flu hospitalizations reach 891, with respiratory infections expected to peak in mid-January"
     },
     {
       "title": "Respiratory virus outbreaks overwhelm hospital emergency departments in France",
@@ -112,6 +121,15 @@
       "summary": "Sağlık turizmi sektörünü ilgilendiren önemli değişiklik! &nbsp;&nbsp; bursa tv"
     },
     {
+      "title": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak - 61SAAT",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTBiOTIwZXYybFByT0lQSmExRWloRG9fUFlTbDRJeWVKUC1KY2lodUZnQVhENnl3T1V1dkhTckxfLU12SUt2YnF1ZjZuTU1kZmJ6SXRFc21GaVRrODZkT3VoemNxck1JVTlFcHEzSmFrNEI3a09xcjlvX2NyQ0JUWWQwUUN2anJKUXc?oc=5",
+      "published": "Wed, 23 Dec 2026 15:21:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak &nbsp;&nbsp; 61SAAT"
+    },
+    {
       "title": "Sağlık turizmi yönetmeliğinde hangi düzenlemeler yapıldı? - Odakgazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnRKWWlDT1NDQ3o0eFFJZzcxVkxGYlYwR3VBMmJoQ21RX1d1OGxmaVRKR1BIM1ZoMmc3cmtpblVTQ1pmaGVsRU5ZWTFyOF9hMG4xc3JfeWpGUk91Y3YzZ3hpRWlqQ3dfWW9BVGQzZEE5SGpJLXo2UHhHeFBHOW9yd2R3ZTFsZDNrUnJrRW9R?oc=5",
@@ -119,15 +137,6 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık turizmi yönetmeliğinde hangi düzenlemeler yapıldı? &nbsp;&nbsp; Odakgazetesi"
-    },
-    {
-      "title": "Sağlık turizmi yönetmeliği değişti: Acil hizmetlerde ücret sınırı getirildi - Bursa Saati Gazetesi",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVFIQTFsdmd1aTM0UTVQRGN5d3ZWZGI2UmFDUFpZYk1OXzVTb0Q1U0tEVHNDSWZYQUFVYTVUYWpyMWNDT3VhbjNGUUVVZDhhc2liVDltWlg4Sm5RS1ZubHFmb3NCOGVCbUlWdjhtTXhFQjFvLUFrckw0VlhnNU1uMTZ3RjZwTFVQZXJ2OTdLeHVPc2ZUOHowSUlUU2pzNFFybkxGdmx3dw?oc=5",
-      "published": "Tue, 29 Dec 2026 08:48:00",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "Sağlık turizmi yönetmeliği değişti: Acil hizmetlerde ücret sınırı getirildi &nbsp;&nbsp; Bursa Saati Gazetesi"
     },
     {
       "title": "Japan",
@@ -184,6 +193,24 @@
       "summary": "This travel advice has been reviewed for accuracy with changes made throughout, including to the Terrorism, Political situation, Crime and Public offences sections (‘Safety and Security’ page)"
     },
     {
+      "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
+      "source": "Tagesschau (ARD)",
+      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
+      "published": "Wed, 30 Dec 2026 12:08:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht."
+    },
+    {
+      "title": "Thüringen: 900.000 Euro für Niederlassung von Heilberuflern",
+      "source": "Deutsches Ärzteblatt (Medical Press)",
+      "url": "https://www.aerzteblatt.de/news/thuringen-900000-euro-fur-niederlassung-von-heilberuflern-4dd29f30-a35e-4c9c-80a4-112729e420fa",
+      "published": "Wed, 30 Dec 2026 11:26:01",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Erfurt – Für Investitionen in die Neugründung oder Übernahme von Arztpraxen, Zahnarztpraxen und Apotheken in ländlichen Regionen hat das Land Thüringen in diesem Jahr insgesamt rund 900.000 Euro Fördergeld an selbstständige Heilberufler aus"
+    },
+    {
       "title": "Falsche Anwaltsbriefe zu Lotto und Gewinnspielen - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3NSOTlaOGpJWjBySUxnOEp4aFhUb0VGWGxvZWFMRWFDOGd1TFItSWZ0WEZXLUFRWnBiQkVMbnpXYjViT0hOZEpRd0Joem55Sk1rNjYyQjBDZ2MyVXZmek5vY2JPa2VLTnNnd2lBdzY1eTJlSVBuRklXRFEycWNrOGwwZGZMWGJmZnl5bXN3Rm1zdEJ3SHJrUHFEaENpTTY2R2VQV3hkUG42LU95Y0hMYU9ZM0dLeG9XSHdxSWRHWGxqUE5C?oc=5",
@@ -220,24 +247,6 @@
       "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
-      "published": "Tue, 14 Oct 2025 07:00:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
-      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
-      "published": "Wed, 04 Dec 2024 08:00:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
       "title": "السعودية و5 دول تؤكد محورية استقرار السودان وتدعو لاحتواء التصعيد",
       "source": "Asharq Al-Awsat — Gulf",
       "url": "https://aawsat.com/node/5357477",
@@ -245,15 +254,6 @@
       "lang": "AR",
       "lane": "international",
       "summary": "شددت السعودية ومصر والكويت وباكستان وقطر وتركيا، الأحد، على أن صون استقرار السودان يمثل ركناً أساسياً من ركائز أمن القرن الأفريقي."
-    },
-    {
-      "title": "عاجل | وزارة الدفاع التركية: أنظمة منظومات إس 400 الروسية غادرت تركيا وتم إبلاغ وزير الحرب الأمريكي بخصوص نقلها",
-      "source": "Al Jazeera Arabic",
-      "url": "https://www.aljazeera.net/news/2026/12/30/%d8%b9%d8%a7%d8%ac%d9%84-%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%aa%d8%b1%d9%83%d9%8a%d8%a9-%d8%a3%d9%86%d8%b8%d9%85%d8%a9?traffic_source=rss",
-      "published": "Wed, 30 Dec 2026 07:55:11",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "وزارة الدفاع التركية: أنظمة منظومات إس 400 الروسية غادرت تركيا وتم إبلاغ وزير الحرب الأمريكي بخصوص نقلها التفاصيل بعد قليل.."
     },
     {
       "title": "الأسهم الأوروبية تسجل أطول سلسلة مكاسب في 19 شهرا - الجزيرة نت",
@@ -292,13 +292,22 @@
       "summary": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "Минобороны Турции сообщило о вывозе российских С-400 из страны",
+      "title": "العالم فقد 2.8 مليار برميل نفط.. أزمة هرمز تخلق أكبر صدمة إمدادات في التاريخ - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWGdxV19tSjZKdUxTZ2M0bjI0U1ZhRjU4S25rS0IxamljYkQ5SlVFLTZHTWVySXBIYmhBdU9UOFVHRWhodjh2R3BOY3E0SXNoX0FLWmRSLWN0QlRUSUpzZmY5SF95MXUzQThSV2Q2eUZsckhQRWpFNmhoTQ?oc=5",
+      "published": "Tue, 29 Dec 2026 21:56:15",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "العالم فقد 2.8 مليار برميل نفط.. أزمة هرمز تخلق أكبر صدمة إمدادات في التاريخ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "Кремль прокомментировал вывоз систем С-400 из Турции // Песков напомнил, что приобретённые Анкарой С-400 принадлежат Турции",
       "source": "Kommersant",
-      "url": "https://www.kommersant.ru/doc/9227032",
-      "published": "Wed, 30 Dec 2026 11:13:12",
+      "url": "https://www.kommersant.ru/doc/9227192",
+      "published": "Wed, 30 Dec 2026 13:55:21",
       "lang": "RU",
       "lane": "international",
-      "summary": "Российские ЗРК С-400 вывезены из Турции, сообщило турецкое министерство обороны. Глава министерства Яшар Гюлер направил письмо об этом американскому коллеге, пишет местное госагентство Anadolu."
+      "summary": "Турция обсуждала с Россией вывоз из страны зенитно-ракетных комплексов (ЗРК) С-400, заявил пресс-секретарь президента РФ Дмитрий Песков. Он отметил, что это турецкие системы, но российского производства."
     },
     {
       "title": "Турция начала процедуру отказа от российских С-400 - РБК",
@@ -328,22 +337,22 @@
       "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Reuters сообщил, что Турция начнет передачу С-400 в «ближайшие часы» - РБК",
+      "title": "Индонезия опровергла сообщения о поставках российских С-400 из Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jUmZuaW5UaWxUN3RPX0RaSDAyUUEtdEpQT2QyNE1DUE52Q2xUS2hsRHQyYVRjc1FObDNUZmtlamhFTkx3X2tPN1c0X3dfczNBWHJ2WjVrdE1XcUhfeGNWY3VYU3RFRlFJc2N1eGVZVVrSAXtBVV95cUxOZVpVdDFfeUlITE5KdGphM0tjSDF1LWhpRW5zLXlkb3BUaDhYRmU3WFA4dGMtRzcyc1RRUTJOcnVhQ3NOdFRXc0lYNkx6UE9GenR1aFluUEpXODVfOE42VjNtcTFmLUhDY1YtajhEcjVkZHpzeVhlZHZ2WTg?oc=5",
-      "published": "Thu, 24 Dec 2026 09:43:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lNWRNLXppUVBaSDhHWGR3WEVMX3lNS2djVnBFbS1RbEpUSE8wdncxRUZXRnY4MEVwNWxYOExtWElvdzhNTWk1LVdHYVpXYXdRV3hrN0htcGpXQkFlWVdjbHB6SlRpaHp5MzVaYzRCQzk?oc=5",
+      "published": "Sat, 26 Dec 2026 07:23:55",
       "lang": "RU",
       "lane": "international",
-      "summary": "Reuters сообщил, что Турция начнет передачу С-400 в «ближайшие часы» &nbsp;&nbsp; РБК"
+      "summary": "Индонезия опровергла сообщения о поставках российских С-400 из Турции &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному - РБК Компании",
+      "title": "Турция объявила о вывозе российских С-400 - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkQ0R0pSTVFNZTRhdm45VE5OS2FybzQ5cHhaSzBNUVQ4bWp2WXdaaHd5WjEtQ3FnamhoNENMTUxZUnVITTU5U1YxTGQ3S0ZuZ2lObGRJN05YN3h4eXhpWWJrSE95MUlxOUp6QVFrNmJaVDF4UWhwdlpmU094aXVjbk9qR3RvRjVOX1FxbnZpeG5nWGQ1czMwTWJjbTRYRFBuaTBKd1hhR3RWdFRuYmstMzFPRzTSAXtBVV95cUxQbnlTcUpIRGRaNC1RRXd1WkR0ZEZWOU9RcDZPTUFFMG94VzZYa213WVdadlRRVkJsMWVQblZFSDlyVnNEU1ozQTZRV0ZEUGpOenNaZG5JMDV6cEVpZDVVNWRyRmJBc2RYVEZCQk1oNzUybFZOcFJrTVc4Mjg?oc=5",
-      "published": "Fri, 25 Dec 2026 11:02:52",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSjRKT2dKeXVCU3VBYm1WUmx5NGZYcE1qVWFwOUNSOGJpYloxbTNveFhkVHVPU1BDT3YxREFRUTdEVkVIekhmRHRmSGF6ZzJWYUxVR2JyV0JkNTN2bmpFR0V1d0ViM0MxQ2dnY2tmNDDSAXtBVV95cUxNdjgwd0JTYzB6X3JDN2JuZUhrUTRHRVJNUTV5cTR4Qko1SmdTUmRyNUtXbHRQa0tzd0FRWXdzWXBNRC1RS3pPaGYtbE1jNWVlWWpOQ2dOOVI4Rkx0cGZZM3FhUGFKdlhlMUNZOFk3TGNlLXBlaEVyZUxDRGc?oc=5",
+      "published": "Tue, 29 Dec 2026 21:10:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному &nbsp;&nbsp; РБК Компании"
+      "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
     },
     {
       "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
