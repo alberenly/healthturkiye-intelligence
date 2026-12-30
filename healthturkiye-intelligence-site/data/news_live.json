@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:33:34Z",
+  "generatedAt": "2026-12-30T21:29:24Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -112,15 +112,6 @@
       "summary": "Sağlık turizmi sektörünü ilgilendiren önemli değişiklik! &nbsp;&nbsp; bursa tv"
     },
     {
-      "title": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak - 61SAAT",
-      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeTBiOTIwZXYybFByT0lQSmExRWloRG9fUFlTbDRJeWVKUC1KY2lodUZnQVhENnl3T1V1dkhTckxfLU12SUt2YnF1ZjZuTU1kZmJ6SXRFc21GaVRrODZkT3VoemNxck1JVTlFcHEzSmFrNEI3a09xcjlvX2NyQ0JUWWQwUUN2anJKUXc?oc=5",
-      "published": "Wed, 23 Dec 2026 15:21:00",
-      "lang": "TR",
-      "lane": "turkiye",
-      "summary": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak &nbsp;&nbsp; 61SAAT"
-    },
-    {
       "title": "Sağlık turizmi yönetmeliğinde hangi düzenlemeler yapıldı? - Odakgazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnRKWWlDT1NDQ3o0eFFJZzcxVkxGYlYwR3VBMmJoQ21RX1d1OGxmaVRKR1BIM1ZoMmc3cmtpblVTQ1pmaGVsRU5ZWTFyOF9hMG4xc3JfeWpGUk91Y3YzZ3hpRWlqQ3dfWW9BVGQzZEE5SGpJLXo2UHhHeFBHOW9yd2R3ZTFsZDNrUnJrRW9R?oc=5",
@@ -128,6 +119,15 @@
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık turizmi yönetmeliğinde hangi düzenlemeler yapıldı? &nbsp;&nbsp; Odakgazetesi"
+    },
+    {
+      "title": "Sağlık turizmi yönetmeliği değişti: Acil hizmetlerde ücret sınırı getirildi - Bursa Saati Gazetesi",
+      "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcVFIQTFsdmd1aTM0UTVQRGN5d3ZWZGI2UmFDUFpZYk1OXzVTb0Q1U0tEVHNDSWZYQUFVYTVUYWpyMWNDT3VhbjNGUUVVZDhhc2liVDltWlg4Sm5RS1ZubHFmb3NCOGVCbUlWdjhtTXhFQjFvLUFrckw0VlhnNU1uMTZ3RjZwTFVQZXJ2OTdLeHVPc2ZUOHowSUlUU2pzNFFybkxGdmx3dw?oc=5",
+      "published": "Tue, 29 Dec 2026 08:48:00",
+      "lang": "TR",
+      "lane": "turkiye",
+      "summary": "Sağlık turizmi yönetmeliği değişti: Acil hizmetlerde ücret sınırı getirildi &nbsp;&nbsp; Bursa Saati Gazetesi"
     },
     {
       "title": "Cuba",
@@ -205,7 +205,7 @@
       "title": "Achtung beim Kauf: Verbraucherwarnungen zu Nahrungsergänzungsmitteln - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORktZbS1UYVIzUnBWSmJDanpDRUtORTJfLTBQbDdZdDUxcGYwclNvR09QSGxyOVc0ZnZhTnNEalB0dWVnRFN5Njc0T21LSk0zQlIzenk4bWhhOHJyWVE5Z0pmVXZIdmMxRWxiWG9wM3IwbGpadkF2MFBRbnZPbjVQNGRDX2w5a21WN3Q4cnFpaVJEd2VSQ25jZzhJRHh1UTJDOFlSMGl2Z0JtZVVYY05PaVdfekp1aDBsN3l1TUFsdG5qTWIyWWI4WG1PWk1ndG5ldG54Z0x0U3R1by0yY2xJZnZxaTlfN2x1Mk9v?oc=5",
-      "published": "Thu, 10 Dec 2026 08:00:00",
+      "published": "Thu, 01 Jan 1970 00:00:00",
       "lang": "DE",
       "lane": "international",
       "summary": "Achtung beim Kauf: Verbraucherwarnungen zu Nahrungsergänzungsmitteln &nbsp;&nbsp; Verbraucherzentrale"
@@ -214,7 +214,7 @@
       "title": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPXzhXV0t1cUhmWExDZmhTa0prV1VuTWVpYXNJLUpYWWItajM2VjBaNFNFNmNIdEs0aHhxcHZBZndwbHZHWkQxNDBpRkxWdVBYbU8zU1piOEV3UkxiZFpPenV4S19sdjd6cGZ1OEpkdmk1dm02c1dqQ2JPRjctbHZvTXJ3SkVpQ2ROeUtPR2pzRExsbHNMQmtTMGdZVzRuWmE2ZmF4dktLcXdVbG9ocERVT09tcWp3Y19qUFBTdWY3bElMZ3ZxS2ZkX01HcFdMbXpJR2hlaE9pV2J2bzBxa1dqVjVFTQ?oc=5",
-      "published": "Thu, 05 Nov 2026 08:00:00",
+      "published": "Thu, 01 Jan 1970 00:00:00",
       "lang": "DE",
       "lane": "international",
       "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
@@ -232,7 +232,7 @@
       "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
-      "published": "Tue, 14 Oct 2025 07:00:00",
+      "published": "Thu, 01 Jan 1970 00:00:00",
       "lang": "DE",
       "lane": "international",
       "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
@@ -247,24 +247,6 @@
       "summary": "أعلن مجلس أسواق المال التركي أنه خفف القيود المفروضة على حجم الاستثمارات التي يمكن لصناديق التحوط أن تضخها في الأسهم الفردية."
     },
     {
-      "title": "بعد نقل \"إس-400\" إلى الخارج.. ماذا تنتظر تركيا من إدارة ترمب؟",
-      "source": "Al Jazeera Arabic",
-      "url": "https://www.aljazeera.net/news/2026/12/30/%d8%a8%d8%b9%d8%af-%d9%86%d9%82%d9%84-%d8%a5%d8%b3-400-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%86%d8%aa%d8%b8%d8%b1?traffic_source=rss",
-      "published": "Wed, 30 Dec 2026 18:25:47",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "تخلت تركيا عن منظومة الصواريخ الروسية إس-400 تمهيدا للعودة إلى برنامج المقاتلة الأمريكية إف-35، مما يفتح الباب لمكاسب متوقعة ترتبط برفع العقوبات ومشتريات الدفاع والتعاون المستقبلي مع واشنطن."
-    },
-    {
-      "title": "الأسهم الأوروبية تسجل أطول سلسلة مكاسب في 19 شهرا - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPaTZ0N2t4N3l2bjBRc25lYWVHRnk4OGZuLVFSRHktdG8zS1dKNmhDNHZBRFIxLVY1bEc5Wl95RW5TNnVpcnFFQlNsRVBwbGMtUmxxMjJ3aWd6M0JiTmoxblF4cDZ2S3pHYVBLUF9kelVtdjhlUm16ZXNIN1FrZ3RHUFA4aWFESWNabjV3NkMtV3ZLZUpJLVMtakZ0T1ctOEtmdmRyT0JHSnRrbHVickFsY0FUTmF3Yk1XNW1CZC1FcjlqU2xTY2dMTFlJLVA2cklwUllkYk95SEt0VHRXTVY0Y2RyWVdQbDIwV1dLc2ZfWVhTU2c5QUxPakFXQ1hYaUl0dzBlTUVfTTlMUnNaWXRKaDJXUTR5R090dFBkTDVKRVVpbzliVHg1ZkdKTDhPck9rVXA3SUZpYndUbDFaVW9xTQ?oc=5",
-      "published": "Tue, 29 Dec 2026 19:15:25",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "الأسهم الأوروبية تسجل أطول سلسلة مكاسب في 19 شهرا &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "فوائد تخنق القدرة الشرائية.. كيف ستواجه الأسر العربية القروض في 2027؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOQUM4MEIxa21GU1YwYVZrbWphMmtoNVhnS0l5T0stY1I2eVFvdE5MaGJyOXN2bWZydHF1V1IxMk15SmRla1dVUHE3Q1FGRVVwaEJCSWlwc0ZnMHVBcDlkbTA2YndLOS1nRThhUXdvVmhPd3NKbjhmV0w2LW1iMzkzTTllRW9uczVoTjVVdTduVnhDNXU2SHlXZkpCUmxhX2E2czFWNWZYREM2TkNGa2plTm53dmdzU2xhX3NGaUJleXFGb09MczRORDVVR0p0LXkyejBHeTVESTRhRUswdG5rcjJaX3QzeVJmek15WlR5T0ZPcFpuZ1NSYkptSm02UWd0bnhEandMc0hXNWtHNlBxX3lYdFBUMDdjZW1idHBGcFU1Unh3RWhhMzdCbFVJTXBFV1ZwOS10STdqcloxVklYZ1Bad2d2c2NQM0Y1RjhpSDRQOUQ2U3liSlM0a3d5b2x0RXc?oc=5",
@@ -272,6 +254,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "فوائد تخنق القدرة الشرائية.. كيف ستواجه الأسر العربية القروض في 2027؟ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "إجراءات مصرية جديدة لتسهيل وصول المواطنين في الخارج إلى حساباتهم المصرفية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOd0Q5MFI3NGZwMHlLZGZZVUplQUlGSVNpRzNFYklnTUNMTXRxQ0RSM3lwN21uZU9LS0J4d0N2TWNLRWlQaUZzcFU5N1FQc192QXZEdlVUcklXQUI3alpnT2hvNXR2UGlQVWx1UVFuT0ZWaFlDRHRsQVJLODlHcm5wRERiYVRMd1E5YlFvSHlYVGx5YU9wRWRhOUlWVDVqQnpwSE9KbjcxWFlhQmY3NTZ4VlQ4eTVFTmpFVElXYzN3d2dXaW9TM3JwMEc1d1p4b3BUZXo1LXFQcDMzOUp3d1ZrX0J1TkVOU2RzeUdFLVhtNjVCWkhpQ0UwSGwyMDVXSkFyWWI5eTBGUTQ2YjZRQS04NU9FcHdwcDFpTk4tLUl5N0daemFoY2E0QjctNFBJQk5LdWNCWjVCQVI?oc=5",
+      "published": "Wed, 30 Dec 2026 14:53:42",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "إجراءات مصرية جديدة لتسهيل وصول المواطنين في الخارج إلى حساباتهم المصرفية &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "العالم فقد 2.8 مليار برميل نفط.. أزمة هرمز تخلق أكبر صدمة إمدادات في التاريخ - الجزيرة نت",
@@ -283,13 +274,22 @@
       "summary": "العالم فقد 2.8 مليار برميل نفط.. أزمة هرمز تخلق أكبر صدمة إمدادات في التاريخ &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "- الجزيرة نت",
+      "title": "اقتصاد اليمن 2026 .. عام رابع من الانكماش وتقلص المساعدات يفاقم أزمة المعيشة - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOcHpySWFsbk92LW9EV2d5ZU96eWtLQzJUT0RXa2lVWjEyS21BMEQ1Ui1Bb3pVQWhXVGNsQU4xY3FLNGt3eW5lV29UclF5dFdKZjdPZFZOSVpBalR1eElOMVdnY3JmUTU5WlZWLXBkaWVIRzhKMkJzTUJiLTV2VVVWYUdrLUtTdnBtc01XUkFnZmtzT0k0eGZ0SVpoMU91QXNjVnpzTlFZbHI4aVV2MGdOS0JySFJBX0FseFpRYXFNZkhjSWJtcjBQalI4Z3lZQUZMak1zRkd6U1hiZXZiUWw3QWJDUXBGUW1UeEJJVzlDSmNtR25fbVFEZXNzZEZtOEhaQWphRkdtRm1PcWpIT1U4R3N1ajRYc1p0NEVjdlRSOXVxS0pWYXNVSU14V1NTd2c5S1QzQnVWbkFmYlE4VFdyc3dlMXVHOW1QZEtSNjhmc3FFREkzY3RmTmVB?oc=5",
-      "published": "Tue, 29 Dec 2026 19:53:12",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQN25GNmRza0MxRnNfQzBYa0dZYjBDT1RQVGtLRkRTS2s3QzBBeHhzZ3MxWHctNXhTWmRyMGlaRDk0a3FDeHpLbWs0ZWVrUzVrRlhkdmNLMUx5ZWY5REtiWnVXY3pNVnRrS0J6MURub0NCOVhzalRYWlZfckF3TUVULXVHOTlLR1ZvbF92MnlOT19pb2Y3WmtCNEFjZlNOVHdQOWlwSWpxQ1dIQTBNS01GM0FrVVhwMmV3VEsxZFBOd3V1cWNTcGlhUmVCV3FLcXNVSnRTQk82QlAyMkloa3dzVXJDZGpacWdsa29NdXBETHo5VUwySTd4Z21yM0hXWnhqczktRlkyYTZkbjFJb1gyS0VvQ0RJME8wWXE2MU1uZTdVZGdVSkNfVzNSNVpnMnI1RURhSGx1VkEzUzhWSDdFcGdyYlcxQ1hk?oc=5",
+      "published": "Wed, 30 Dec 2026 18:08:17",
       "lang": "AR",
       "lane": "international",
-      "summary": "&nbsp;&nbsp; الجزيرة نت"
+      "summary": "اقتصاد اليمن 2026 .. عام رابع من الانكماش وتقلص المساعدات يفاقم أزمة المعيشة &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "بيتكوين تسجل أسوأ أداء منذ 2022 وسط مخاوف اختراق التشفير - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNbUlGTC1zTkdOWGxZV1VJWC10LUtMQkgxT1MwM0hWUVI5emNaNXp3dUVFMFpZNUNlNVFJLW9WUXczRjQwUTBmUWFIV01kMU5IR3NOUmlUbjJFTWVKbUIzVW52WFREaVJ3bGw0SkplVXBWdVN6MTQ0RDVyS2FNUUhhYi00bzRjQ1NKNWw5UmtzRlZNRXBXTy0zS3J5UUdxOHNUS2gtMlEwMXVrejNnOUNEVXo0Q0lIOU85dFN5N3VueHFqVUlUS1IxVUt2LWxXTURnc0hpSkpNNVdyby14eHBkVkwyTlJtUUx1SlBOWWR5aF9tcGtVajVySmY0OHBpYUsxTjR2R0RxZl9POVpHd1VjTjJGdUJrd3dfRFhQajM1bl9FMHo5VnFvOW1hYWNLNVFFQ0Vyc2JKYUQ?oc=5",
+      "published": "Wed, 30 Dec 2026 18:15:50",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "بيتكوين تسجل أسوأ أداء منذ 2022 وسط مخاوف اختراق التشفير &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "Почему открыть счет в Турции — не значит получить банковское обслуживание - РБК Компании",
@@ -319,15 +319,6 @@
       "summary": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Турция объявила о вывозе российских С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSjRKT2dKeXVCU3VBYm1WUmx5NGZYcE1qVWFwOUNSOGJpYloxbTNveFhkVHVPU1BDT3YxREFRUTdEVkVIekhmRHRmSGF6ZzJWYUxVR2JyV0JkNTN2bmpFR0V1d0ViM0MxQ2dnY2tmNDDSAXtBVV95cUxNdjgwd0JTYzB6X3JDN2JuZUhrUTRHRVJNUTV5cTR4Qko1SmdTUmRyNUtXbHRQa0tzd0FRWXdzWXBNRC1RS3pPaGYtbE1jNWVlWWpOQ2dOOVI4Rkx0cGZZM3FhUGFKdlhlMUNZOFk3TGNlLXBlaEVyZUxDRGc?oc=5",
-      "published": "Tue, 29 Dec 2026 21:10:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
-    },
-    {
       "title": "Индонезия опровергла сообщения о поставках российских С-400 из Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lNWRNLXppUVBaSDhHWGR3WEVMX3lNS2djVnBFbS1RbEpUSE8wdncxRUZXRnY4MEVwNWxYOExtWElvdzhNTWk1LVdHYVpXYXdRV3hrN0htcGpXQkFlWVdjbHB6SlRpaHp5MzVaYzRCQzk?oc=5",
@@ -335,6 +326,15 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Индонезия опровергла сообщения о поставках российских С-400 из Турции &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Турция объявила о вывозе российских С-400 - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSjRKT2dKeXVCU3VBYm1WUmx5NGZYcE1qVWFwOUNSOGJpYloxbTNveFhkVHVPU1BDT3YxREFRUTdEVkVIekhmRHRmSGF6ZzJWYUxVR2JyV0JkNTN2bmpFR0V1d0ViM0MxQ2dnY2tmNDDSAXtBVV95cUxNdjgwd0JTYzB6X3JDN2JuZUhrUTRHRVJNUTV5cTR4Qko1SmdTUmRyNUtXbHRQa0tzd0FRWXdzWXBNRC1RS3pPaGYtbE1jNWVlWWpOQ2dOOVI4Rkx0cGZZM3FhUGFKdlhlMUNZOFk3TGNlLXBlaEVyZUxDRGc?oc=5",
+      "published": "Tue, 29 Dec 2026 21:10:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
     },
     {
       "title": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному - РБК Компании",
@@ -355,13 +355,13 @@
       "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
     },
     {
-      "title": "سرنگونی پهپاد ترکیه‌ای در آسمان صعده",
-      "source": "Tabnak All News (~194 posts/day)",
-      "url": "https://tabnak.ir/fa/news/4211626/%D8%B3%D8%B1%D9%86%DA%AF%D9%88%D9%86%DB%8C-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%B5%D8%B9%D8%AF%D9%87",
-      "published": "Wed, 30 Dec 2026 16:58:58",
+      "title": "- روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxNWlJ1eDNMTVl4cFNrVEdZeVdHNUZmcE42M0ZvVnQ0VTlQd2drQXo4S0JuZ19CYTB5WmdiVlFGYVlQXzg5VTJxYndMZHJoT0xGdXQ1b0FLRk9pb1pXYkxNb1VWTjRZem00MXZ0czB3d1lQUGFKU0Nfei05YjZDZWFKdUlMbWUtOC1nSjlRTzBoTEdKYXJqUTJaaU5icUZseTVHY0YxVWtWR1lJSDZzN0xnOUpYRVk1aWNjQndQN25pRDk4RG1SallrZjNVcGdxek14a0lnUVZQT1dxbHhOd0NibjRpZmVMX204Y1NyTlpxZTduOFRvOEl5OVRCVnI0bV9UR2lDQzctbkdwRXRwcl93b21SMGNIbWxxeC04M0dmdzBRRExJSmpRdFphWlZJMi0xemNWU0h6NHlpVWduVmRrWGpqTEZGWnUzR2lQMUYxVU5NbzNVeDJjRzRaVlNVVHBReUd1bmJyXzlabU5BczA4VndsLW11UmphSWF4OVVjWUdkajhPQks3N2dGNElMMHpaM1JLb1JrRFRGZGF1MkFVWWdNcFBEMkJRWFE0clR5UlZEVlB6ZE5FSkxLYVZYTVJxRm40VXp6Y0wtMldYTWdWN3N2Vk9CSmRNRzhHLVJ3azIybUhkXzREQzBPc28tSDhWV09wb01zLWhKTWxkNDZYWWc2X0d5UzFtX2FxbnV0RE54c1N0Q085bGFZTC1ONk1scDV0OFJkQTczVmVaM0NCVkJocnRwWWZ5a2N6eFh2dTBrdGtUNzdKQjlxX09ITC1fMmRqWkZxamRqVnE2NnJFeUFPT1VxX1hfR24wTWJWa3NhTWJPZk95RllRcVJNOXFIRlRyM0NtZVBZMm4wLUNsZHZ3VlpsV1NFanY4LTA1WWktY0t6V0F5YmFWRjlHeW5CdW14Uy1BeDU2dTRjZ3RPVUFtekJBZjhyWTI3VFkwOXlJcDdUaEdwTFVhamRfYnc?oc=5",
+      "published": "Sun, 09 Nov 2025 06:01:18",
       "lang": "FA",
       "lane": "international",
-      "summary": "یک پهپاد ترکیه‌ای متعلق به عربستان در آسمان صعده سرنگون شد."
+      "summary": "&nbsp;&nbsp; روزنامه دنیای اقتصاد"
     }
   ]
 }
