@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:38:46Z",
+  "generatedAt": "2026-12-30T18:33:34Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -56,15 +56,6 @@
       "lang": "EN",
       "lane": "turkiye",
       "summary": "Influenza admissions jump 68% in 1 week, COVID-19 hospitalizations increase 38%"
-    },
-    {
-      "title": "Greek hospitals under mounting pressure as respiratory infections surge",
-      "source": "Anadolu Ajansı — Health (EN)",
-      "url": "https://www.aa.com.tr/en/health/greek-hospitals-under-mounting-pressure-as-respiratory-infections-surge/4168965",
-      "published": "Wed, 23 Dec 2026 19:05:08",
-      "lang": "EN",
-      "lane": "turkiye",
-      "summary": "Weekly influenza-related hospital admissions jump 156%, while COVID-19 admissions rise 40%"
     },
     {
       "title": "Sağlık turizmi yönetmeliğinde değişiklik Resmi Gazete'de - Anadolu Ajansı",
@@ -193,15 +184,6 @@
       "summary": "New information about Ebola screening (‘Entry requirements’ and 'Health' pages)."
     },
     {
-      "title": "Russisches Abwehrsystem S-400 nicht mehr in der Türkei",
-      "source": "Tagesschau (ARD)",
-      "url": "https://www.tagesschau.de/ausland/europa/tuerkei-russisches-luftabwehrsystem-100.html",
-      "published": "Wed, 30 Dec 2026 12:08:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Jahrelang belastete der Streit über das russische Waffensystem S-400 die Beziehungen zwischen der Türkei und den USA - und stand dem Kauf moderner US-Kampfjets im Weg. Nun wurde das russische Abwehrsystem aus der Türkei gebracht."
-    },
-    {
       "title": "Thüringen: 900.000 Euro für Niederlassung von Heilberuflern",
       "source": "Deutsches Ärzteblatt (Medical Press)",
       "url": "https://www.aerzteblatt.de/news/thuringen-900000-euro-fur-niederlassung-von-heilberuflern-4dd29f30-a35e-4c9c-80a4-112729e420fa",
@@ -211,13 +193,13 @@
       "summary": "Erfurt – Für Investitionen in die Neugründung oder Übernahme von Arztpraxen, Zahnarztpraxen und Apotheken in ländlichen Regionen hat das Land Thüringen in diesem Jahr insgesamt rund 900.000 Euro Fördergeld an selbstständige Heilberufler aus"
     },
     {
-      "title": "Falsche Anwaltsbriefe zu Lotto und Gewinnspielen - Verbraucherzentrale",
+      "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3NSOTlaOGpJWjBySUxnOEp4aFhUb0VGWGxvZWFMRWFDOGd1TFItSWZ0WEZXLUFRWnBiQkVMbnpXYjViT0hOZEpRd0Joem55Sk1rNjYyQjBDZ2MyVXZmek5vY2JPa2VLTnNnd2lBdzY1eTJlSVBuRklXRFEycWNrOGwwZGZMWGJmZnl5bXN3Rm1zdEJ3SHJrUHFEaENpTTY2R2VQV3hkUG42LU95Y0hMYU9ZM0dLeG9XSHdxSWRHWGxqUE5C?oc=5",
-      "published": "Wed, 23 Dec 2026 08:00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
+      "published": "Sat, 30 Sep 2017 16:56:55",
       "lang": "DE",
       "lane": "international",
-      "summary": "Falsche Anwaltsbriefe zu Lotto und Gewinnspielen &nbsp;&nbsp; Verbraucherzentrale"
+      "summary": "Phishing-Radar: Aktuelle Warnungen &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
       "title": "Achtung beim Kauf: Verbraucherwarnungen zu Nahrungsergänzungsmitteln - Verbraucherzentrale",
@@ -247,6 +229,15 @@
       "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
+      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
+      "published": "Tue, 14 Oct 2025 07:00:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
       "title": "تركيا تخفف قيود صناديق الاستثمار وتشدد قواعد إفصاح ملكية الأسهم",
       "source": "Asharq Al-Awsat — Economy",
       "url": "https://aawsat.com/node/5358523",
@@ -256,22 +247,13 @@
       "summary": "أعلن مجلس أسواق المال التركي أنه خفف القيود المفروضة على حجم الاستثمارات التي يمكن لصناديق التحوط أن تضخها في الأسهم الفردية."
     },
     {
-      "title": "السعودية و5 دول تؤكد محورية استقرار السودان وتدعو لاحتواء التصعيد",
-      "source": "Asharq Al-Awsat — Gulf",
-      "url": "https://aawsat.com/node/5357477",
-      "published": "Sun, 27 Dec 2026 18:31:18",
+      "title": "بعد نقل \"إس-400\" إلى الخارج.. ماذا تنتظر تركيا من إدارة ترمب؟",
+      "source": "Al Jazeera Arabic",
+      "url": "https://www.aljazeera.net/news/2026/12/30/%d8%a8%d8%b9%d8%af-%d9%86%d9%82%d9%84-%d8%a5%d8%b3-400-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ae%d8%a7%d8%b1%d8%ac-%d9%85%d8%a7%d8%b0%d8%a7-%d8%aa%d9%86%d8%aa%d8%b8%d8%b1?traffic_source=rss",
+      "published": "Wed, 30 Dec 2026 18:25:47",
       "lang": "AR",
       "lane": "international",
-      "summary": "شددت السعودية ومصر والكويت وباكستان وقطر وتركيا، الأحد، على أن صون استقرار السودان يمثل ركناً أساسياً من ركائز أمن القرن الأفريقي."
-    },
-    {
-      "title": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxObER4VDVUd3ZZbzQ0eWhXMkxNSkVjZlF6YnpFYWZ6MklCNWlxNklMdEVmRlpkQmlfYnpJYjNlM1hrM3FlSzlHczByWVdaeUVHaEoyMUJ5LVpzM1M0NFdpaEJ3SmE1aE5aRDVJNU5uMkVGa3VRRzVIY3UzTFc1SmV4alRFcEpzWVVOc29KUlh5TU43V1pmRGZEUlZZZVJxallpWExfZHZpczZEc3hpNVNGeGw5ejlfT2lrdzdTUDBuN2hxUHFVSjhPLWpsMUJWS1VfQnhyekVvVDQtWEttdnNiMXZva2ttWmJwTFY1b2xEQzNzTFJlMUw0dWQtNV94UEJrUEZoWk95dWp0dUxoZkZZZXpPa2pIQUZCYXZJajNjQmpUX3hyUkpZV0dnZmpQWTNLQXpSSEs2Z0VrMUw5SHhvQUM1bEIySlpDODR3?oc=5",
-      "published": "Tue, 29 Dec 2026 16:00:32",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "3 بنوك هولندية تعلق خدمات إلكترونية لمواجهة تهديدات سيبرانية &nbsp;&nbsp; الجزيرة نت"
+      "summary": "تخلت تركيا عن منظومة الصواريخ الروسية إس-400 تمهيدا للعودة إلى برنامج المقاتلة الأمريكية إف-35، مما يفتح الباب لمكاسب متوقعة ترتبط برفع العقوبات ومشتريات الدفاع والتعاون المستقبلي مع واشنطن."
     },
     {
       "title": "الأسهم الأوروبية تسجل أطول سلسلة مكاسب في 19 شهرا - الجزيرة نت",
@@ -292,22 +274,31 @@
       "summary": "فوائد تخنق القدرة الشرائية.. كيف ستواجه الأسر العربية القروض في 2027؟ &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "الشمس في مواجهة الحصار.. هكذا تدعم الصين كوبا أمام الضغوط الأمريكية - الجزيرة نت",
+      "title": "العالم فقد 2.8 مليار برميل نفط.. أزمة هرمز تخلق أكبر صدمة إمدادات في التاريخ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQTHVLdm5iZW5DNlBwbU45ZHZKdlpUNVZwMzRJYWNJSG1kdUpTa1lYSVdrS190UWlSLTlCcUk3S3ViREVZVXV6bzhWMnVNQVhyZ2lqV19PQjNlMHlzVVlNbG5QbXN3R2YxREttTUt2Z1o3b19GTmxnYjdLRmx4TGxsRDlsdFZzRWNock1BZHd0M29oYWJ4bGpkRFp4S2Y5TmZJUWVndGJ2dWs0dm1GbDBabURpT1Z6X2k4M2RSZk9sbGRWV1lLeTY2bUxvQW5menZwQVQ3RFNYRFB0RFFsakszTGxsMVlkakZDa196bUMxakQtS0dKSVRWaE9OY3Bjejc3Sk1mQmt5aS00Vkh2OWpnMUtZZjNRTVB4SENkZFVpTWw3MVRFOFdzUlpCRXprenFmNFZMTFVONWFqMmlnN3ZQV2V3MHpFUjA2djNTTmhxUWtqQnFsNWk0dTF0amp1V2I0dno0?oc=5",
-      "published": "Tue, 29 Dec 2026 15:57:45",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWGdxV19tSjZKdUxTZ2M0bjI0U1ZhRjU4S25rS0IxamljYkQ5SlVFLTZHTWVySXBIYmhBdU9UOFVHRWhodjh2R3BOY3E0SXNoX0FLWmRSLWN0QlRUSUpzZmY5SF95MXUzQThSV2Q2eUZsckhQRWpFNmhoTQ?oc=5",
+      "published": "Tue, 29 Dec 2026 21:56:15",
       "lang": "AR",
       "lane": "international",
-      "summary": "الشمس في مواجهة الحصار.. هكذا تدعم الصين كوبا أمام الضغوط الأمريكية &nbsp;&nbsp; الجزيرة نت"
+      "summary": "العالم فقد 2.8 مليار برميل نفط.. أزمة هرمز تخلق أكبر صدمة إمدادات في التاريخ &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу - РБК",
+      "title": "- الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOcHpySWFsbk92LW9EV2d5ZU96eWtLQzJUT0RXa2lVWjEyS21BMEQ1Ui1Bb3pVQWhXVGNsQU4xY3FLNGt3eW5lV29UclF5dFdKZjdPZFZOSVpBalR1eElOMVdnY3JmUTU5WlZWLXBkaWVIRzhKMkJzTUJiLTV2VVVWYUdrLUtTdnBtc01XUkFnZmtzT0k0eGZ0SVpoMU91QXNjVnpzTlFZbHI4aVV2MGdOS0JySFJBX0FseFpRYXFNZkhjSWJtcjBQalI4Z3lZQUZMak1zRkd6U1hiZXZiUWw3QWJDUXBGUW1UeEJJVzlDSmNtR25fbVFEZXNzZEZtOEhaQWphRkdtRm1PcWpIT1U4R3N1ajRYc1p0NEVjdlRSOXVxS0pWYXNVSU14V1NTd2c5S1QzQnVWbkFmYlE4VFdyc3dlMXVHOW1QZEtSNjhmc3FFREkzY3RmTmVB?oc=5",
+      "published": "Tue, 29 Dec 2026 19:53:12",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "&nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "Почему открыть счет в Турции — не значит получить банковское обслуживание - РБК Компании",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lcTJhOEJ6ZUQxQWJQQmdHS05qVkVqRjhWQnZfWTN6cnQ0bWd0SE1QZlNLY2RKZkhXN05YZWNfSy14MzVBaER3bm1mRXRNMml2a2RhNDdWRjBLZTZ5UTB6bC14ZThId3Q4UUEwRmROaG9wdFNneXRF0gF3QVVfeXFMTWVxMmE4QnplRDFBYlBCZ0dLTmpWRWpGOFZCdl9ZM3pydDRtZ3RITVBmU0tjZEpmSFc3TlhlY19LLXgzNUFoRHdubWZFdE0yaXZrZGE0N1ZGMEtlNnlRMHpsLXhlOEh3dDhRQTBGZE5ob3B0U2d5dEU?oc=5",
-      "published": "Sun, 28 Dec 2025 08:00:00",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHJCS0NTWnM3dGxtbzhQTENsR0UySWVVSThxa19WeEpFeDZnVjlrNkFQV25VOGlrZVRpWUE1Ni1ET0dtV1JhRkxxdHZBa3JnM3FrcTBOMHNNVHM4UjA0cG1oN2w5UGxWTUFFdEp2ZTZwQm1RZFZWRWNPdUdBTkVDQnRaWDhoVFVyUC1Xd1JLQmZtVFpTR2dDVW1kNnNKbVFHR0JaRXFaZFhIZ0JpYnd0V1Z2XzFkM2lmTWRXcQ?oc=5",
+      "published": "Wed, 30 Dec 2026 15:57:05",
       "lang": "RU",
       "lane": "international",
-      "summary": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу &nbsp;&nbsp; РБК"
+      "summary": "Почему открыть счет в Турции — не значит получить банковское обслуживание &nbsp;&nbsp; РБК Компании"
     },
     {
       "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
@@ -319,13 +310,13 @@
       "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Индонезия опровергла сообщения о поставках российских С-400 из Турции - РБК",
+      "title": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lNWRNLXppUVBaSDhHWGR3WEVMX3lNS2djVnBFbS1RbEpUSE8wdncxRUZXRnY4MEVwNWxYOExtWElvdzhNTWk1LVdHYVpXYXdRV3hrN0htcGpXQkFlWVdjbHB6SlRpaHp5MzVaYzRCQzk?oc=5",
-      "published": "Sat, 26 Dec 2026 07:23:55",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lcTJhOEJ6ZUQxQWJQQmdHS05qVkVqRjhWQnZfWTN6cnQ0bWd0SE1QZlNLY2RKZkhXN05YZWNfSy14MzVBaER3bm1mRXRNMml2a2RhNDdWRjBLZTZ5UTB6bC14ZThId3Q4UUEwRmROaG9wdFNneXRF0gF3QVVfeXFMTWVxMmE4QnplRDFBYlBCZ0dLTmpWRWpGOFZCdl9ZM3pydDRtZ3RITVBmU0tjZEpmSFc3TlhlY19LLXgzNUFoRHdubWZFdE0yaXZrZGE0N1ZGMEtlNnlRMHpsLXhlOEh3dDhRQTBGZE5ob3B0U2d5dEU?oc=5",
+      "published": "Sun, 28 Dec 2025 08:00:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "Индонезия опровергла сообщения о поставках российских С-400 из Турции &nbsp;&nbsp; РБК"
+      "summary": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу &nbsp;&nbsp; РБК"
     },
     {
       "title": "Турция объявила о вывозе российских С-400 - РБК",
@@ -337,6 +328,15 @@
       "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
     },
     {
+      "title": "Индонезия опровергла сообщения о поставках российских С-400 из Турции - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lNWRNLXppUVBaSDhHWGR3WEVMX3lNS2djVnBFbS1RbEpUSE8wdncxRUZXRnY4MEVwNWxYOExtWElvdzhNTWk1LVdHYVpXYXdRV3hrN0htcGpXQkFlWVdjbHB6SlRpaHp5MzVaYzRCQzk?oc=5",
+      "published": "Sat, 26 Dec 2026 07:23:55",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Индонезия опровергла сообщения о поставках российских С-400 из Турции &nbsp;&nbsp; РБК"
+    },
+    {
       "title": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному - РБК Компании",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkQ0R0pSTVFNZTRhdm45VE5OS2FybzQ5cHhaSzBNUVQ4bWp2WXdaaHd5WjEtQ3FnamhoNENMTUxZUnVITTU5U1YxTGQ3S0ZuZ2lObGRJN05YN3h4eXhpWWJrSE95MUlxOUp6QVFrNmJaVDF4UWhwdlpmU094aXVjbk9qR3RvRjVOX1FxbnZpeG5nWGQ1czMwTWJjbTRYRFBuaTBKd1hhR3RWdFRuYmstMzFPRzTSAXtBVV95cUxQbnlTcUpIRGRaNC1RRXd1WkR0ZEZWOU9RcDZPTUFFMG94VzZYa213WVdadlRRVkJsMWVQblZFSDlyVnNEU1ozQTZRV0ZEUGpOenNaZG5JMDV6cEVpZDVVNWRyRmJBc2RYVEZCQk1oNzUybFZOcFJrTVc4Mjg?oc=5",
@@ -346,15 +346,6 @@
       "summary": "Недвижимость Турции: почему цены в лирах и долларах растут по-разному &nbsp;&nbsp; РБК Компании"
     },
     {
-      "title": "Турецкий ученый допустил землетрясение магнитудой 7,5 в провинции Ван - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42bXV3QlUwNFN6RjIzdTc3OHFUd0J3M0hmQkpvMXU0OC1BUE5ZQkxVbm5EeHByOHFpd0FQT3p1eXk2MVA2cTJPckhjUDZTMzhDRHBJTWdLWTQ2TTBsU0ZOVVp0R2c3d9IBcEFVX3lxTE9tOEhfTnpCMk1vU2JfeEJOWnJzNlFHTzZGYkRyekpFXzdIN3p1WTlMWXFvYUd3VG5reS1DN0RwWUZUSzU5TjVQQndvRkYzc3BpeWptczFROWd2aUQxU1V1eWsteHBVYVl4d3U4WnJ6NUc?oc=5",
-      "published": "Sun, 27 Dec 2026 18:29:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Турецкий ученый допустил землетрясение магнитудой 7,5 в провинции Ван &nbsp;&nbsp; РБК"
-    },
-    {
       "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
       "source": "Mehr News English Economy",
       "url": "https://en.mehrnews.com/news/250428/Iran-s-non-oil-exports-to-Turkey-up-22-in-8-months-TPOI",
@@ -362,6 +353,15 @@
       "lang": "FA",
       "lane": "international",
       "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
+    },
+    {
+      "title": "سرنگونی پهپاد ترکیه‌ای در آسمان صعده",
+      "source": "Tabnak All News (~194 posts/day)",
+      "url": "https://tabnak.ir/fa/news/4211626/%D8%B3%D8%B1%D9%86%DA%AF%D9%88%D9%86%DB%8C-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%B5%D8%B9%D8%AF%D9%87",
+      "published": "Wed, 30 Dec 2026 16:58:58",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "یک پهپاد ترکیه‌ای متعلق به عربستان در آسمان صعده سرنگون شد."
     }
   ]
 }
