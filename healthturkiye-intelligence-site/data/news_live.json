@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:38:18Z",
+  "generatedAt": "2026-12-31T18:32:43Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -130,6 +130,24 @@
       "summary": "Sağlık turizmi yönetmeliğinde hangi düzenlemeler yapıldı? &nbsp;&nbsp; Odakgazetesi"
     },
     {
+      "title": "Palestine",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine",
+      "published": "2026-12-31T16:28:53+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Update on political protests across Israel ('Warnings and insurance' page)."
+    },
+    {
+      "title": "Israel",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/israel",
+      "published": "2026-12-31T16:27:46+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Update on political protests across Israel ('Warnings and insurance' page)."
+    },
+    {
       "title": "Peru",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/peru",
@@ -166,33 +184,6 @@
       "summary": "Updated information about visiting Mongolia without a visa for tourism purposes (see ‘Visa requirements’ on the ‘Entry requirements’ page)."
     },
     {
-      "title": "Japan",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/japan",
-      "published": "2026-12-29T11:03:48+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Removal of information about Earthquake in Hokkaido and northeastern Japan ('Warnings and insurance' page)."
-    },
-    {
-      "title": "Lebanon",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
-      "published": "2026-12-27T11:23:44+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Update on demonstrations and access to Beirut airport ('Warnings and insurance' page)."
-    },
-    {
-      "title": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-      "source": "Tagesschau (ARD)",
-      "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
-      "published": "Thu, 31 Dec 2026 13:43:11",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren."
-    },
-    {
       "title": "Thüringen: 900.000 Euro für Niederlassung von Heilberuflern",
       "source": "Deutsches Ärzteblatt (Medical Press)",
       "url": "https://www.aerzteblatt.de/news/thuringen-900000-euro-fur-niederlassung-von-heilberuflern-4dd29f30-a35e-4c9c-80a4-112729e420fa",
@@ -200,15 +191,6 @@
       "lang": "DE",
       "lane": "international",
       "summary": "Erfurt – Für Investitionen in die Neugründung oder Übernahme von Arztpraxen, Zahnarztpraxen und Apotheken in ländlichen Regionen hat das Land Thüringen in diesem Jahr insgesamt rund 900.000 Euro Fördergeld an selbstständige Heilberufler aus"
-    },
-    {
-      "title": "Busunfall in der Türkei: Mindestens 23 Tote bei Unfall mit Reisebus in der Türkei",
-      "source": "Zeit Online",
-      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/busunfall-tuerkei-reisebus-tortum-erzurum-gxe",
-      "published": "Thu, 31 Dec 2026 12:10:42",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "In der Türkei ist ein Reisebus auf vereister Straße von der Fahrbahn abgekommen und eine Böschung hinuntergestürzt. Mindestens 23 Menschen wurden getötet und 25 verletzt."
     },
     {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
@@ -238,31 +220,31 @@
       "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "صادرات تركيا ترتفع بـ9.1% إلى 24.57 مليار دولار في نوفمبر",
-      "source": "Al Jazeera Arabic",
-      "url": "https://www.aljazeera.net/ebusiness/2026/12/31/%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa-%d8%aa%d8%b1%d9%83%d9%8a%d8%a7-%d8%aa%d8%b1%d8%aa%d9%81%d8%b9-9-1-%d8%a5%d9%84%d9%89-24-57-%d9%85%d9%84%d9%8a%d8%a7%d8%b1-%d8%af%d9%88%d9%84%d8%a7%d8%b1?traffic_source=rss",
-      "published": "Thu, 31 Dec 2026 15:13:06",
-      "lang": "AR",
+      "title": "Komplikationen bei Behandlungen im Ausland - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtiQ2tSbEp6Q09SRHRhY0RwX0U5VkhMVVFydFZkck1MY3hyUHhxT1Jxb0R6cE9VVDFxR2lELWdEMndjRkgwbEdMMGdaeGl4VmVwUEtWbllUdnRYWHRXMm01c0dOcmtpTnQ3d3Y5SzFTc1RReUl2VWswczdnTVdwZkRHREIweHRDUHdxcllyZW1QRTg2UTVWa21BU1MtUnZpMDZKcTRaSWRnc0tVZEZ4RTZIUzFKS0lLbU5JQVo0QXZuSXVLSjhGNmpyODI?oc=5",
+      "published": "Tue, 09 Jun 2026 12:41:20",
+      "lang": "DE",
       "lane": "international",
-      "summary": "ارتفع عجز التجارة الخارجية لتركيا بـ30.1% إلى 10.42 مليارات دولار في نوفمبر/تشرين الثاني، مع نمو الواردات بوتيرة تفوق الصادرات، وسط ضغوط ناجمة عن واردات الطاقة والذهب."
+      "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "واشنطن تشترط التحقق من خروج \"إس-400\" وأنقرة تطالب بالعودة إلى برنامج \"إف-35\"",
-      "source": "Al Jazeera Arabic",
-      "url": "https://www.aljazeera.net/news/2026/12/31/%d9%88%d8%a7%d8%b4%d9%86%d8%b7%d9%86-%d8%aa%d8%b4%d8%aa%d8%b1%d8%b7-%d8%a7%d9%84%d8%aa%d8%ad%d9%82%d9%82-%d9%85%d9%86-%d8%ae%d8%b1%d9%88%d8%ac-%d8%a5%d8%b3-400-%d9%82%d8%a8%d9%84?traffic_source=rss",
-      "published": "Thu, 31 Dec 2026 14:56:03",
-      "lang": "AR",
+      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
+      "published": "Tue, 14 Oct 2025 07:00:00",
+      "lang": "DE",
       "lane": "international",
-      "summary": "اشترطت الولايات المتحدة، الخميس، التحقق من خروج منظومات &quot;إس-400&quot; الروسية من تركيا قبل تخفيف العقوبات المفروضة عليها، في حين دعت أنقرة إلى رفعها في أسرع وقت."
+      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "من عملاء إلى منافسين.. تحديات جديدة تهدد هيمنة إنفيديا - الجزيرة نت",
+      "title": "من الغذاء إلى الصناعة.. 10 منتجات تتحكم فيها اختناقات سلاسل التبريد - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxONmdVcWdJcm5MZ1RpRTg3NHNXNVlzZzItN1NZczc0SW0xZHdXTlBVQ1UxQWRRN3RwbFB2ekg5SzRkR1JoUDJKQUdqTU42WjJZdUhkUTdzcUxsbXpnT1JaRFFDdDhuQkxpX29mcXZDek15OHRIZ1ZGbU9FSHVIdUdqV0wwZjQ3TERlS2lYMHUzMUx3QVV6VkpHT3JJRzFMdU9DckRVSzJGb3haQmxxZjZybGZydnQxaTdyX0FtUE9BRmxqX29URkgzV1VJcXBVSjgxM0xNaXlPeHZKdERMSHN1M29jcGpZZ1FNSXJyTE9KaTNEb1BGSmVVMjFLTVhFeGxmbkFXakJMc2lwa2hUWVdtSUFEaGdmUjlTX2tWNnQtU2JPWWFDQXJxd1B3NzMzVzB4QlJOX0NLblp4Q1ZSd2Y1ckJMNmZoN2xieXN0aEpaLURkbUtiT0NZUmtkR2JYcTRpZFV3?oc=5",
-      "published": "Wed, 30 Dec 2026 18:30:06",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOZXFOWDg0WHZtRzhfRFhqN08tMlo3aGNLaWJxX0U1elpRUlU5aTUtaEVtclp0b2d4UUF2eGQ5TzBjRlgybEcyNzNCMGRrdHFDdG0zcHZxVklZM1lITFBkdzFGZjE2Z25BWGpKM2hvVXBqQk1hUGtNQ2xWaGFxQS1BLUtIS1N6eFpBbFk1YnhWRXQtM1NtdnRCOFBrbTg5NTZVdEZQdEExTTRDeGRTTDkyQzJxY2dsLWtIUjUtbHlhMnpaVDRYaXVGSXQxUGtlMTZqZ3doTDJZQ0NXczhBS2xoQTVVT1dlY3JjcnZEeEFYOURmU1BGcDdaUnhRNUdCR2lCR3ROblJ5QmtjQmJzbHZKazNyTEpNX1FYZUE2Vmp4bG01ak1NbW1nQ3g2eFV4cGtISVdGU05paVc4T0RpRE9PcEhaZEtaRHNyS2Rjd1VR?oc=5",
+      "published": "Thu, 31 Dec 2026 11:44:30",
       "lang": "AR",
       "lane": "international",
-      "summary": "من عملاء إلى منافسين.. تحديات جديدة تهدد هيمنة إنفيديا &nbsp;&nbsp; الجزيرة نت"
+      "summary": "من الغذاء إلى الصناعة.. 10 منتجات تتحكم فيها اختناقات سلاسل التبريد &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "محضر الفدرالي يكشف توجها لرفع الفائدة في 2027 - الجزيرة نت",
@@ -274,22 +256,40 @@
       "summary": "محضر الفدرالي يكشف توجها لرفع الفائدة في 2027 &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "اقتصاد اليمن 2026 .. عام رابع من الانكماش وتقلص المساعدات يفاقم أزمة المعيشة - الجزيرة نت",
+      "title": "الدولار يتجه إلى أكبر مكاسب سنوية في أكثر من عقد والذهب لأسوأ أداء منذ 2013 - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQN25GNmRza0MxRnNfQzBYa0dZYjBDT1RQVGtLRkRTS2s3QzBBeHhzZ3MxWHctNXhTWmRyMGlaRDk0a3FDeHpLbWs0ZWVrUzVrRlhkdmNLMUx5ZWY5REtiWnVXY3pNVnRrS0J6MURub0NCOVhzalRYWlZfckF3TUVULXVHOTlLR1ZvbF92MnlOT19pb2Y3WmtCNEFjZlNOVHdQOWlwSWpxQ1dIQTBNS01GM0FrVVhwMmV3VEsxZFBOd3V1cWNTcGlhUmVCV3FLcXNVSnRTQk82QlAyMkloa3dzVXJDZGpacWdsa29NdXBETHo5VUwySTd4Z21yM0hXWnhqczktRlkyYTZkbjFJb1gyS0VvQ0RJME8wWXE2MU1uZTdVZGdVSkNfVzNSNVpnMnI1RURhSGx1VkEzUzhWSDdFcGdyYlcxQ1hk?oc=5",
-      "published": "Wed, 30 Dec 2026 18:08:17",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQQlVkbzVVcHBDUmYzNXJmUmhVbk1zVk9nQ2VVNGZvZXJ5aWF6VkRLZVY3TmVwaHRZa3NvSDdmZjFPV05XbzVCOHU2YVR0QXo5bXVmMktvSXdCelgxSDVpTTdzc2MycTd1WDVFdWtIZzRuTk5UWWVwOUtMQTVac3NOcFB5aUgwQ3pDdlZieDlFTFh6QmxWaW0zVXV6Y0RvNEdyWE94WE5KQllZVWxtSm1sNWFOY2tHd1VuTWQydWR3Ry1wNmRaTndZQ3ZhUWxDcXJlQ0dZMjdXTl81YWRlNGtLaGJnbUdkUjl5VzFpUGVTZlhpcDN6SlRlTTByOEdRcXFNaXd1NXdiemd0bTBVUVhxakdxZFdFcTUwQ3ZQejdfTTR2WjQya01HZGNlZ2NSN1RCazhhV2x4Q1lUTS03QXNrNkptLThGRVd6WDNaVkE4c01PaWM?oc=5",
+      "published": "Thu, 31 Dec 2026 10:11:05",
       "lang": "AR",
       "lane": "international",
-      "summary": "اقتصاد اليمن 2026 .. عام رابع من الانكماش وتقلص المساعدات يفاقم أزمة المعيشة &nbsp;&nbsp; الجزيرة نت"
+      "summary": "الدولار يتجه إلى أكبر مكاسب سنوية في أكثر من عقد والذهب لأسوأ أداء منذ 2013 &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "اقتصاد دولي - الجزيرة نت",
+      "title": "بورصة مسقط تتصدر مكاسب أسواق الخليج في 2026 - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PTEJZV0F2MUNwSVV3Y09GU28wNnFMVTN5ZldnWUxRVjA3OUNyNV9ZQTZRV3EzdlRKQ1NlVlYtd0RDNE9wcDZpR0F3d05RYkpxZXl0Q2pEQW0zdE1QT2Jr?oc=5",
-      "published": "Wed, 30 Dec 2026 18:06:47",
+      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxORHRTN2xsSm40cll6cWNkRnNtSUNUMEdZS0ZmdW9Bajltd3FNWkNfcTYtLWlKY05kT0V2TGRsLTVVT2UwQzZlemNIblZyMTFHV1BUTlZtYVN5ajFEcFlHc1poeE1QV1RnMExWMUlZWXhDejY0aFAweGExZndmZzFqeklZZmRqZEtQamVhYkl6Y01EV1ZMdk55blJ5cnYxNE12OWoxVWxENW5rd3NUdUE3QVJSOWRLdzdaaTFwVEU3ZlM2Q0p5ams5dEotTnRwZ2hSMzlJLWtEbVFqdmI3TzNsRW1qNkRTTWlSNzhSSVZJY085R2Q2a2ZmLTR2T0pjRkMtMFNUOXEzV2xUUEk2YTlIejlkYVV5S1pUYkx0NnVRSW5HalFSWnlkSVZ1aW9OX3ItUU9udzYtRmJwUmNIQWNRX01Mc1QtdERKRGptcG1rQkVxaThoUmdZNE95eVpaRHdPRmxZ?oc=5",
+      "published": "Thu, 31 Dec 2026 16:09:44",
       "lang": "AR",
       "lane": "international",
-      "summary": "اقتصاد دولي &nbsp;&nbsp; الجزيرة نت"
+      "summary": "بورصة مسقط تتصدر مكاسب أسواق الخليج في 2026 &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "بلا مأوى وبنصف راتب.. موظفو غزة يسددون أقساط \"الأنقاض\"! - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOWDRRbk1OcndsdEJvcVU4ZFJyb0xxcUdPdzhqeGFRakpEcXRYN0ZZd25BUUp4dFBBUzI1TlJYVXo5SlFXbW90Y2xFNGh4Ymd4V181U2Q5a0Z2Z28zc3BSTlRlTTZYUV9hZ3JjR1ZlMkEyWGdtRTlkcDYxVmoydE12bndCVWZEcERERm9CdC1TWDRxWl84a0QtR0JkaENsVXg1N1FFcTFzLVZUUXNTWFE2VkMzeHZDVko5c3J4MEEzQmNjTWdOSHYzd1Zvc2lLTmg3MUlPX0JUcURHUjR3SnVYMmVucHdvYXNBVy03UDF5X0RScTVEOVg5Sk93MDY2Yl9na2VmMDhRd2NpVVctSDBReHgyX0hjYnpVbWFhcm0zUnFMc0wxeEo2Z2ZKU0NsbUozSDd5bUxCUUtmLWtkRW1uVTdEbHM3NjZyd3NLSDF3c21FTHc?oc=5",
+      "published": "Wed, 30 Dec 2026 20:11:20",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "بلا مأوى وبنصف راتب.. موظفو غزة يسددون أقساط \"الأنقاض\"! &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "أسهم آسيا تختتم 2026 بأداء متباين وسط مخاوف من رفع الفائدة الأمريكية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOOHN2bldOZXpxUlIzMllPal9uWFhnZ1MtcGtoMlNfZ0ZkdEIzekcwMW1BdDROWHhxX0VUanAxbTdRdUJaaVNFZzZnUXZZcjFDdUkxREJsZmdKRS1yMm1peGRTb2JPWXNRci1WZkFFQkdmYU9WVXNJX09JY1NSelVhREVJR0ZvSEZ6NmwzZkVwOG1Yb0EyWm5NSEJjQmQwZlBnSFYzWjRZWExXcHhGU09CU0hxd2pYdGpGdjlienNvZ3hjSm51MG50clpELW5tV0pRUl9NOGNmcnNKbkZSTGZCSEs4NVFDRGtmd0Y4RDJBQy11Nlk2Z0hUQnJ6OUZLSFFvRE9BQkhtZnZzaEZ6S05NUUJreWU5VS1vbzZFWnpmdFNJQnBLdWptOGxQRTVuWlNHUEJkNkpwNVl0SzF0MjNlTw?oc=5",
+      "published": "Thu, 31 Dec 2026 08:46:21",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "أسهم آسيا تختتم 2026 بأداء متباين وسط مخاوف من رفع الفائدة الأمريكية &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "В Турции арестовали россиянина за сбор данных у оборонных заводов и посольств",
@@ -310,6 +310,15 @@
       "summary": "Почему открыть счет в Турции — не значит получить банковское обслуживание &nbsp;&nbsp; РБК Компании"
     },
     {
+      "title": "20 лет без налога на зарубежный доход: кому это правда выгодно - РБК Компании",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnIwdE1wREdxMUhLYllndngybkFTVmlDdWZJUjl5Z1AtWDZDRXFseEpxZzVEYWhqa3dJZG9hdlExb3ZxOWd1YXF2a3paTTQ5R0lJYWRGdndMeDVJdEozX1NmX0lWMWc1ZGtuUTFpclNHZzBhcHdDVXgxSmk2TE4xVXNlbGpYQ0tieGxsdXVqSWtZbTEzTnZSeTZEd1BfZkxjaGt3anVEN0V2d9IBe0FVX3lxTFAtWnBGQWZBWW84TnNfLXJmUUhKMEJJTXZFVW5nM1FBSEFGOGdiLXNnaThhbjVrc2VYMEdmYmNnR2VmRWVxTi05VS1yOGJkNml5N1dzX09GcUZBMzhnRGFaMk5vTDdaaGJPeFRhdTNSSFdYaTIyMzRnekNxMA?oc=5",
+      "published": "Mon, 28 Dec 2026 10:13:50",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "20 лет без налога на зарубежный доход: кому это правда выгодно &nbsp;&nbsp; РБК Компании"
+    },
+    {
       "title": "В Турции туристический автобус упал в ущелье, погибли 23 человека - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QVHk1bmdvOEFiVUdNU05PaE9zMXItNktOVXBjd2ZPQV9tUDZ1WFlEVmJJbWs2c1pEMzhPMC16TnQtMHZoRFlwODZVazdlX3dJczNfU1pmSGd5V2tEZ3kxWndLcXdWQdIBcEFVX3lxTE40a0RkcTNHaF9jeEw4aFRNU3I0dXkxYklNOHU1YzJuU2hYcU5WLXhaaHY5VGVJcEdKR3hzTUd6X2QwZUVaTkl5dEZtZV9zMlN0cmgzd2xINzdLQW4tYW9tQUYyaTZueUsyZ0M3NVVzTGo?oc=5",
@@ -317,15 +326,6 @@
       "lang": "RU",
       "lane": "international",
       "summary": "В Турции туристический автобус упал в ущелье, погибли 23 человека &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "Место крушения автобуса с участниками новогоднего тура в Турции. Видео - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuNEtySXdQRkVpRlIwQ1VTSEx0UkhLNlNUa3k2UjF3S291RWRITy10bXR3QjJGOEEyQkRVRjlzMi1CaDktQWdnTk4tazVZc2pMNFJQejByT0x5bXZhNGIwWGI1RTVaUQ?oc=5",
-      "published": "Wed, 30 Dec 2026 23:43:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Место крушения автобуса с участниками новогоднего тура в Турции. Видео &nbsp;&nbsp; РБК"
     },
     {
       "title": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу - РБК",
@@ -337,13 +337,13 @@
       "summary": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Турция объявила о вывозе российских С-400 - РБК",
+      "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSjRKT2dKeXVCU3VBYm1WUmx5NGZYcE1qVWFwOUNSOGJpYloxbTNveFhkVHVPU1BDT3YxREFRUTdEVkVIekhmRHRmSGF6ZzJWYUxVR2JyV0JkNTN2bmpFR0V1d0ViM0MxQ2dnY2tmNDDSAXtBVV95cUxNdjgwd0JTYzB6X3JDN2JuZUhrUTRHRVJNUTV5cTR4Qko1SmdTUmRyNUtXbHRQa0tzd0FRWXdzWXBNRC1RS3pPaGYtbE1jNWVlWWpOQ2dOOVI4Rkx0cGZZM3FhUGFKdlhlMUNZOFk3TGNlLXBlaEVyZUxDRGc?oc=5",
-      "published": "Tue, 29 Dec 2026 21:10:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cU0zX3pYWkhTYnQxYmJfemlLaXBQbTZVdnFVT2hwNGhSMW45RmpScXVlQUVPbWpBNFJLNW1vV2ZsTHNvSExaTE9qTWV5cENMZGlqbTVaTEp6NzVaMVFQUF9ycjU2QdIBcEFVX3lxTFBTbVZ2QVVKRXNQcTdHaGhkRWpOV1o3Yk1yN3FvVHpEVTRhVHlpQmpjNmozY1FnU2ItZW9vbGxiYWRsRWJfVTZiM0tGS19oRVRxOHR4bThIUGRSYWtaWEV2LTNWTTd5d0RyUFNSSnpFQkk?oc=5",
+      "published": "Mon, 28 Dec 2026 06:20:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
+      "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
     },
     {
       "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
@@ -355,13 +355,13 @@
       "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
     },
     {
-      "title": "فرودگاه ترکیه به روی ایرانیان بسته خواهد شد!",
+      "title": "سفر قریب‌الوقوع وزرای خارجه ۵ کشور به تهران!",
       "source": "Tabnak All News (~194 posts/day)",
-      "url": "https://tabnak.ir/fa/news/4211777/%D9%81%D8%B1%D9%88%D8%AF%DA%AF%D8%A7%D9%87-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%D8%A8%D9%87-%D8%B1%D9%88%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C%D8%A7%D9%86-%D8%A8%D8%B3%D8%AA%D9%87-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF",
-      "published": "Thu, 31 Dec 2026 15:19:08",
+      "url": "https://tabnak.ir/fa/news/4211800/%D8%B3%D9%81%D8%B1-%D9%82%D8%B1%DB%8C%D8%A8%D8%A7%D9%84%D9%88%D9%82%D9%88%D8%B9-%D9%88%D8%B2%D8%B1%D8%A7%DB%8C-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%DB%B5-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+      "published": "Thu, 31 Dec 2026 18:00:17",
       "lang": "FA",
       "lane": "international",
-      "summary": "خبرنگار بی‌بی‌سی در توییتی مدعی شد فرودگاه ترکیه به روی ایرانیان بسته خواهد شد."
+      "summary": "یک منبع در وزارت امور خارجه ایران در گفت‌وگو با روزنامه «الجریده» از سفر قریب‌الوقوع وزرای خارجه قطر، ترکیه، پاکستان، عربستان سعودی و مصر به تهران در روز یکشنبه آینده خبر داد. هدف از این سفر، بررسی آغاز یک میانجی‌گری منطقه‌ای برای توقف جنگ "
     }
   ]
 }
