@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:48:43Z",
+  "generatedAt": "2026-12-31T09:42:05Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -184,6 +184,15 @@
       "summary": "New information about Ebola screening (‘Entry requirements’ and 'Health' pages)."
     },
     {
+      "title": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
+      "source": "Tagesschau (ARD)",
+      "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+      "published": "Thu, 31 Dec 2026 09:09:28",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren."
+    },
+    {
       "title": "Thüringen: 900.000 Euro für Niederlassung von Heilberuflern",
       "source": "Deutsches Ärzteblatt (Medical Press)",
       "url": "https://www.aerzteblatt.de/news/thuringen-900000-euro-fur-niederlassung-von-heilberuflern-4dd29f30-a35e-4c9c-80a4-112729e420fa",
@@ -191,6 +200,15 @@
       "lang": "DE",
       "lane": "international",
       "summary": "Erfurt – Für Investitionen in die Neugründung oder Übernahme von Arztpraxen, Zahnarztpraxen und Apotheken in ländlichen Regionen hat das Land Thüringen in diesem Jahr insgesamt rund 900.000 Euro Fördergeld an selbstständige Heilberufler aus"
+    },
+    {
+      "title": "Busunfall in der Türkei: Mindestens 23 Tote bei Unfall mit Reisebus in der Türkei",
+      "source": "Zeit Online",
+      "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/busunfall-tuerkei-reisebus-tortum-erzurum-gxe",
+      "published": "Thu, 31 Dec 2026 07:44:28",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "In der Türkei ist ein Reisebus auf vereister Straße von der Fahrbahn abgekommen und eine Böschung hinuntergestürzt. Mindestens 23 Menschen wurden getötet und 25 verletzt."
     },
     {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
@@ -220,24 +238,6 @@
       "summary": "Gewürze als Urlaubs-Mitbringsel: Risiken durch Keime und Pestizide &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Komplikationen bei Behandlungen im Ausland - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSmtiQ2tSbEp6Q09SRHRhY0RwX0U5VkhMVVFydFZkck1MY3hyUHhxT1Jxb0R6cE9VVDFxR2lELWdEMndjRkgwbEdMMGdaeGl4VmVwUEtWbllUdnRYWHRXMm01c0dOcmtpTnQ3d3Y5SzFTc1RReUl2VWswczdnTVdwZkRHREIweHRDUHdxcllyZW1QRTg2UTVWa21BU1MtUnZpMDZKcTRaSWRnc0tVZEZ4RTZIUzFKS0lLbU5JQVo0QXZuSXVLSjhGNmpyODI?oc=5",
-      "published": "Tue, 09 Jun 2026 12:41:20",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
-      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
-      "published": "Tue, 14 Oct 2025 07:00:00",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
       "title": "تركيا تخفف قيود صناديق الاستثمار وتشدد قواعد إفصاح ملكية الأسهم",
       "source": "Asharq Al-Awsat — Economy",
       "url": "https://aawsat.com/node/5358523",
@@ -245,6 +245,24 @@
       "lang": "AR",
       "lane": "international",
       "summary": "أعلن مجلس أسواق المال التركي أنه خفف القيود المفروضة على حجم الاستثمارات التي يمكن لصناديق التحوط أن تضخها في الأسهم الفردية."
+    },
+    {
+      "title": "محمد صلاح نجم الدمى في تركيا.. مشروع نسائي يحقق رواجا",
+      "source": "Al Jazeera Arabic",
+      "url": "https://www.aljazeera.net/sport/2026/12/31/%d9%83%d9%8a%d9%81-%d8%aa%d8%ad%d9%88%d9%84%d8%aa-%d8%b4%d8%b9%d8%a8%d9%8a%d8%a9-%d9%85%d8%ad%d9%85%d8%af-%d8%b5%d9%84%d8%a7%d8%ad-%d8%a5%d9%84%d9%89-%d9%85%d8%b5%d8%af%d8%b1-%d8%b1%d8%b2%d9%82?traffic_source=rss",
+      "published": "Thu, 31 Dec 2026 09:11:16",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "امتدت شعبية محمد صلاح في تركيا إلى خارج الملاعب، لتفتح أمام مجموعة من النساء بابا جديدا للكسب، عبر مشروع بسيط يستقطب اهتمام جماهير كرة القدم."
+    },
+    {
+      "title": "عشرات القتلى والجرحى إثر سقوط حافلة سياحية من منحدر في تركيا",
+      "source": "Al Jazeera Arabic",
+      "url": "https://www.aljazeera.net/news/2026/12/31/%d9%85%d9%82%d8%aa%d9%84-23-%d8%b4%d8%ae%d8%b5%d8%a7-%d9%88%d8%a5%d8%b5%d8%a7%d8%a8%d8%a9-25-%d8%a5%d8%ab%d8%b1-%d8%b3%d9%82%d9%88%d8%b7-%d8%ad%d8%a7%d9%81%d9%84%d8%a9?traffic_source=rss",
+      "published": "Thu, 31 Dec 2026 07:16:16",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "حافلة سياحية كانت تقل 48 شخصا انقلبت على طريق سريع في شرق تركيا وسقطت من ارتفاع 50 مترا، ما أسفر عن مقتل ما لا يقل عن 23 شخصا وإصابة 25 آخرين."
     },
     {
       "title": "إجراءات مصرية جديدة لتسهيل وصول المواطنين في الخارج إلى حساباتهم المصرفية - الجزيرة نت",
@@ -256,6 +274,15 @@
       "summary": "إجراءات مصرية جديدة لتسهيل وصول المواطنين في الخارج إلى حساباتهم المصرفية &nbsp;&nbsp; الجزيرة نت"
     },
     {
+      "title": "هل تستطيع إيران الاستغناء عن النفط في ميزانيتها في 2027؟ - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNc1NFRGpwemNTMGtLSUxHQ0tlaXg5cHN3aEtUSmJmVDUxWjVGeElZQ0dIaXhBbTE5ODVUSThkR0hfZEZSdFExR1EtaUNJcHBtUjNzcDJ3cUx5SUxKY1hrelRyZzVhZ3VMYVUzWVh4Q3RGYUM0VnVXc3dxREtCVjF1UXJMVlFOME1pb1Fva2h3Z0NOaGgtblc0a2ROU2kwRHB3QXV3OTZHSEdrTnpZeElEX09uaGFGT2RNRGY2TmtGbHJCMUo2WWdnNnN2UUE1eDZzRG9mTm5lOXRqcVFkVnJMdFBnampOeE9LNUJ3UVNvM3MzeVhha05tMWZpbnVKRElLa09LVnRNNmFJcUR2SEZZMTVibWgxcFdaX0FkN0VjZTlqdG1Vd09nSENMYzlfUVhuMXZmVk1EcWszNlh4ZmVBLXNfQlROZl9rYzQyd0hLSEtkRHp1djhVWUh3RQ?oc=5",
+      "published": "Wed, 30 Dec 2026 14:42:48",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "هل تستطيع إيران الاستغناء عن النفط في ميزانيتها في 2027؟ &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "من عملاء إلى منافسين.. تحديات جديدة تهدد هيمنة إنفيديا - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxONmdVcWdJcm5MZ1RpRTg3NHNXNVlzZzItN1NZczc0SW0xZHdXTlBVQ1UxQWRRN3RwbFB2ekg5SzRkR1JoUDJKQUdqTU42WjJZdUhkUTdzcUxsbXpnT1JaRFFDdDhuQkxpX29mcXZDek15OHRIZ1ZGbU9FSHVIdUdqV0wwZjQ3TERlS2lYMHUzMUx3QVV6VkpHT3JJRzFMdU9DckRVSzJGb3haQmxxZjZybGZydnQxaTdyX0FtUE9BRmxqX29URkgzV1VJcXBVSjgxM0xNaXlPeHZKdERMSHN1M29jcGpZZ1FNSXJyTE9KaTNEb1BGSmVVMjFLTVhFeGxmbkFXakJMc2lwa2hUWVdtSUFEaGdmUjlTX2tWNnQtU2JPWWFDQXJxd1B3NzMzVzB4QlJOX0NLblp4Q1ZSd2Y1ckJMNmZoN2xieXN0aEpaLURkbUtiT0NZUmtkR2JYcTRpZFV3?oc=5",
@@ -265,49 +292,13 @@
       "summary": "من عملاء إلى منافسين.. تحديات جديدة تهدد هيمنة إنفيديا &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "النفط يتراجع مع زيادة المخزونات الأمريكية - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOZGl3ZURsVmN0QXlEaUU4RDRRbHppQW1XWGJVWWhGMzZSUTQ1TVNIRUNWZTZIREtiLU51ZTBZWGZ0UmhFaGVzMTVKZ2YxUkNCc2EtaUJLRWxpM3JYMW9yZndlaGNwYndTZ1RORXNUZjhncXJkU0NsT0xIMzNTSnNKa0M1bXJCV2pNWWx1TElxbmNZd1JDSHU3NktQTmNfVWpMMk80WmhKVmo4eGVkRzFmNE5Fb2I3c3dDYWJpcFJ1X2FOdzcxbzUtb1lVRUx5NDZYNkpvRTQyOWpJQi1lYUE4TnFQQ0lTclpmS2wwSjJxZ0F4RC1zN2t0dkhDSEhjUXlwZVZLeXdBV1FvX0NBck5tOHpCcjE1VzE3MXFkcXBXOTJhVDhrM0ZOQWU2T2hRNDUwNjA2Nl9vNmQ?oc=5",
-      "published": "Wed, 30 Dec 2026 14:54:55",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "النفط يتراجع مع زيادة المخزونات الأمريكية &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "اقتصاد اليمن 2026 .. عام رابع من الانكماش وتقلص المساعدات يفاقم أزمة المعيشة - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQN25GNmRza0MxRnNfQzBYa0dZYjBDT1RQVGtLRkRTS2s3QzBBeHhzZ3MxWHctNXhTWmRyMGlaRDk0a3FDeHpLbWs0ZWVrUzVrRlhkdmNLMUx5ZWY5REtiWnVXY3pNVnRrS0J6MURub0NCOVhzalRYWlZfckF3TUVULXVHOTlLR1ZvbF92MnlOT19pb2Y3WmtCNEFjZlNOVHdQOWlwSWpxQ1dIQTBNS01GM0FrVVhwMmV3VEsxZFBOd3V1cWNTcGlhUmVCV3FLcXNVSnRTQk82QlAyMkloa3dzVXJDZGpacWdsa29NdXBETHo5VUwySTd4Z21yM0hXWnhqczktRlkyYTZkbjFJb1gyS0VvQ0RJME8wWXE2MU1uZTdVZGdVSkNfVzNSNVpnMnI1RURhSGx1VkEzUzhWSDdFcGdyYlcxQ1hk?oc=5",
-      "published": "Wed, 30 Dec 2026 18:08:17",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "اقتصاد اليمن 2026 .. عام رابع من الانكماش وتقلص المساعدات يفاقم أزمة المعيشة &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "أسواق المال والسلع - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHQXlUM3RNWVRfemd5dE5RYmZXOVlDcXlhNzVOVlM5bU5DaVViTHQ5RVotMHRYVmpzTDFjQlFacEIyUXE3RU9OaHVZN3VLZGNJeVRLNTdBMA?oc=5",
-      "published": "Wed, 30 Dec 2026 12:27:59",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "أسواق المال والسلع &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "В Турции расследуют дело о кибершпионаже против граждан РФ и Таджикистана",
-      "source": "TASS",
-      "url": "https://tass.ru/proisshestviya/28469395",
-      "published": "Thu, 31 Dec 2026 09:16:30",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "По данным следствия, они составляли карту беспроводных сетей и занимались сбором данных о коммуникационной инфраструктуре стратегически важных госучреждений страны и объектов местного ВПК в Анкаре и Стамбуле"
-    },
-    {
-      "title": "Пентагон «ждет деталей» о вывозе российских С-400 из Турции // Пентагон ожидает деталей после заявления Турции о вывозе комплексов С-400",
+      "title": "В Турции при падении автобуса с туристами с обрыва погибли 23 человека",
       "source": "Kommersant",
-      "url": "https://www.kommersant.ru/doc/9227476",
-      "published": "Thu, 31 Dec 2026 04:42:51",
+      "url": "https://www.kommersant.ru/doc/9227528",
+      "published": "Thu, 31 Dec 2026 10:36:31",
       "lang": "RU",
       "lane": "international",
-      "summary": "Пентагон прокомментировал заявление Анкары о том, что российские зенитно-ракетные комплексы С-400 вывезены из Турции. В ведомстве ожидают «дополнительных деталей и прогресса по мере реализации Анкарой этого решения»."
+      "summary": "В Турции 31 декабря автобус с туристами упал с обрыва: погибли 23 человека, еще 25 получили травмы. Число жертв и пострадавших сообщил в X министр внутренних дел Мустафа Чифтчи."
     },
     {
       "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
@@ -326,6 +317,15 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Почему открыть счет в Турции — не значит получить банковское обслуживание &nbsp;&nbsp; РБК Компании"
+    },
+    {
+      "title": "В Турции туристический автобус упал в ущелье, погибли 23 человека - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QVHk1bmdvOEFiVUdNU05PaE9zMXItNktOVXBjd2ZPQV9tUDZ1WFlEVmJJbWs2c1pEMzhPMC16TnQtMHZoRFlwODZVazdlX3dJczNfU1pmSGd5V2tEZ3kxWndLcXdWQdIBcEFVX3lxTE40a0RkcTNHaF9jeEw4aFRNU3I0dXkxYklNOHU1YzJuU2hYcU5WLXhaaHY5VGVJcEdKR3hzTUd6X2QwZUVaTkl5dEZtZV9zMlN0cmgzd2xINzdLQW4tYW9tQUYyaTZueUsyZ0M3NVVzTGo?oc=5",
+      "published": "Wed, 30 Dec 2026 17:35:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "В Турции туристический автобус упал в ущелье, погибли 23 человека &nbsp;&nbsp; РБК"
     },
     {
       "title": "Фанаты подожгли паркет в финале женского Кубка Турции по баскетболу - РБК",
@@ -355,13 +355,13 @@
       "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
     },
     {
-      "title": "- روزنامه دنیای اقتصاد",
-      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxNWlJ1eDNMTVl4cFNrVEdZeVdHNUZmcE42M0ZvVnQ0VTlQd2drQXo4S0JuZ19CYTB5WmdiVlFGYVlQXzg5VTJxYndMZHJoT0xGdXQ1b0FLRk9pb1pXYkxNb1VWTjRZem00MXZ0czB3d1lQUGFKU0Nfei05YjZDZWFKdUlMbWUtOC1nSjlRTzBoTEdKYXJqUTJaaU5icUZseTVHY0YxVWtWR1lJSDZzN0xnOUpYRVk1aWNjQndQN25pRDk4RG1SallrZjNVcGdxek14a0lnUVZQT1dxbHhOd0NibjRpZmVMX204Y1NyTlpxZTduOFRvOEl5OVRCVnI0bV9UR2lDQzctbkdwRXRwcl93b21SMGNIbWxxeC04M0dmdzBRRExJSmpRdFphWlZJMi0xemNWU0h6NHlpVWduVmRrWGpqTEZGWnUzR2lQMUYxVU5NbzNVeDJjRzRaVlNVVHBReUd1bmJyXzlabU5BczA4VndsLW11UmphSWF4OVVjWUdkajhPQks3N2dGNElMMHpaM1JLb1JrRFRGZGF1MkFVWWdNcFBEMkJRWFE0clR5UlZEVlB6ZE5FSkxLYVZYTVJxRm40VXp6Y0wtMldYTWdWN3N2Vk9CSmRNRzhHLVJ3azIybUhkXzREQzBPc28tSDhWV09wb01zLWhKTWxkNDZYWWc2X0d5UzFtX2FxbnV0RE54c1N0Q085bGFZTC1ONk1scDV0OFJkQTczVmVaM0NCVkJocnRwWWZ5a2N6eFh2dTBrdGtUNzdKQjlxX09ITC1fMmRqWkZxamRqVnE2NnJFeUFPT1VxX1hfR24wTWJWa3NhTWJPZk95RllRcVJNOXFIRlRyM0NtZVBZMm4wLUNsZHZ3VlpsV1NFanY4LTA1WWktY0t6V0F5YmFWRjlHeW5CdW14Uy1BeDU2dTRjZ3RPVUFtekJBZjhyWTI3VFkwOXlJcDdUaEdwTFVhamRfYnc?oc=5",
-      "published": "Sun, 09 Nov 2025 06:01:18",
+      "title": "چالش‌های حکمرانی انرژی در ایران/ ریشه اصلی ناترازی انرژی کجاست؟! / ترکیه یک چهارم ما گاز مصرف می‌کند!",
+      "source": "Tabnak All News (~194 posts/day)",
+      "url": "https://tabnak.ir/fa/news/4211442/%DA%86%D8%A7%D9%84%D8%B4%D9%87%D8%A7%DB%8C-%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%DB%8C%D8%B4%D9%87-%D8%A7%D8%B5%D9%84%DB%8C-%D9%86%D8%A7%D8%AA%D8%B1%D8%A7%D8%B2%DB%8C-%D8%A7%D9%86%D8%B1%DA%98%DB%8C-%DA%A9%D8%AC%D8%A7%D8%B3%D8%AA-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87-%DB%8C%DA%A9-%DA%86%D9%87%D8%A7%D8%B1%D9%85-%D9%85%D8%A7-%DA%AF%D8%A7%D8%B2-%D9%85%D8%B5%D8%B1%D9%81-%D9%85%DB%8C%DA%A9%D9%86%D8%AF",
+      "published": "Thu, 31 Dec 2026 08:56:21",
       "lang": "FA",
       "lane": "international",
-      "summary": "&nbsp;&nbsp; روزنامه دنیای اقتصاد"
+      "summary": "نماینده سابق مجلس و رئیس هیئت‌مدیره هلدینگ خلیج فارس معتقد است که وضعیت کنونی انرژی در ایران حاصل این دولت یا دولت قبلی نیست، بلکه نتیجه سه تا چهار دهه راهبرد و حکمرانی نامناسب در حوزه انرژی است."
     }
   ]
 }
