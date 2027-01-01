@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:40:18Z",
+  "generatedAt": "2027-01-01T18:27:53Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -130,6 +130,15 @@
       "summary": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak &nbsp;&nbsp; 61SAAT"
     },
     {
+      "title": "Iran",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/iran",
+      "published": "2027-01-01T17:05:51+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Updated information that UK staff have been temporarily withdrawn from Iran due to the security situation. Our embassy continues to operate remotely. We continue to advise against all travel to Iran. ('Warnings and insurance' page)"
+    },
+    {
       "title": "Palestine",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/palestine",
@@ -173,15 +182,6 @@
       "lang": "EN",
       "lane": "international",
       "summary": "Updated information about the risks related to an increase in political unrest in parts of Bangladesh ('Warnings and insurance' and 'Safety and security' pages)."
-    },
-    {
-      "title": "Mongolia",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/mongolia",
-      "published": "2026-12-30T14:09:09+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about visiting Mongolia without a visa for tourism purposes (see ‘Visa requirements’ on the ‘Entry requirements’ page)."
     },
     {
       "title": "Thüringen: 900.000 Euro für Niederlassung von Heilberuflern",
@@ -238,15 +238,6 @@
       "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "أقل من سنتيمتر سنويا.. لماذا ارتفعت الأرض تحت تركيا وسوريا؟",
-      "source": "Al Jazeera Arabic",
-      "url": "https://www.aljazeera.net/science/2027/1/1/%d8%a3%d9%82%d9%84-%d9%85%d9%86-%d8%b3%d9%86%d8%aa%d9%8a%d9%85%d8%aa%d8%b1-%d8%b3%d9%86%d9%88%d9%8a%d8%a7-%d9%84%d9%85%d8%a7%d8%b0%d8%a7-%d8%a7%d8%b1%d8%aa%d9%81%d8%b9%d8%aa?traffic_source=rss",
-      "published": "Fri, 01 Jan 2027 14:16:00",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "كشفت دراسة تركية، عن ارتباط ارتفاع أجزاء من سطح الأرض في وسط الأناضول وجنوب شرق تركيا إلى أقل من سنتيمتر سنوياً، بتراجع إجمالي مخزون المياه الجوفية."
-    },
-    {
       "title": "أوروبا تغلق أبوابها أمام الغاز الروسي.. فمن يدفع ثمن العقود؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPcUx1cnphM0Y1MkRyakxIRjBfMHN2cTZkNDVoLVEzRkozb3ZOd0hsUjJiV2hrVHN6OFoxM3RxRlZOcHU4LUtjQzdncldmZDNrUXlGeTBMT0ZRTlVyZ0Utekd4MV9WVWY0ZkFYbDRCX2hvT3htQjVub1NYdUlpQVJ2T1poWXFrbU4tcFZrSWdnbVBWVEkzMEpZRXp2aXpoNWMwYlphWEV0LUJDTVhzbHpPeW1IWDJGSHNCcFRpckR3QW96b0F6Nkd5aFlBV19BSVh4dmNGU2YyaDBWM01uWG5SVmFkRldBOUF2X05YRGtob3lsVThPdFhmVGxvV3hjelF1SG94dEk1dFRCRnlSVkdEZ0tfdjhvSkNtdm5ENGw5emJIQWdlU1JiOVlnVEhmS0RpeE1PVkl2SXR4ZjUwWGFV?oc=5",
@@ -274,6 +265,24 @@
       "summary": "أمريكا تشعل الحرب التجارية مجددا برسوم على سيارات كندا وحظر الصينية &nbsp;&nbsp; الجزيرة نت"
     },
     {
+      "title": "الصين تتوعد بالرد بعد حظر بيع سياراتها في الولايات المتحدة - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWWZBX0RweXJqMl9maTBGX2hWU1FIYmlXWlJaU1pVaUJxRjR1aklLdjdZV1FhT3k5d2lQT3NydE4yVkd4eGxCTnJOQnZDZWN5eDYyeDNXT0Z4Z3A0ZW5FQjI1R2VGQnY3NXhFLXhqM09WSk9oV3FsVU5LUGxNaXBoQ2hDS0Vwc2FhX01xTVNNQ210blVjVDlndDNqblF0aDc1ZDhKT2hOWkR6OWhoUHJiX2xnbGQ2RDI2Y1lOeGNCT2VRcGpHOFVqMXlnSmVwY2F1OWhSZzk0T0x2a3R0WWViTWUtNGVIT2VlQXhkU0g5U3JUTW5LVFRrRmhRZXlPalpvOVVEcHMxQW1yTUI3NFQ3V1pxVC1rdlF6YjJsV1ctcE5rQXp0dUd6dndJY3RzeGxTRnJsWldUT3IzWlNiWEFvRTN5SEtnbjVQNUs4QWw5bnVkQk4weE5uUW9xZXNUTDZI?oc=5",
+      "published": "Fri, 01 Jan 2027 17:21:56",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "الصين تتوعد بالرد بعد حظر بيع سياراتها في الولايات المتحدة &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "عام على سقوط مادورو.. الفنزويليون لا يزالون يعانون من تضخم جامح وحياة قاسية - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQcFB6MUpMNWhVVUFsbHBPOFNPMG1uTnF2MEZScVJKaWhZUVlHOEJJdU1tTVVYUEdnVUV2VHVjWjFpMFdWZXpLdm9RYlVSMzRweFZ5Y2ZLMmlVbkhtd0R3N1JGQnhGb3RnNlRnbzk5YloxLTZEa01JS09SelRxanpQZTNiVUVUdmtPN1VNcWF2bHVVMlo2c1pfb0owQWtEbGRIOHR3MndJOVlyLXZBU1dvRFpJbTA3TGF1aFY3dXNYWGlzNnAtLWQ0cDRFTGFSbEVmcnIybkc2b0FVb2wyQlVtVGQ3VGNNMmp3WHJ0UzZRYkNRQk5hRVF2b2ZZX2V6YlF6cDZfb3hzM2hjamFpN0ZfY2lEWmZITTFwZXc0NWlHSEx5UFBmN01RaHhvSWN0RVVoSFdIRGI0NXprOWpJdUhsYkplaGFjQlU?oc=5",
+      "published": "Fri, 01 Jan 2027 16:33:09",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "عام على سقوط مادورو.. الفنزويليون لا يزالون يعانون من تضخم جامح وحياة قاسية &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "النفط يختتم 2026 بمكاسب تصل إلى 48% هي الأكبر في 5 سنوات - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNQ0N6emhmSjU5Y3VaTy1FNUs2VGw1dXpqRjVZN2hWcWZEVlhlWWFhdmprcG5zQ0pSMlBlU3VfU0NVcGJUME9QeUE4T0s5bEUxQ1pzOVFXVncxcFJ1NGgzenFISTR0bWVwUXpxU1gxd0hmWHZZN2ZrRGlBVnpIMlFBTkhJUjAtaGNrVWJBVG81LUlUNnIzUWp3RW1WMzlhLUFTWG8xSkZkc2UxZThoVU03dzJ5V0dBQlIyeVkzaExWX2dGUVFJb0UwdFN0VDgwMmo2QVRCWWQ1TDFNeFZFYUJSU1JEZElTaVk4VEV0NWxpc016T3loc0dNeFlkLWE5a2NTa01adXlTQlJPd2tRbFFlYW1KTjYzVE1iOHZSTzBnTGpqOVEzUnl2U2RScV9sZXVfSDZWeHJwRXFxN0NNLXpOXzI5SVVCTzctSTFpZkd5Rk9YVTUyQzBFbUVBMA?oc=5",
@@ -281,24 +290,6 @@
       "lang": "AR",
       "lane": "international",
       "summary": "النفط يختتم 2026 بمكاسب تصل إلى 48% هي الأكبر في 5 سنوات &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "بورصة مسقط تتصدر مكاسب أسواق الخليج في 2026 - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxORHRTN2xsSm40cll6cWNkRnNtSUNUMEdZS0ZmdW9Bajltd3FNWkNfcTYtLWlKY05kT0V2TGRsLTVVT2UwQzZlemNIblZyMTFHV1BUTlZtYVN5ajFEcFlHc1poeE1QV1RnMExWMUlZWXhDejY0aFAweGExZndmZzFqeklZZmRqZEtQamVhYkl6Y01EV1ZMdk55blJ5cnYxNE12OWoxVWxENW5rd3NUdUE3QVJSOWRLdzdaaTFwVEU3ZlM2Q0p5ams5dEotTnRwZ2hSMzlJLWtEbVFqdmI3TzNsRW1qNkRTTWlSNzhSSVZJY085R2Q2a2ZmLTR2T0pjRkMtMFNUOXEzV2xUUEk2YTlIejlkYVV5S1pUYkx0NnVRSW5HalFSWnlkSVZ1aW9OX3ItUU9udzYtRmJwUmNIQWNRX01Mc1QtdERKRGptcG1rQkVxaThoUmdZNE95eVpaRHdPRmxZ?oc=5",
-      "published": "Thu, 31 Dec 2026 16:09:44",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "بورصة مسقط تتصدر مكاسب أسواق الخليج في 2026 &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "В Турции спасли туриста из РФ, попавшего на горе в аварию на снегоходе",
-      "source": "TASS",
-      "url": "https://tass.ru/proisshestviya/28471131",
-      "published": "Fri, 01 Jan 2027 18:03:34",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Инцидент произошел 1 января в районе Бюйюкяйла"
     },
     {
       "title": "На горнолыжном курорте в Турции более 60 человек застряли на подъемнике - РБК",
@@ -337,22 +328,31 @@
       "summary": "Кремль обсудил вывоз С-400 из Турции с Анкарой &nbsp;&nbsp; РБК"
     },
     {
-      "title": "Турция объявила о вывозе российских С-400 - РБК",
+      "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSjRKT2dKeXVCU3VBYm1WUmx5NGZYcE1qVWFwOUNSOGJpYloxbTNveFhkVHVPU1BDT3YxREFRUTdEVkVIekhmRHRmSGF6ZzJWYUxVR2JyV0JkNTN2bmpFR0V1d0ViM0MxQ2dnY2tmNDDSAXtBVV95cUxNdjgwd0JTYzB6X3JDN2JuZUhrUTRHRVJNUTV5cTR4Qko1SmdTUmRyNUtXbHRQa0tzd0FRWXdzWXBNRC1RS3pPaGYtbE1jNWVlWWpOQ2dOOVI4Rkx0cGZZM3FhUGFKdlhlMUNZOFk3TGNlLXBlaEVyZUxDRGc?oc=5",
-      "published": "Tue, 29 Dec 2026 21:10:00",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cU0zX3pYWkhTYnQxYmJfemlLaXBQbTZVdnFVT2hwNGhSMW45RmpScXVlQUVPbWpBNFJLNW1vV2ZsTHNvSExaTE9qTWV5cENMZGlqbTVaTEp6NzVaMVFQUF9ycjU2QdIBcEFVX3lxTFBTbVZ2QVVKRXNQcTdHaGhkRWpOV1o3Yk1yN3FvVHpEVTRhVHlpQmpjNmozY1FnU2ItZW9vbGxiYWRsRWJfVTZiM0tGS19oRVRxOHR4bThIUGRSYWtaWEV2LTNWTTd5d0RyUFNSSnpFQkk?oc=5",
+      "published": "Mon, 28 Dec 2026 06:20:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
+      "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
     },
     {
-      "title": "بروجردی از تغییر بزرگ در معادلات امنیتی منطقه گفت",
-      "source": "Tabnak All News (~194 posts/day)",
-      "url": "https://tabnak.ir/fa/news/4211935/%D8%A8%D8%B1%D9%88%D8%AC%D8%B1%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%AF%D8%B1-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A7%D8%AA-%D8%A7%D9%85%D9%86%DB%8C%D8%AA%DB%8C-%D9%85%D9%86%D8%B7%D9%82%D9%87-%DA%AF%D9%81%D8%AA",
-      "published": "Fri, 01 Jan 2027 13:24:48",
+      "title": "В Анталье задержали «теневого» банкира Магина - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54YnBGTXd0YzhHeFBQTHR3TkJPWEpkY3ExT0RNMy1QR0lPSnl2b3FYM3NDVUszbl9tUlo2dHM1QU9HN2RmanNHQk50STlNdnA4TGY0Wkt5dWExLXQ5NDhFd1NvamRHZ9IBcEFVX3lxTE5fejZpMzRSMU9GN0hVc0ptZi13enE4SURNMVZNSnNtb08wdFNzX3Q1RlJEUUYtTWZHbDBrdTlCZHJJZ1dTeF81TmhPbWJpekdTblZHNVpKNlRuRE9rVzExX3djaGFrU2pRZjkycG1WYTE?oc=5",
+      "published": "Fri, 25 Dec 2026 22:05:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "В Анталье задержали «теневого» банкира Магина &nbsp;&nbsp; РБК"
+    },
+    {
+      "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
+      "source": "Mehr News English Economy",
+      "url": "https://en.mehrnews.com/news/250428/Iran-s-non-oil-exports-to-Turkey-up-22-in-8-months-TPOI",
+      "published": "Mon, 28 Dec 2026 12:41:20",
       "lang": "FA",
       "lane": "international",
-      "summary": "علاءالدین بروجردی، عضو کمیسیون امنیت ملی و سیاست خارجی مجلس درباره نشست شش‌جانبه وزرای خارجه ایران، ترکیه، قطر، مصر، عربستان و پاکستان در تهران اظهاراتی داشته که در ادامه می خوانید."
+      "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
     },
     {
       "title": "- روزنامه دنیای اقتصاد",
