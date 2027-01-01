@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:51:12Z",
+  "generatedAt": "2027-01-01T09:42:04Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -193,15 +193,6 @@
       "summary": "Erfurt – Für Investitionen in die Neugründung oder Übernahme von Arztpraxen, Zahnarztpraxen und Apotheken in ländlichen Regionen hat das Land Thüringen in diesem Jahr insgesamt rund 900.000 Euro Fördergeld an selbstständige Heilberufler aus"
     },
     {
-      "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
-      "published": "Sat, 30 Sep 2017 16:56:55",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Phishing-Radar: Aktuelle Warnungen &nbsp;&nbsp; Verbraucherzentrale"
-    },
-    {
       "title": "Achtung beim Kauf: Verbraucherwarnungen zu Nahrungsergänzungsmitteln - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORktZbS1UYVIzUnBWSmJDanpDRUtORTJfLTBQbDdZdDUxcGYwclNvR09QSGxyOVc0ZnZhTnNEalB0dWVnRFN5Njc0T21LSk0zQlIzenk4bWhhOHJyWVE5Z0pmVXZIdmMxRWxiWG9wM3IwbGpadkF2MFBRbnZPbjVQNGRDX2w5a21WN3Q4cnFpaVJEd2VSQ25jZzhJRHh1UTJDOFlSMGl2Z0JtZVVYY05PaVdfekp1aDBsN3l1TUFsdG5qTWIyWWI4WG1PWk1ndG5ldG54Z0x0U3R1by0yY2xJZnZxaTlfN2x1Mk9v?oc=5",
@@ -236,6 +227,15 @@
       "lang": "DE",
       "lane": "international",
       "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
+      "published": "Wed, 04 Dec 2024 08:00:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
       "title": "أوروبا تغلق أبوابها أمام الغاز الروسي.. فمن يدفع ثمن العقود؟ - الجزيرة نت",
@@ -292,76 +292,76 @@
       "summary": "الأسهم الأوروبية تختتم 2026 بمكاسب 11.9% متفوقة على وول ستريت &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "Почему открыть счет в Турции — не значит получить банковское обслуживание - РБК Компании",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHJCS0NTWnM3dGxtbzhQTENsR0UySWVVSThxa19WeEpFeDZnVjlrNkFQV25VOGlrZVRpWUE1Ni1ET0dtV1JhRkxxdHZBa3JnM3FrcTBOMHNNVHM4UjA0cG1oN2w5UGxWTUFFdEp2ZTZwQm1RZFZWRWNPdUdBTkVDQnRaWDhoVFVyUC1Xd1JLQmZtVFpTR2dDVW1kNnNKbVFHR0JaRXFaZFhIZ0JpYnd0V1Z2XzFkM2lmTWRXcdIBe0FVX3lxTE5HWjd0ek90aGl6RF8zenQ0LWtpMVc2SS1TaXUyUG1pdnhHZWxCb1Jtc0JybXlfRTgtc2RXTGJpanVubndKUncxUDh1bnhSaXJTMFBnNk5JclpTaFN3TS1UeFA3Q0k3Wk5XejdzelVjLWpJVGU0ck9UdGp6SQ?oc=5",
-      "published": "Wed, 30 Dec 2026 15:57:05",
+      "title": "Иран сообщил о планах принять глав МИД пяти стран региона",
+      "source": "Kommersant",
+      "url": "https://www.kommersant.ru/doc/9227729",
+      "published": "Fri, 01 Jan 2027 12:13:37",
       "lang": "RU",
       "lane": "international",
-      "summary": "Почему открыть счет в Турции — не значит получить банковское обслуживание &nbsp;&nbsp; РБК Компании"
+      "summary": "Иран планирует собрать в Тегеране министров иностранных дел Турции, Пакистана, Египта, Саудовской Аравии и Катара для обсуждения региональной безопасности. Об ожидаемом визите глав ведомств 1 января сообщило иранское государственное телевид"
     },
     {
-      "title": "20 лет без налога на зарубежный доход: кому это правда выгодно - РБК Компании",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSnIwdE1wREdxMUhLYllndngybkFTVmlDdWZJUjl5Z1AtWDZDRXFseEpxZzVEYWhqa3dJZG9hdlExb3ZxOWd1YXF2a3paTTQ5R0lJYWRGdndMeDVJdEozX1NmX0lWMWc1ZGtuUTFpclNHZzBhcHdDVXgxSmk2TE4xVXNlbGpYQ0tieGxsdXVqSWtZbTEzTnZSeTZEd1BfZkxjaGt3anVEN0V2d9IBe0FVX3lxTFAtWnBGQWZBWW84TnNfLXJmUUhKMEJJTXZFVW5nM1FBSEFGOGdiLXNnaThhbjVrc2VYMEdmYmNnR2VmRWVxTi05VS1yOGJkNml5N1dzX09GcUZBMzhnRGFaMk5vTDdaaGJPeFRhdTNSSFdYaTIyMzRnekNxMA?oc=5",
-      "published": "Mon, 28 Dec 2026 10:13:50",
+      "title": "Тегеран задумал пригласить глав МИД Пакистана, Турции, Египта, Саудовской Аравии, Катара",
+      "source": "Interfax",
+      "url": "https://www.interfax.ru/world/1140032",
+      "published": "Fri, 01 Jan 2027 11:35:00",
       "lang": "RU",
       "lane": "international",
-      "summary": "20 лет без налога на зарубежный доход: кому это правда выгодно &nbsp;&nbsp; РБК Компании"
+      "summary": "Иранские власти собираются организовать на следующей неделе встречу министров иностранных дел Пакистана, Турции, Египта, Саудовской Аравии, Катара, заявил журналистам представитель иранского МИД Исмаил Багаи.\"Багаи заявил, что встреча в Тег"
     },
     {
-      "title": "В Турции туристический автобус упал в ущелье, погибли 23 человека - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QVHk1bmdvOEFiVUdNU05PaE9zMXItNktOVXBjd2ZPQV9tUDZ1WFlEVmJJbWs2c1pEMzhPMC16TnQtMHZoRFlwODZVazdlX3dJczNfU1pmSGd5V2tEZ3kxWndLcXdWQdIBcEFVX3lxTE40a0RkcTNHaF9jeEw4aFRNU3I0dXkxYklNOHU1YzJuU2hYcU5WLXhaaHY5VGVJcEdKR3hzTUd6X2QwZUVaTkl5dEZtZV9zMlN0cmgzd2xINzdLQW4tYW9tQUYyaTZueUsyZ0M3NVVzTGo?oc=5",
-      "published": "Wed, 30 Dec 2026 17:35:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "В Турции туристический автобус упал в ущелье, погибли 23 человека &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "Кремль обсудил вывоз С-400 из Турции с Анкарой - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ERldsZnVTODdYV0tYOUlIb1paVWxqUHk4aXUyWHJoVnk5T19VRmIxQmI2T3BRdW1SMzhNWjZycERid3FCcEo4ZzY2cUR1ZmxzZFdENWp6c0tIbWZhQm15TUhzUWhSYy1ucUYtRF9URnnSAXtBVV95cUxNUS1LWGd1blJ3RW9mY0RIMnI0eUZOa0JEMkVUR1hwZmVTOUZkX0d6Q1M2RGNFWUdmNVVhcEdnWGlDdU1nSk9KTzNiOFU5LXQ0WkxqX1BMQldGOThUa3Y3TUVkNTg1dVpDYURHb1hNSjhxV2Z2aElkNmFRVFU?oc=5",
-      "published": "Tue, 29 Dec 2026 23:57:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Кремль обсудил вывоз С-400 из Турции с Анкарой &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cU0zX3pYWkhTYnQxYmJfemlLaXBQbTZVdnFVT2hwNGhSMW45RmpScXVlQUVPbWpBNFJLNW1vV2ZsTHNvSExaTE9qTWV5cENMZGlqbTVaTEp6NzVaMVFQUF9ycjU2QdIBcEFVX3lxTFBTbVZ2QVVKRXNQcTdHaGhkRWpOV1o3Yk1yN3FvVHpEVTRhVHlpQmpjNmozY1FnU2ItZW9vbGxiYWRsRWJfVTZiM0tGS19oRVRxOHR4bThIUGRSYWtaWEV2LTNWTTd5d0RyUFNSSnpFQkk?oc=5",
-      "published": "Mon, 28 Dec 2026 06:20:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "Турция объявила о вывозе российских С-400 - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSjRKT2dKeXVCU3VBYm1WUmx5NGZYcE1qVWFwOUNSOGJpYloxbTNveFhkVHVPU1BDT3YxREFRUTdEVkVIekhmRHRmSGF6ZzJWYUxVR2JyV0JkNTN2bmpFR0V1d0ViM0MxQ2dnY2tmNDDSAXtBVV95cUxNdjgwd0JTYzB6X3JDN2JuZUhrUTRHRVJNUTV5cTR4Qko1SmdTUmRyNUtXbHRQa0tzd0FRWXdzWXBNRC1RS3pPaGYtbE1jNWVlWWpOQ2dOOVI4Rkx0cGZZM3FhUGFKdlhlMUNZOFk3TGNlLXBlaEVyZUxDRGc?oc=5",
-      "published": "Tue, 29 Dec 2026 21:10:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
-      "source": "Mehr News English Economy",
-      "url": "https://en.mehrnews.com/news/250428/Iran-s-non-oil-exports-to-Turkey-up-22-in-8-months-TPOI",
-      "published": "Mon, 28 Dec 2026 12:41:20",
+      "title": "- روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxNWlJ1eDNMTVl4cFNrVEdZeVdHNUZmcE42M0ZvVnQ0VTlQd2drQXo4S0JuZ19CYTB5WmdiVlFGYVlQXzg5VTJxYndMZHJoT0xGdXQ1b0FLRk9pb1pXYkxNb1VWTjRZem00MXZ0czB3d1lQUGFKU0Nfei05YjZDZWFKdUlMbWUtOC1nSjlRTzBoTEdKYXJqUTJaaU5icUZseTVHY0YxVWtWR1lJSDZzN0xnOUpYRVk1aWNjQndQN25pRDk4RG1SallrZjNVcGdxek14a0lnUVZQT1dxbHhOd0NibjRpZmVMX204Y1NyTlpxZTduOFRvOEl5OVRCVnI0bV9UR2lDQzctbkdwRXRwcl93b21SMGNIbWxxeC04M0dmdzBRRExJSmpRdFphWlZJMi0xemNWU0h6NHlpVWduVmRrWGpqTEZGWnUzR2lQMUYxVU5NbzNVeDJjRzRaVlNVVHBReUd1bmJyXzlabU5BczA4VndsLW11UmphSWF4OVVjWUdkajhPQks3N2dGNElMMHpaM1JLb1JrRFRGZGF1MkFVWWdNcFBEMkJRWFE0clR5UlZEVlB6ZE5FSkxLYVZYTVJxRm40VXp6Y0wtMldYTWdWN3N2Vk9CSmRNRzhHLVJ3azIybUhkXzREQzBPc28tSDhWV09wb01zLWhKTWxkNDZYWWc2X0d5UzFtX2FxbnV0RE54c1N0Q085bGFZTC1ONk1scDV0OFJkQTczVmVaM0NCVkJocnRwWWZ5a2N6eFh2dTBrdGtUNzdKQjlxX09ITC1fMmRqWkZxamRqVnE2NnJFeUFPT1VxX1hfR24wTWJWa3NhTWJPZk95RllRcVJNOXFIRlRyM0NtZVBZMm4wLUNsZHZ3VlpsV1NFanY4LTA1WWktY0t6V0F5YmFWRjlHeW5CdW14Uy1BeDU2dTRjZ3RPVUFtekJBZjhyWTI3VFkwOXlJcDdUaEdwTFVhamRfYnc?oc=5",
+      "published": "Sun, 09 Nov 2025 06:01:18",
       "lang": "FA",
       "lane": "international",
-      "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
+      "summary": "&nbsp;&nbsp; روزنامه دنیای اقتصاد"
     },
     {
-      "title": "سخنگوی وزارت خارجه: نشست وزرای خارجه پاکستان، ترکیه، مصر، عربستان و قطر در ایران بر موضوع امنیت منطقه و راه‌های تقویت اعتماد و همکاری بین کشور‌های منطقه جهت پیشبرد هدف غایی امنیت درون‌زا متمرکز خواهد بود",
-      "source": "Entekhab All News",
-      "url": "https://www.entekhab.ir/fa/news/955346/سخنگوی-وزارت-خارجه-نشست-وزرای-خارجه-پاکستان-ترکیه-مصر-عربستان-و-قطر-در-ایران-بر-موضوع-امنیت-منطقه-و-راه-های-تقویت-اعتماد-و-همکاری-بین-کشور-های-منطقه-جهت-پیشبرد-هدف-غایی-امنیت-درون-زا-متمرکز-خواهد-بود",
-      "published": "01 Jan 2027 08:31:48 +033",
+      "title": "100-Year Brilliant Experience of Cooperatives Sector in India - روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOd3dYUkxJMEZSem5IX0d3bzZNRV9hejhpYW1WOEhjVnpfT2lkSGtkWkhhdkpqZDVrRHVKVHFYVEhoYldzTXB5MFVfSHEzWTFSU3NTVzNIYjhIVktySElvTkROdHFFNS1naXp2d0xWWTJQRElkOUpTcl85VkJjbmJuYXJaNDlvUnVVNk9pN2QwS2hWWU5vWV9CX2xBcU8xbFFqOUdLODJuY0d1aUhJMy1YZFFPQmFTUTlIUC1VR2N3cnVqTnBfUWVHYUhuR1ZrZENjTTRBVV9IeUI3VXptRktrNlhtRXBwQzF6TVM3V2N0anEzLUF0cTdiUWtzYzlHZw?oc=5",
+      "published": "Wed, 07 Oct 2015 07:00:00",
       "lang": "FA",
       "lane": "international",
-      "summary": "سخنگوی وزارت امور خارجه اظهار کرد: نشست تهران بر موضوع امنیت منطقه و راه‌های تقویت اعتماد و همکاری بین کشورهای منطقه جهت پیشبرد هدف غایی امنیت درون‌زا متمرکز خواهد بود."
+      "summary": "100-Year Brilliant Experience of Cooperatives Sector in India &nbsp;&nbsp; روزنامه دنیای اقتصاد"
+    },
+    {
+      "title": "Deputy Cooperatives Minister: Small Businesses to Be Supported for Generating Employment - روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPUXdrOHpTdDZ5aVh1elQzbzVZRVg0ZkZyaWV3cEppZ0FNQ01EajdncHdPMVBFMENiYjUyamZkbmdSTi1BdW43cWUxeWowZVphLXUwZTdGX3NaakkycERuYW1VNGU4cTUzcUVHMXdaRnZPLXkwRU92N1A3dU56Y0U2c3hhaXFIcVV3S0UtMUZpdlRIUnB5V2x3ZTBlTVFvQkhCU3MxbjIwQVdVU1BVSzkzUWN0OFVSZmdJWDFGZXRvZk12ZzN3TjBGU1hUdFpHeEU5S3FPX2l6Y0YyTE80c0JPQnRyakdVdGtURWJRajR3YlB6aTJLbnQ1MURiU2g3MjZ2cHgzVlczZVdPNUNGbkRCN01yZVR4cFF4VElpOFdWLVE?oc=5",
+      "published": "Wed, 07 Oct 2015 07:00:00",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "Deputy Cooperatives Minister: Small Businesses to Be Supported for Generating Employment &nbsp;&nbsp; روزنامه دنیای اقتصاد"
+    },
+    {
+      "title": "Iran Will Build 200,000 Residential Units in Iraq - روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc0tuU2l4MUdHcnhPakhfbjhqZkxzX1ZTMzNKay1qSlMzcnI1V2pzTXYybkxfeDlDOGVaYVVyS25LLXNKaWdOZkd0T2NmUlNRUS1YRld6S2ZoQThoaDY4Q0tWVnY0aTR3NUQ1MXF0VkZGbklhZkV3WVVQc2dfSVFtT2FHa1NpR2hjQWxoOXBMT1FpZkVlTGhqbEg2OUxJV1RpYkFwYlFlVmlOT3Y2bFBadHRUYTByd1lDRmtrME9EdjhPazEwVFE1cF9OZ3BmMkZsdElMOEpsR2VReUhHcUFlNWhfN2VuaEFta3JNMGNR?oc=5",
+      "published": "Mon, 03 Mar 2014 08:00:00",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "Iran Will Build 200,000 Residential Units in Iraq &nbsp;&nbsp; روزنامه دنیای اقتصاد"
+    },
+    {
+      "title": "Cooperative Societies Should Focus on Successful Models in World - روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZnhWRmRick5fODZnbnBtMGlyZldiZV9tMEZrMnU5TFNpVzB4TEJEM05PYmc3c0RYalNnZW1MYVlMMjIzVjJPX1UtZjRxcGJPaklzejN3RENBUU1ON0pLYVo2NzFVdXpXQU5yajFxOG51dTJ5R29KNFBLNUZEVlZGcGVPNG53Z20xV1ZUWnRCSjQ4eExmUmRacHFSZ1Q4WWRUNnpTMUkxNlVpQXBzRWQtSWcyY2JOMmRDRTJ0amJsSTg1ZFkyU21ibUxYV2VsbmRzZXpHTE90ODVQR1ZiMmVkQ1k5T2ZSOENuYWlfOWlhZm9UVUIyajJ5QVVwVWcwemtqZ0E?oc=5",
+      "published": "Wed, 07 Oct 2015 07:00:00",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "Cooperative Societies Should Focus on Successful Models in World &nbsp;&nbsp; روزنامه دنیای اقتصاد"
+    },
+    {
+      "title": "Traditional Cooperatives Urged to Be Equipped with Modern System - روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOV0xsMGFpbUo1cDBGNDhySWhqeDJBNVI0RkNubDN1REM0UnN6ZDdUVVdzdW5peTFDbUhlWWhlV290a3ZvNTE2bWcwNWpjOXZYa3lpOGloSXJZQmEtV2k5b2ZLMnJYQzkwaFFsSzRmQWw3ajN3eXdzbk4wclJKSjV2cU14QjZ6b2puaEJrZ01WcWhmV1d2U0lGZXpubmd3TUk3MGstZzBBNGM4aGpSVlFzZy1sSFVsU2h6Zk0talZFaGR5eTBLMlJ4bVA0ck4zTFBBMVJFZHNwa2MyUmg1dW5IUWVtTGZuS2RaRXpMWkQ0cFF1ZkhaaFE0NWRBbWoxdEdVb3c?oc=5",
+      "published": "Wed, 07 Oct 2015 07:00:00",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "Traditional Cooperatives Urged to Be Equipped with Modern System &nbsp;&nbsp; روزنامه دنیای اقتصاد"
     }
   ]
 }
