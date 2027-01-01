@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:45:53Z",
+  "generatedAt": "2027-01-01T06:51:12Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -193,15 +193,6 @@
       "summary": "Erfurt – Für Investitionen in die Neugründung oder Übernahme von Arztpraxen, Zahnarztpraxen und Apotheken in ländlichen Regionen hat das Land Thüringen in diesem Jahr insgesamt rund 900.000 Euro Fördergeld an selbstständige Heilberufler aus"
     },
     {
-      "title": "Rüstungspolitik: Türkei fordert Zulassung für Auslieferung von US-Kampfjets",
-      "source": "Zeit Online",
-      "url": "https://www.zeit.de/politik/ausland/2026-12/tuerkei-s-400-raketenabwehr-usa",
-      "published": "Thu, 31 Dec 2026 19:42:44",
-      "lang": "DE",
-      "lane": "international",
-      "summary": "Weil die Türkei ein russisches S-400-Flugabwehrsystem besaß, erhielt sie keine F-35-Kampfjets der USA. Nach der Abgabe des Systems fordert das Nato-Land eine Freigabe."
-    },
-    {
       "title": "Phishing-Radar: Aktuelle Warnungen - Verbraucherzentrale",
       "source": "Google News RSS — Verbraucherzentrale Scoped",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON0k3dndELUdnMlNIalFrSDJELVUzNUhCWHFDRXE0TWFLbl92b0Nndk4zY3VXdVNTSFJ3WFRPWEZ0SzNnRl9zQVJJajNWa05feEYzQ3NUZjRCSUdaNHJzY2V6SHVjaWVtZms2UW5WNHRQZlF4YnQxX0VKRkJlczhiRjBMT0JXUVRyXzl4Nmx4ZEl6Q2pSOE5RVWxrTGtEcV8yUHlGanViRC15eTA?oc=5",
@@ -236,6 +227,15 @@
       "lang": "DE",
       "lane": "international",
       "summary": "Komplikationen bei Behandlungen im Ausland &nbsp;&nbsp; Verbraucherzentrale"
+    },
+    {
+      "title": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll - Verbraucherzentrale",
+      "source": "Google News RSS — Verbraucherzentrale Scoped",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXYwcEJpTVdEVVN4STNIcnRVOHFUN3VKU1p0enBndEFKNzU2NVptblItZE1UV0FTMnI3ZF9sLW90Y2lfM05xVGtObFJHbGp0VVBVdHRsSDVCeTJEb0Z5Q0hVMU1EV3c2bzBBa3luM29QWUpjT2hERWhxZzJUQ0kzcFJoMkVWZktnRlpqRFFUcXVmT2wxM25yNWJjUE13TE5nY2I5LWp6WWVNSjBrWEhmc0EwY2oydVN6aDBveWFqR28zTHUxWUZzenpackQ?oc=5",
+      "published": "Tue, 14 Oct 2025 07:00:00",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
       "title": "أوروبا تغلق أبوابها أمام الغاز الروسي.. فمن يدفع ثمن العقود؟ - الجزيرة نت",
@@ -274,6 +274,15 @@
       "summary": "الدولار يتجه إلى أكبر مكاسب سنوية في أكثر من عقد والذهب لأسوأ أداء منذ 2013 &nbsp;&nbsp; الجزيرة نت"
     },
     {
+      "title": "النفط يختتم 2026 بمكاسب تصل إلى 48% هي الأكبر في 5 سنوات - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNQ0N6emhmSjU5Y3VaTy1FNUs2VGw1dXpqRjVZN2hWcWZEVlhlWWFhdmprcG5zQ0pSMlBlU3VfU0NVcGJUME9QeUE4T0s5bEUxQ1pzOVFXVncxcFJ1NGgzenFISTR0bWVwUXpxU1gxd0hmWHZZN2ZrRGlBVnpIMlFBTkhJUjAtaGNrVWJBVG81LUlUNnIzUWp3RW1WMzlhLUFTWG8xSkZkc2UxZThoVU03dzJ5V0dBQlIyeVkzaExWX2dGUVFJb0UwdFN0VDgwMmo2QVRCWWQ1TDFNeFZFYUJSU1JEZElTaVk4VEV0NWxpc016T3loc0dNeFlkLWE5a2NTa01adXlTQlJPd2tRbFFlYW1KTjYzVE1iOHZSTzBnTGpqOVEzUnl2U2RScV9sZXVfSDZWeHJwRXFxN0NNLXpOXzI5SVVCTzctSTFpZkd5Rk9YVTUyQzBFbUVBMA?oc=5",
+      "published": "Thu, 31 Dec 2026 21:11:55",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "النفط يختتم 2026 بمكاسب تصل إلى 48% هي الأكبر في 5 سنوات &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "الأسهم الأوروبية تختتم 2026 بمكاسب 11.9% متفوقة على وول ستريت - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQbzN2RG01VTVqQzdQMW93ZEVnNDJLUlZZYzBvQmhnYU4xQ3BtbXBSTmFxX0tXd1pLNElCbDZaTlVFeTk2SXdZaFd6TVlOak1xT3BfQlVEWDZzcmdVWFRTajFiN2F5UGpBa0QzQ2JkWnhCQzlCWHpSYmZTUHF2OTZGVjNuT0VjaGNVOUJKVU5vSWo1QlVnTlRYanJrMkdxeHQwd3NIRFFMczJHWnh6Q09aR1Z2aUhLQmtJYzI3OTJaa1Q4LUJGb3pHV1oyeE43QWtQNDhjQVZVU2NjdmlqLWh1ZVM2a0Zqd2hhRmY4WTNMT2xoTkVDSDQ0Ym5lNFNtWFh2V2x5TmNzUzBUcUtFZllhZnF4S205NEZnbkplc3EyWWp3bWJibzE5bjByUlJrbUJJVnBRY3VmVldxb3QySGNlMU1TbnZSanFZZkY1X3Jqa2pxQQ?oc=5",
@@ -281,24 +290,6 @@
       "lang": "AR",
       "lane": "international",
       "summary": "الأسهم الأوروبية تختتم 2026 بمكاسب 11.9% متفوقة على وول ستريت &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "بورصة مسقط تتصدر مكاسب أسواق الخليج في 2026 - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxORHRTN2xsSm40cll6cWNkRnNtSUNUMEdZS0ZmdW9Bajltd3FNWkNfcTYtLWlKY05kT0V2TGRsLTVVT2UwQzZlemNIblZyMTFHV1BUTlZtYVN5ajFEcFlHc1poeE1QV1RnMExWMUlZWXhDejY0aFAweGExZndmZzFqeklZZmRqZEtQamVhYkl6Y01EV1ZMdk55blJ5cnYxNE12OWoxVWxENW5rd3NUdUE3QVJSOWRLdzdaaTFwVEU3ZlM2Q0p5ams5dEotTnRwZ2hSMzlJLWtEbVFqdmI3TzNsRW1qNkRTTWlSNzhSSVZJY085R2Q2a2ZmLTR2T0pjRkMtMFNUOXEzV2xUUEk2YTlIejlkYVV5S1pUYkx0NnVRSW5HalFSWnlkSVZ1aW9OX3ItUU9udzYtRmJwUmNIQWNRX01Mc1QtdERKRGptcG1rQkVxaThoUmdZNE95eVpaRHdPRmxZ?oc=5",
-      "published": "Thu, 31 Dec 2026 16:09:44",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "بورصة مسقط تتصدر مكاسب أسواق الخليج في 2026 &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "В Турции арестовали россиянина за сбор данных у оборонных заводов и посольств",
-      "source": "Kommersant",
-      "url": "https://www.kommersant.ru/doc/9227642",
-      "published": "Thu, 31 Dec 2026 16:55:49",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "В Турции по обвинению в шпионаже арестовали двоих студентов стамбульских вузов — россиянина Алексея Макаревича и гражданина Таджикистана Джумахона Абдулоева. Как сообщает газета Sabah со ссылкой на материалы дела, следствие подозревает их в"
     },
     {
       "title": "Почему открыть счет в Турции — не значит получить банковское обслуживание - РБК Компании",
@@ -337,6 +328,15 @@
       "summary": "Кремль обсудил вывоз С-400 из Турции с Анкарой &nbsp;&nbsp; РБК"
     },
     {
+      "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cU0zX3pYWkhTYnQxYmJfemlLaXBQbTZVdnFVT2hwNGhSMW45RmpScXVlQUVPbWpBNFJLNW1vV2ZsTHNvSExaTE9qTWV5cENMZGlqbTVaTEp6NzVaMVFQUF9ycjU2QdIBcEFVX3lxTFBTbVZ2QVVKRXNQcTdHaGhkRWpOV1o3Yk1yN3FvVHpEVTRhVHlpQmpjNmozY1FnU2ItZW9vbGxiYWRsRWJfVTZiM0tGS19oRVRxOHR4bThIUGRSYWtaWEV2LTNWTTd5d0RyUFNSSnpFQkk?oc=5",
+      "published": "Mon, 28 Dec 2026 06:20:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
+    },
+    {
       "title": "Турция объявила о вывозе российских С-400 - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSjRKT2dKeXVCU3VBYm1WUmx5NGZYcE1qVWFwOUNSOGJpYloxbTNveFhkVHVPU1BDT3YxREFRUTdEVkVIekhmRHRmSGF6ZzJWYUxVR2JyV0JkNTN2bmpFR0V1d0ViM0MxQ2dnY2tmNDDSAXtBVV95cUxNdjgwd0JTYzB6X3JDN2JuZUhrUTRHRVJNUTV5cTR4Qko1SmdTUmRyNUtXbHRQa0tzd0FRWXdzWXBNRC1RS3pPaGYtbE1jNWVlWWpOQ2dOOVI4Rkx0cGZZM3FhUGFKdlhlMUNZOFk3TGNlLXBlaEVyZUxDRGc?oc=5",
@@ -346,22 +346,22 @@
       "summary": "Турция объявила о вывозе российских С-400 &nbsp;&nbsp; РБК"
     },
     {
-      "title": "اکسیوس: وزرای خارجه قطر، ترکیه، عربستان، مصر و پاکستان یکشنبه به تهران سفر می‌کنند تا برای شکستن بن‌بست در مذاکرات ایران و آمریکا تلاش کنند",
-      "source": "Entekhab All News",
-      "url": "https://www.entekhab.ir/fa/news/955329/اکسیوس-وزرای-خارجه-قطر-ترکیه-عربستان-مصر-و-پاکستان-یکشنبه-به-تهران-سفر-می-کنند-تا-برای-شکستن-بن-بست-در-مذاکرات-ایران-و-آمریکا-تلاش-کنند",
-      "published": "01 Jan 2027 01:35:26 +033",
+      "title": "Iran’s non-oil exports to Turkey up 22% in 8 months: TPOI",
+      "source": "Mehr News English Economy",
+      "url": "https://en.mehrnews.com/news/250428/Iran-s-non-oil-exports-to-Turkey-up-22-in-8-months-TPOI",
+      "published": "Mon, 28 Dec 2026 12:41:20",
       "lang": "FA",
       "lane": "international",
-      "summary": "اکسیوس نوشت: وزیران خارجه قطر، ترکیه، عربستان سعودی، مصر و پاکستان قصد دارند روز یکشنبه برای گفت‌وگو با مقام‌های ارشد ایرانی به تهران سفر کنند."
+      "summary": "TEHRAN, Dec. 28 (MNA) –An official at Trade Promotion Organization of Iran (TPOI) has said exports to Turkey in the first eight months of the current Iranian calendar year (Mar. 21-Nov. 21) recorded a 22% growth compared to the same period "
     },
     {
-      "title": "نیوزنیشن به نقل از منبعی در سنتکام، حمله آمریکا به ایران را تکذیب کرد/ العربیه از قول مقام آمریکایی: هیچ حمله‌ای به ایران انجام نداده‌ایم/ استانداری هرمزگان: هیچ اصابتی در بندرعباس، سیریک و قشم گزارش نشده؛ فرودگاه بندرعباس اصابتی نداشته / فاکس نیوز: چندین هواپیمای سوخت‌رسان در تل‌آویو فرود آمده‌اند/ اکسیوس: وزرای خارجه قطر، ترکیه، عربستان، مصر و پاکستان یکشنبه به تهران سفر می‌کنند",
+      "title": "سخنگوی وزارت خارجه: نشست وزرای خارجه پاکستان، ترکیه، مصر، عربستان و قطر در ایران بر موضوع امنیت منطقه و راه‌های تقویت اعتماد و همکاری بین کشور‌های منطقه جهت پیشبرد هدف غایی امنیت درون‌زا متمرکز خواهد بود",
       "source": "Entekhab All News",
-      "url": "https://www.entekhab.ir/fa/news/955324/نیوزنیشن-به-نقل-از-منبعی-در-سنتکام-حمله-آمریکا-به-ایران-را-تکذیب-کرد-العربیه-از-قول-مقام-آمریکایی-هیچ-حمله-ای-به-ایران-انجام-نداده-ایم-استانداری-هرمزگان-هیچ-اصابتی-در-بندرعباس-سیریک-و-قشم-گزارش-نشده-فرودگاه-بندرعباس-اصابتی-نداشته-فاکس-نیوز-چندین-هواپیمای-سوخت-رسان-در-تل-آویو-فرود-آمده-اند-اکسیوس-وزرای-خارجه-قطر-ترکیه-عربستان-مصر-و-پاکستان-یکشنبه-به-تهران-سفر-می-کنند",
-      "published": "01 Jan 2027 00:01:08 +033",
+      "url": "https://www.entekhab.ir/fa/news/955346/سخنگوی-وزارت-خارجه-نشست-وزرای-خارجه-پاکستان-ترکیه-مصر-عربستان-و-قطر-در-ایران-بر-موضوع-امنیت-منطقه-و-راه-های-تقویت-اعتماد-و-همکاری-بین-کشور-های-منطقه-جهت-پیشبرد-هدف-غایی-امنیت-درون-زا-متمرکز-خواهد-بود",
+      "published": "01 Jan 2027 08:31:48 +033",
       "lang": "FA",
       "lane": "international",
-      "summary": "امروز ۱۱ دی ۱۴۰۵ است و ۳۰۷ روز از حمله آمریکا و اسرائیل به ایران (۹ اسفند ۱۴۰۴) و ۲۶۹ روز از زمان آتش‌بس (۱۸ فروردین ۱۴۰۵) می‌گذرد؛ آتش‌بسی که در ۱۷ تیر ۱۴۰۵ نقض شد؛ درگیری جدید ۱۷ روز به طول انجامید و پس از آن نیز به طور پراکنده ادامه یافت"
+      "summary": "سخنگوی وزارت امور خارجه اظهار کرد: نشست تهران بر موضوع امنیت منطقه و راه‌های تقویت اعتماد و همکاری بین کشورهای منطقه جهت پیشبرد هدف غایی امنیت درون‌زا متمرکز خواهد بود."
     }
   ]
 }
