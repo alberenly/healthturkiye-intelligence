@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:32:19Z",
+  "generatedAt": "2027-01-02T03:36:15Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -97,7 +97,7 @@
       "title": "Sağlık Turizmi Acentelerine Risk Esaslı Denetim Geliyor - Turizm Gazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYS11Y2oyaFBlbTJ2Z0JYcW93bEdaa2tGekNhOUhnbHl2RUJ4dklMTzBfWlJqU0VuXzJadmszNlBNaFY5RUVDOW9XdWFUN0tlQXByOGd0UUJGaXdRbjg3aEpKN25YelhXem1fWHk2UXhiQ1N3WHRwQ09NSkZPYjBUWGl0Rkw4TTdIaENLMWxTeHg1UXhIVDBXd2JWSC1qMDg?oc=5",
-      "published": "Wed, 30 Dec 2026 09:09:17",
+      "published": "Mon, 28 Dec 2026 21:00:00",
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık Turizmi Acentelerine Risk Esaslı Denetim Geliyor &nbsp;&nbsp; Turizm Gazetesi"
@@ -130,58 +130,58 @@
       "summary": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak &nbsp;&nbsp; 61SAAT"
     },
     {
-      "title": "Syria",
+      "title": "Oman",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/syria",
-      "published": "2027-01-01T23:44:34+00:00",
+      "url": "https://www.gov.uk/foreign-travel-advice/oman",
+      "published": "2027-01-02T01:30:26+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page)."
+      "summary": "Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page)."
     },
     {
-      "title": "Iraq",
+      "title": "Saudi Arabia",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/iraq",
-      "published": "2027-01-01T23:43:05+00:00",
+      "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
+      "published": "2027-01-02T01:29:00+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page)."
+      "summary": "Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page)."
     },
     {
-      "title": "Yemen",
+      "title": "Lebanon",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/yemen",
-      "published": "2027-01-01T23:37:49+00:00",
+      "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
+      "published": "2027-01-02T01:26:51+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page)."
-    },
-    {
-      "title": "Palestine",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/palestine",
-      "published": "2027-01-01T23:15:03+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "FCDO now advises against all but essential travel to Palestine and continues to advise against all travel to parts of Palestine. Information about renewed military strikes, the risk of further regional escalation and potential travel disrup"
-    },
-    {
-      "title": "Israel",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/israel",
-      "published": "2027-01-01T23:14:42+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "FCDO now advises against all but essential travel to Israel and continues to advise against all travel to parts of Israel. Information about renewed military strikes, the risk of further regional escalation and potential travel disruption ("
+      "summary": "Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page)."
     },
     {
       "title": "Jordan",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/jordan",
-      "published": "2027-01-01T23:14:15+00:00",
+      "published": "2027-01-02T01:24:54+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "FCDO now advises against all but essential travel to Jordan and continues to advise against all travel to parts of Jordan. Information about renewed military strikes, the risk of further regional escalation and potential travel disruption ("
+      "summary": "Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page)."
+    },
+    {
+      "title": "Palestine",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/palestine",
+      "published": "2027-01-02T01:24:49+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page)."
+    },
+    {
+      "title": "Qatar",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/qatar",
+      "published": "2027-01-02T01:23:19+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page)."
     },
     {
       "title": "Thüringen: 900.000 Euro für Niederlassung von Heilberuflern",
@@ -256,15 +256,6 @@
       "summary": "عام على اعتقال مادورو.. الفنزويليون لا يزالون يعانون من تضخم جامح وحياة قاسية &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "مفوض الطاقة الأوروبي: حظر الغاز الروسي ينهي الابتزاز - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNbVlCWFB4VHhSOU9QX2xKVGx3bnNPWG1RY1E1TUliQUVxUTI2aVpvZU9RNEJLbUl4aUp0OVR0NnpMYlF3WmptLWx3QTVFNmtCX0dwaEpXVlRXc29Kb2k4d3ptZGNGREwwdjhRZXAzZms3TmowYnpENFprT2pvd2RfemdQQkt0V0FZSGt0UFZ6SVlOREZLNGNuZjNMZGx2enRUQkpZRkp5MW9pWGdWTEJ4R2pYSzZqMjhhcDZRZkIzM1VvYWF1QmsydG0xNm52VmVvSjA1UHhwbTNfQ1dXTDA1V3ZCWUV6QmdEMVhobE9rbV82bV80Yld0eXFoMTByV2ZoNlg5XzFJOVlITjBKaWM5SHo0VUlFVGNGZWdPUFByNkdHVGxIZGlIemgxWUlESHNJSVVpQk1WNWNSS1pRR1JTN0FzODZrVURmRDVtSDhkQXlaU1I1OFUwYjVlcFRFR3M?oc=5",
-      "published": "Fri, 01 Jan 2027 19:33:44",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "مفوض الطاقة الأوروبي: حظر الغاز الروسي ينهي الابتزاز &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "الاشتراكات الرقمية المنسية.. كيف تستعيد الأسر السيطرة على ميزانياتها؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNVzdGOEk2OGc3eEp1SVdNOVhWYi14SjNKdE1Wdlc5RklDNlRHYmJ4R0dHZVpiY1BkRnFmQnpQa2J4Q2Fscmg2M2VWMElCYjlhbnNwekgwZ1diblpsTFFFS3RKdy1WRUxBMHJ6NUh5SWlsUnNkamNEV1pCdnBRUVhlWFR3dmVzRHd0TFZhbVdDUVl6NVd4UXpaWVpGdjdZR3lvSG9JTEFrdFhLQjdCRy1vRm5fUVRENFliNWZBYzRLdWlULTh2ek4wN0lyUDVmYkpMV1lGWkNoNC1QR05xUWg4NVNmSi1tcXpxbmNleEhiOFdZYnZvd01ldkVSZW1VcTJXRkx4a01XV1dld2VPOU1VTnRXSXBNQ1FCLUVTQlFiRm5lMDRWMi1pM2ZZU21pazBSOE9SVQ?oc=5",
@@ -281,6 +272,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "قطر تستقبل 3.9 ملايين زائر دولي خلال 2026 &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "الغاز الروسي بعد الحظر.. معركة التحقق من منشأ الشحنات - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNdDFTVU0zc0RyXzE0WktONzZNN1VXTmJMTFpiU3BfaHYtTnU0VzdUYl94NjdqY013aTlocnVhSDZGUXdnV2M4Yy1yZlZHcHBwaTdHT2JnVzNFZkdZNEFoTkhaWFZzTFVxWXctdHpWcDJlLXRuZkI5VDYweUFsR3NoQkRVWDZTN0UwWEEwUHhITUVZeHN0T3A2cy1vU2s3R084dmd2ZGlydWhKSE1FMnJFY2Y3ekFvdEtCQTBhdWJZTXMtQ2VKX0RPeGpOY0hKNUpaRG04dzdiemM5MXE2c29KSmVFQURWa0lBMVNYUENrZUxGNlZIRFRQM2h0M0pzTnJWQm9WbWZraTV1cGY2MGEwUlg1Z3l1XzN5V1lkRDVlR0g0YWtTelVTWFE3TlI5cjNERmFYcnpxNDZWdHAzb3hfazRDeFlFOGdlNDM3d19rLVVEVzhuNXUzRjUxbktVLVdC?oc=5",
+      "published": "Fri, 01 Jan 2027 19:13:24",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "الغاز الروسي بعد الحظر.. معركة التحقق من منشأ الشحنات &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "أسواق المال والسلع - الجزيرة نت",
@@ -319,6 +319,15 @@
       "summary": "В Турции туристический автобус упал в ущелье, погибли 23 человека &nbsp;&nbsp; РБК"
     },
     {
+      "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cU0zX3pYWkhTYnQxYmJfemlLaXBQbTZVdnFVT2hwNGhSMW45RmpScXVlQUVPbWpBNFJLNW1vV2ZsTHNvSExaTE9qTWV5cENMZGlqbTVaTEp6NzVaMVFQUF9ycjU2QdIBcEFVX3lxTFBTbVZ2QVVKRXNQcTdHaGhkRWpOV1o3Yk1yN3FvVHpEVTRhVHlpQmpjNmozY1FnU2ItZW9vbGxiYWRsRWJfVTZiM0tGS19oRVRxOHR4bThIUGRSYWtaWEV2LTNWTTd5d0RyUFNSSnpFQkk?oc=5",
+      "published": "Mon, 28 Dec 2026 06:20:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
+    },
+    {
       "title": "Кремль обсудил вывоз С-400 из Турции с Анкарой - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ERldsZnVTODdYV0tYOUlIb1paVWxqUHk4aXUyWHJoVnk5T19VRmIxQmI2T3BRdW1SMzhNWjZycERid3FCcEo4ZzY2cUR1ZmxzZFdENWp6c0tIbWZhQm15TUhzUWhSYy1ucUYtRF9URnnSAXtBVV95cUxNUS1LWGd1blJ3RW9mY0RIMnI0eUZOa0JEMkVUR1hwZmVTOUZkX0d6Q1M2RGNFWUdmNVVhcEdnWGlDdU1nSk9KTzNiOFU5LXQ0WkxqX1BMQldGOThUa3Y3TUVkNTg1dVpDYURHb1hNSjhxV2Z2aElkNmFRVFU?oc=5",
@@ -335,15 +344,6 @@
       "lang": "RU",
       "lane": "international",
       "summary": "Турция анонсировала переговоры по безопасности в Черном море 7 января &nbsp;&nbsp; РБК"
-    },
-    {
-      "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cU0zX3pYWkhTYnQxYmJfemlLaXBQbTZVdnFVT2hwNGhSMW45RmpScXVlQUVPbWpBNFJLNW1vV2ZsTHNvSExaTE9qTWV5cENMZGlqbTVaTEp6NzVaMVFQUF9ycjU2QdIBcEFVX3lxTFBTbVZ2QVVKRXNQcTdHaGhkRWpOV1o3Yk1yN3FvVHpEVTRhVHlpQmpjNmozY1FnU2ItZW9vbGxiYWRsRWJfVTZiM0tGS19oRVRxOHR4bThIUGRSYWtaWEV2LTNWTTd5d0RyUFNSSnpFQkk?oc=5",
-      "published": "Mon, 28 Dec 2026 06:20:00",
-      "lang": "RU",
-      "lane": "international",
-      "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
     },
     {
       "title": "- روزنامه دنیای اقتصاد",
