@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:33:18Z",
+  "generatedAt": "2027-01-02T09:29:07Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -97,7 +97,7 @@
       "title": "Sağlık Turizmi Acentelerine Risk Esaslı Denetim Geliyor - Turizm Gazetesi",
       "source": "Google News RSS — HealthTürkiye & USHAŞ (TR)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYS11Y2oyaFBlbTJ2Z0JYcW93bEdaa2tGekNhOUhnbHl2RUJ4dklMTzBfWlJqU0VuXzJadmszNlBNaFY5RUVDOW9XdWFUN0tlQXByOGd0UUJGaXdRbjg3aEpKN25YelhXem1fWHk2UXhiQ1N3WHRwQ09NSkZPYjBUWGl0Rkw4TTdIaENLMWxTeHg1UXhIVDBXd2JWSC1qMDg?oc=5",
-      "published": "Mon, 28 Dec 2026 21:00:00",
+      "published": "Wed, 30 Dec 2026 09:09:17",
       "lang": "TR",
       "lane": "turkiye",
       "summary": "Sağlık Turizmi Acentelerine Risk Esaslı Denetim Geliyor &nbsp;&nbsp; Turizm Gazetesi"
@@ -184,6 +184,15 @@
       "summary": "Information added on how British nationals can register their presence with the UK government to receive updates (‘Warnings and insurance’ page)."
     },
     {
+      "title": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+      "source": "Tagesschau (ARD)",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+      "published": "Sat, 02 Jan 2027 08:02:27",
+      "lang": "DE",
+      "lane": "international",
+      "summary": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen."
+    },
+    {
       "title": "Thüringen: 900.000 Euro für Niederlassung von Heilberuflern",
       "source": "Deutsches Ärzteblatt (Medical Press)",
       "url": "https://www.aerzteblatt.de/news/thuringen-900000-euro-fur-niederlassung-von-heilberuflern-4dd29f30-a35e-4c9c-80a4-112729e420fa",
@@ -229,13 +238,13 @@
       "summary": "Reise-Mitbringsel: So gibt es keine Probleme beim Zoll &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "Zahnbehandlung im Ausland: Das sollten Sie beachten - Verbraucherzentrale",
-      "source": "Google News RSS — Verbraucherzentrale Scoped",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY09HWktqVTV2R2V3RkZRdGFxX1NXZGVwQ18xLXhSVHV2Q1FRTWo4M29CZEJVVHFMLWFBQUU4TThWWFU0QmVvRmxyeXBGVG9iWXNrWGJWZ0w1b3oxTzlKX0dUZzVxb3BqUTc2bjZvS1JZaGtUdHZlcHZBdnA4RjVVaU9pcWh0ZVhPb0ZwcElNbzlIUlQyV3o0R1JpaWVXU3lGR1NNSGJFdnAzeVNxdjFyNzM2bV9JMktSYjZsQW44a1BEOVNhdURlN1Y5R1NnU3RZWVpoM3ZOVQ?oc=5",
-      "published": "Wed, 04 Dec 2024 08:00:00",
-      "lang": "DE",
+      "title": "الحرس الثوري الإيراني: حظر رسو ناقلات النفط بموانئ الخليج وبحر عمان مساء اليوم - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQZ0ZlOEItQ1BhV0U5VXVvdzMtN0ZNaWJYTk0wOGJuUDkzNGxhTF81RUZVUmlSOVQxR0xXWm83NzVTUnVpVE5qclVwVUtYWFBLTjR1X1hnR2xhbExsVURadW1NSDZTNlNjZzhXdmhsUHc3WVlMbWxJSGtwYXc3amJnUldLNmQ3Snd4eUM1U2xtQnhIU0gtSEhSSlBieXZ3N0wzejZNaTZnN3ZBTTJfVlAyeXJfaFRBMGtJT0doZ2M5QXh0S1dxSmJWNzZ3aG1JR3lRbzlVdjBaTHdjTlpqSmx2N0R2UHAwOHVtUTZ6WFpUVXZLQm1tUWhtZXZuQWxGdmFrbUtSOHVpdmpsb1VVcm1QejVwaDZrMWx6Rzc0RFpLYmtyaUlsaUl0UTFCTThvaG1RWnBBdkJWbkhFVEktNnc?oc=5",
+      "published": "Sat, 02 Jan 2027 05:47:15",
+      "lang": "AR",
       "lane": "international",
-      "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
+      "summary": "الحرس الثوري الإيراني: حظر رسو ناقلات النفط بموانئ الخليج وبحر عمان مساء اليوم &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "تجدد الحرب على إيران.. هل يتجاوز النفط 100 دولار؟ - الجزيرة نت",
@@ -247,13 +256,13 @@
       "summary": "تجدد الحرب على إيران.. هل يتجاوز النفط 100 دولار؟ &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "أمريكا تشعل الحرب التجارية مجددا برسوم على سيارات كندا وحظر الصينية - الجزيرة نت",
+      "title": "الحرب تعود.. ماذا ينتظر اقتصادات الخليج؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09HSDR1RFhrSFVyZ2dyTVo4ajRidEVuSjZaNHZJTVRGcGxMSkJ6eUZvNXc5a2pCZEMyQk5uVDZWSDhYMU5NMVRETTNFQ3pSaGc4QkU0d0dSdHRsUUprNFpzdDladzJ3d2pMTDNzcU90MnlUZ3ZhckJseW11c1Y4bURJcEN4cGlpckxjakFPTWtFb1VCSWRoRjR2S0dSN3VDdjNVQWE1MC1RTFJ1WWtZdy1yc0ZDTnlvckRKYk5YODNTYUV3YW5FbjFjMXhxdDdxSWJDbUV0VUszMmZja3BxcG1OOE5fUkExaUJscU15TFkwUjRYSDNKVkJ1TlRablhIMGlyV3NJUXphdDE2Uy0zaTVvTm9nZHNaY3RydGwtRHZrb3I5ZTRRZnNSQVctaF9LTzh2dlRKSnBwdVlSNVE?oc=5",
-      "published": "Fri, 01 Jan 2027 07:48:58",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeVl3ZGdVTEJ0NVM1Vm83d0dBaHd6TGJyT2kxZkJIbVJnYXRvYVJIdVp3OUJhNkhtMEVuR2ZQeExKbENUM3V1cEc5VVh3SF9LMmtWeHBCbTZrOXBHZzAyWkVGZFNBbS1kR1ZLdXd5OE0xQ3BFU21FUWtlZXdWQllOb1ptWWk4NXNRS3Y0Ym1Qd1I1RTJObW1XTkhKOTE5VGZFeWlEMUZlc25qS1RoN2tmSUhtaVVlSkowWTFkMV92Z2lGSk9OQ0p1NEQwaU5ncWdiTkp0QVctSDVfOHBEWmtCNC1GUEYwcUVKb3lUS3VsOW0yT1ZZUmFSR3A0dVpLOVBsRXlxTGZ6bmJ1NnVtYWNEdXZfeEpiZkFUT2lyRVp2NkVLbU9xZWZucTVGNDJ6Z0ZSakl2YnlQNA?oc=5",
+      "published": "Sat, 02 Jan 2027 04:55:37",
       "lang": "AR",
       "lane": "international",
-      "summary": "أمريكا تشعل الحرب التجارية مجددا برسوم على سيارات كندا وحظر الصينية &nbsp;&nbsp; الجزيرة نت"
+      "summary": "الحرب تعود.. ماذا ينتظر اقتصادات الخليج؟ &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "عام على اعتقال مادورو.. الفنزويليون لا يزالون يعانون من تضخم جامح وحياة قاسية - الجزيرة نت",
@@ -265,31 +274,22 @@
       "summary": "عام على اعتقال مادورو.. الفنزويليون لا يزالون يعانون من تضخم جامح وحياة قاسية &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "الحرب تعود.. ماذا ينتظر اقتصادات الخليج؟ - الجزيرة نت",
+      "title": "صناعة زيت السمسم في تهامة.. خلف كل معصرة حكاية أسرة - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNeVl3ZGdVTEJ0NVM1Vm83d0dBaHd6TGJyT2kxZkJIbVJnYXRvYVJIdVp3OUJhNkhtMEVuR2ZQeExKbENUM3V1cEc5VVh3SF9LMmtWeHBCbTZrOXBHZzAyWkVGZFNBbS1kR1ZLdXd5OE0xQ3BFU21FUWtlZXdWQllOb1ptWWk4NXNRS3Y0Ym1Qd1I1RTJObW1XTkhKOTE5VGZFeWlEMUZlc25qS1RoN2tmSUhtaVVlSkowWTFkMV92Z2lGSk9OQ0p1NEQwaU5ncWdiTkp0QVctSDVfOHBEWmtCNC1GUEYwcUVKb3lUS3VsOW0yT1ZZUmFSR3A0dVpLOVBsRXlxTGZ6bmJ1NnVtYWNEdXZfeEpiZkFUT2lyRVp2NkVLbU9xZWZucTVGNDJ6Z0ZSakl2YnlQNA?oc=5",
-      "published": "Sat, 02 Jan 2027 04:55:37",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOWHFwQWYzSWVib3QwSkhHOGVvLUtadW1vOHRta3dtSHVoQ2hjQWhPaWp6VlFLQlg3UHlYWjQySllGeTRlY2t5WHgtRlp1UHpXcjBMYVJsM0ltZ2lqcnR4aHlWd2Rkc092Y0EwS2ZaRkN6VExqNHlUaVVrd3lmbEtNdktGX0hZUk9MdXhNc3lvQmdRZTdVLXZ2X003Ml95Mksxd29TSWNxRjkyRWhwX2lsYnVlMnBVR2FZTEViOU1LNXdsYl9rLU1Gck1WWEctUEU3dHpsankzNm9LeUYzU0I4MUdGSnptOWhCa3NFMFZ1ZDUtS2hkbDh2YWxOb2VsTzlxdW9lYlNWRkF2UzEtUVl5amxjMmJEeFVzN3hHRm1UTXRUdHkteENuQ0l6LW9uZXBYaEQzUHBiSTJyZWZNV2cxYko2M2VPY3NyZlA0aU1fLWxLb3ZLMDJpVk1R?oc=5",
+      "published": "Sat, 02 Jan 2027 06:00:00",
       "lang": "AR",
       "lane": "international",
-      "summary": "الحرب تعود.. ماذا ينتظر اقتصادات الخليج؟ &nbsp;&nbsp; الجزيرة نت"
+      "summary": "صناعة زيت السمسم في تهامة.. خلف كل معصرة حكاية أسرة &nbsp;&nbsp; الجزيرة نت"
     },
     {
-      "title": "مفوض الطاقة الأوروبي: حظر الغاز الروسي ينهي الابتزاز - الجزيرة نت",
+      "title": "هل يصمد الاقتصاد الإيراني أمام تجدد الحرب؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNbVlCWFB4VHhSOU9QX2xKVGx3bnNPWG1RY1E1TUliQUVxUTI2aVpvZU9RNEJLbUl4aUp0OVR0NnpMYlF3WmptLWx3QTVFNmtCX0dwaEpXVlRXc29Kb2k4d3ptZGNGREwwdjhRZXAzZms3TmowYnpENFprT2pvd2RfemdQQkt0V0FZSGt0UFZ6SVlOREZLNGNuZjNMZGx2enRUQkpZRkp5MW9pWGdWTEJ4R2pYSzZqMjhhcDZRZkIzM1VvYWF1QmsydG0xNm52VmVvSjA1UHhwbTNfQ1dXTDA1V3ZCWUV6QmdEMVhobE9rbV82bV80Yld0eXFoMTByV2ZoNlg5XzFJOVlITjBKaWM5SHo0VUlFVGNGZWdPUFByNkdHVGxIZGlIemgxWUlESHNJSVVpQk1WNWNSS1pRR1JTN0FzODZrVURmRDVtSDhkQXlaU1I1OFUwYjVlcFRFR3M?oc=5",
-      "published": "Fri, 01 Jan 2027 19:33:44",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNNzlVaWhVUzhxdHY1VVZEdFlHRnVSQ3FxMUpOc3F3Qy1tOHBvamUxQXhhWHIwbW9kaG1WY1daSUJ5S3pJNEYtSzI5SVdrdFZnWjEzRWc4d3k1TDJyXzdmc3RoelY2NE5rdUNZb2tFMEJfeHAzVllzcDEwSnc5ZXMwSVg3MExrN2FUOVVGenBJUWhPMDBqaVZueS1NcVVGMEE2a2JWMC1MeWtDSGRuaTNrUmRyZzVyQmlQYmMwaElTTXpxNDJ2WTllRVJmN0hUQ2dCNi13UVBSNE9QeFpQY0Z6SENSd0RFNm5RUzFLc3V4TDN6a2hyU3RVM21STUtnVkFRenVmY0JDcjV2VndwZE9STzFzWWZ2WmdCWEw2NlNKQTQ0R2dndEt4aWdsblFJcTFzSWNiWUhEMDl1R2REdFJwQUFvSDhXMVRiUUtWOG5NOA?oc=5",
+      "published": "Sat, 02 Jan 2027 03:27:59",
       "lang": "AR",
       "lane": "international",
-      "summary": "مفوض الطاقة الأوروبي: حظر الغاز الروسي ينهي الابتزاز &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "قطر تستقبل 3.9 ملايين زائر دولي خلال 2026 - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQam1lVWxLV2o0cnZ0NnFEWDFoakdWYWk2R2VsR2VwX3piVFV5T3pDVEhfTWs1Q3dEN0IxZGkyR1FXT3JrcHVFQldvS0xucllMcVJFUGdxeHVrb2Z2NFVWaGd3YlpWNW9ncUgzeEV4ZTJfMmhGOVJSVXE2Z1dJVGllejFNQXE0RHBhYS1iOHpxcHJQdVlBLWVib0VoTnhUYzlxM01rZk5nS3JBcWZsQ0dfbzI2S2pJUm41SE44alFOMmVJMlZURE5Tc0xrQW9PVnJNd1NKX1NDR1hRYnBrZW8wR1gyN1l4NUdFRHc3eU1iV1FqY0pZUzRCa2Z3dmktYm1TNzNTaXF3VEQ4RnI2eUJISng4X1VHVXZGQ1UzVEN5ZHFDOTZLQUF0S3FTSVFlTW5OdEJKanBVdlA2eGhHblpxVFhhbw?oc=5",
-      "published": "Fri, 01 Jan 2027 17:33:55",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "قطر تستقبل 3.9 ملايين زائر دولي خلال 2026 &nbsp;&nbsp; الجزيرة نت"
+      "summary": "هل يصمد الاقتصاد الإيراني أمام تجدد الحرب؟ &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "На горнолыжном курорте в Турции более 60 человек застряли на подъемнике - РБК",
