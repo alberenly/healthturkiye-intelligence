@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:25:55Z",
+  "generatedAt": "2027-01-02T00:32:19Z",
   "liveSynced": true,
   "note": "Automatically refreshed via GitHub Actions (Turkish official/AA + International RSS feeds).",
   "items": [
@@ -130,58 +130,58 @@
       "summary": "11 ülkeden 30 sağlık turizmi temsilcisi Trabzon’da buluşacak &nbsp;&nbsp; 61SAAT"
     },
     {
-      "title": "Iran",
+      "title": "Syria",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/iran",
-      "published": "2027-01-01T17:05:51+00:00",
+      "url": "https://www.gov.uk/foreign-travel-advice/syria",
+      "published": "2027-01-01T23:44:34+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Updated information that UK staff have been temporarily withdrawn from Iran due to the security situation. Our embassy continues to operate remotely. We continue to advise against all travel to Iran. ('Warnings and insurance' page)"
+      "summary": "Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page)."
+    },
+    {
+      "title": "Iraq",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/iraq",
+      "published": "2027-01-01T23:43:05+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page)."
+    },
+    {
+      "title": "Yemen",
+      "source": "GOV.UK Foreign Travel Advice (Atom)",
+      "url": "https://www.gov.uk/foreign-travel-advice/yemen",
+      "published": "2027-01-01T23:37:49+00:00",
+      "lang": "EN",
+      "lane": "international",
+      "summary": "Information about renewed military strikes, the risk of further regional escalation and potential travel disruption (‘Warnings and insurance’ page)."
     },
     {
       "title": "Palestine",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/palestine",
-      "published": "2026-12-31T16:28:53+00:00",
+      "published": "2027-01-01T23:15:03+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Update on political protests across Israel ('Warnings and insurance' page)."
+      "summary": "FCDO now advises against all but essential travel to Palestine and continues to advise against all travel to parts of Palestine. Information about renewed military strikes, the risk of further regional escalation and potential travel disrup"
     },
     {
       "title": "Israel",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
       "url": "https://www.gov.uk/foreign-travel-advice/israel",
-      "published": "2026-12-31T16:27:46+00:00",
+      "published": "2027-01-01T23:14:42+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "Update on political protests across Israel ('Warnings and insurance' page)."
+      "summary": "FCDO now advises against all but essential travel to Israel and continues to advise against all travel to parts of Israel. Information about renewed military strikes, the risk of further regional escalation and potential travel disruption ("
     },
     {
-      "title": "Peru",
+      "title": "Jordan",
       "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/peru",
-      "published": "2026-12-31T14:30:33+00:00",
+      "url": "https://www.gov.uk/foreign-travel-advice/jordan",
+      "published": "2027-01-01T23:14:15+00:00",
       "lang": "EN",
       "lane": "international",
-      "summary": "New information about national emergencies declared in response to El Niño (‘ Warnings and insurance’ page)."
-    },
-    {
-      "title": "Cuba",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/cuba",
-      "published": "2026-12-30T15:25:59+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about leaving Cuba (‘Warnings and insurance’ page)."
-    },
-    {
-      "title": "Bangladesh",
-      "source": "GOV.UK Foreign Travel Advice (Atom)",
-      "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
-      "published": "2026-12-30T14:29:04+00:00",
-      "lang": "EN",
-      "lane": "international",
-      "summary": "Updated information about the risks related to an increase in political unrest in parts of Bangladesh ('Warnings and insurance' and 'Safety and security' pages)."
+      "summary": "FCDO now advises against all but essential travel to Jordan and continues to advise against all travel to parts of Jordan. Information about renewed military strikes, the risk of further regional escalation and potential travel disruption ("
     },
     {
       "title": "Thüringen: 900.000 Euro für Niederlassung von Heilberuflern",
@@ -238,24 +238,6 @@
       "summary": "Zahnbehandlung im Ausland: Das sollten Sie beachten &nbsp;&nbsp; Verbraucherzentrale"
     },
     {
-      "title": "أوروبا تغلق أبوابها أمام الغاز الروسي.. فمن يدفع ثمن العقود؟ - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPcUx1cnphM0Y1MkRyakxIRjBfMHN2cTZkNDVoLVEzRkozb3ZOd0hsUjJiV2hrVHN6OFoxM3RxRlZOcHU4LUtjQzdncldmZDNrUXlGeTBMT0ZRTlVyZ0Utekd4MV9WVWY0ZkFYbDRCX2hvT3htQjVub1NYdUlpQVJ2T1poWXFrbU4tcFZrSWdnbVBWVEkzMEpZRXp2aXpoNWMwYlphWEV0LUJDTVhzbHpPeW1IWDJGSHNCcFRpckR3QW96b0F6Nkd5aFlBV19BSVh4dmNGU2YyaDBWM01uWG5SVmFkRldBOUF2X05YRGtob3lsVThPdFhmVGxvV3hjelF1SG94dEk1dFRCRnlSVkdEZ0tfdjhvSkNtdm5ENGw5emJIQWdlU1JiOVlnVEhmS0RpeE1PVkl2SXR4ZjUwWGFV?oc=5",
-      "published": "Thu, 31 Dec 2026 22:06:40",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "أوروبا تغلق أبوابها أمام الغاز الروسي.. فمن يدفع ثمن العقود؟ &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
-      "title": "تونس والمغرب تواجهان عجزا متزايدا في الكهرباء.. فما السبب؟ - الجزيرة نت",
-      "source": "Al Jazeera Economy (Google News RSS)",
-      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOazlHVl9pWWo3NXdJMTFOQzB0S3NGc2M3bHg5amd5MER5QUc5b1VyM2FjMGdyTTh6aklVX0kya3lKb09BVjhKQldreFJ4YlZPR3JJdVBpTGNZZGR3RTZwdDM5SWk0VlN1b19rVzNxZWlWQ25QUEpER2lDVElIb1Y3Ry1nVUVBNFM4Y2JqbHI5ZDQyVDJRTkozMjBjLTNwRXVXcEdLTjhERnBLc29Lb2h1WU8tMDVIeU9FOS1UU3hjVHMyeUtBT184dHpyMmlSbUFBSnQ5ZFFVaFhZUkZ1M0tkSFMtR3hfc1FOSlJXWXNxX1pIbUZIcHlNUmUzYWxZWFRrWHpoV3lYUUNKZV9iWjZ4ODZpN0U0VnZWbUtENHl5ZmJkWUJJUHFEZEh1YXV3YS1Cd25lOVFYN0cxQXNlMThZaUdmeUNLLWh6WXhLVm1BMUhkNm82QlQ4?oc=5",
-      "published": "Thu, 31 Dec 2026 22:11:33",
-      "lang": "AR",
-      "lane": "international",
-      "summary": "تونس والمغرب تواجهان عجزا متزايدا في الكهرباء.. فما السبب؟ &nbsp;&nbsp; الجزيرة نت"
-    },
-    {
       "title": "أمريكا تشعل الحرب التجارية مجددا برسوم على سيارات كندا وحظر الصينية - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQT09HSDR1RFhrSFVyZ2dyTVo4ajRidEVuSjZaNHZJTVRGcGxMSkJ6eUZvNXc5a2pCZEMyQk5uVDZWSDhYMU5NMVRETTNFQ3pSaGc4QkU0d0dSdHRsUUprNFpzdDladzJ3d2pMTDNzcU90MnlUZ3ZhckJseW11c1Y4bURJcEN4cGlpckxjakFPTWtFb1VCSWRoRjR2S0dSN3VDdjNVQWE1MC1RTFJ1WWtZdy1yc0ZDTnlvckRKYk5YODNTYUV3YW5FbjFjMXhxdDdxSWJDbUV0VUszMmZja3BxcG1OOE5fUkExaUJscU15TFkwUjRYSDNKVkJ1TlRablhIMGlyV3NJUXphdDE2Uy0zaTVvTm9nZHNaY3RydGwtRHZrb3I5ZTRRZnNSQVctaF9LTzh2dlRKSnBwdVlSNVE?oc=5",
@@ -274,6 +256,15 @@
       "summary": "عام على اعتقال مادورو.. الفنزويليون لا يزالون يعانون من تضخم جامح وحياة قاسية &nbsp;&nbsp; الجزيرة نت"
     },
     {
+      "title": "مفوض الطاقة الأوروبي: حظر الغاز الروسي ينهي الابتزاز - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNbVlCWFB4VHhSOU9QX2xKVGx3bnNPWG1RY1E1TUliQUVxUTI2aVpvZU9RNEJLbUl4aUp0OVR0NnpMYlF3WmptLWx3QTVFNmtCX0dwaEpXVlRXc29Kb2k4d3ptZGNGREwwdjhRZXAzZms3TmowYnpENFprT2pvd2RfemdQQkt0V0FZSGt0UFZ6SVlOREZLNGNuZjNMZGx2enRUQkpZRkp5MW9pWGdWTEJ4R2pYSzZqMjhhcDZRZkIzM1VvYWF1QmsydG0xNm52VmVvSjA1UHhwbTNfQ1dXTDA1V3ZCWUV6QmdEMVhobE9rbV82bV80Yld0eXFoMTByV2ZoNlg5XzFJOVlITjBKaWM5SHo0VUlFVGNGZWdPUFByNkdHVGxIZGlIemgxWUlESHNJSVVpQk1WNWNSS1pRR1JTN0FzODZrVURmRDVtSDhkQXlaU1I1OFUwYjVlcFRFR3M?oc=5",
+      "published": "Fri, 01 Jan 2027 19:33:44",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "مفوض الطاقة الأوروبي: حظر الغاز الروسي ينهي الابتزاز &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
       "title": "الاشتراكات الرقمية المنسية.. كيف تستعيد الأسر السيطرة على ميزانياتها؟ - الجزيرة نت",
       "source": "Al Jazeera Economy (Google News RSS)",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNVzdGOEk2OGc3eEp1SVdNOVhWYi14SjNKdE1Wdlc5RklDNlRHYmJ4R0dHZVpiY1BkRnFmQnpQa2J4Q2Fscmg2M2VWMElCYjlhbnNwekgwZ1diblpsTFFFS3RKdy1WRUxBMHJ6NUh5SWlsUnNkamNEV1pCdnBRUVhlWFR3dmVzRHd0TFZhbVdDUVl6NVd4UXpaWVpGdjdZR3lvSG9JTEFrdFhLQjdCRy1vRm5fUVRENFliNWZBYzRLdWlULTh2ek4wN0lyUDVmYkpMV1lGWkNoNC1QR05xUWg4NVNmSi1tcXpxbmNleEhiOFdZYnZvd01ldkVSZW1VcTJXRkx4a01XV1dld2VPOU1VTnRXSXBNQ1FCLUVTQlFiRm5lMDRWMi1pM2ZZU21pazBSOE9SVQ?oc=5",
@@ -290,6 +281,15 @@
       "lang": "AR",
       "lane": "international",
       "summary": "قطر تستقبل 3.9 ملايين زائر دولي خلال 2026 &nbsp;&nbsp; الجزيرة نت"
+    },
+    {
+      "title": "أسواق المال والسلع - الجزيرة نت",
+      "source": "Al Jazeera Economy (Google News RSS)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBHQXlUM3RNWVRfemd5dE5RYmZXOVlDcXlhNzVOVlM5bU5DaVViTHQ5RVotMHRYVmpzTDFjQlFacEIyUXE3RU9OaHVZN3VLZGNJeVRLNTdBMA?oc=5",
+      "published": "Fri, 01 Jan 2027 11:06:43",
+      "lang": "AR",
+      "lane": "international",
+      "summary": "أسواق المال والسلع &nbsp;&nbsp; الجزيرة نت"
     },
     {
       "title": "На горнолыжном курорте в Турции более 60 человек застряли на подъемнике - РБК",
@@ -328,6 +328,15 @@
       "summary": "Кремль обсудил вывоз С-400 из Турции с Анкарой &nbsp;&nbsp; РБК"
     },
     {
+      "title": "Турция анонсировала переговоры по безопасности в Черном море 7 января - РБК",
+      "source": "Google News RSS — RBC Scoped",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxbTUxRzhPM0xNTXU0ekc2a0ZUcGlvR09RR052ZWJHZHl0MFdvUVpKYkVsMzBUa0xha2JRWDRrdTlpM2hYdmhJajd6eHg0Wll4Z0ZtamxaZFl4bGJDRDBpZ2M1VWNkUdIBcEFVX3lxTFB1SE5LVXBhUkpkcVhHLVJ6VERUaDl6cV8xd3JhQi1lUGthOW41NjRvczZfcExLb0NSWUEwczFLRDNSdlF1WnBmNzlET1A0Q0hscGs4WnFlS3lZb2NCdURhalV2MVZwUGdYV0ZYSjRyYW8?oc=5",
+      "published": "Thu, 31 Dec 2026 22:08:00",
+      "lang": "RU",
+      "lane": "international",
+      "summary": "Турция анонсировала переговоры по безопасности в Черном море 7 января &nbsp;&nbsp; РБК"
+    },
+    {
       "title": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции - РБК",
       "source": "Google News RSS — RBC Scoped",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16cU0zX3pYWkhTYnQxYmJfemlLaXBQbTZVdnFVT2hwNGhSMW45RmpScXVlQUVPbWpBNFJLNW1vV2ZsTHNvSExaTE9qTWV5cENMZGlqbTVaTEp6NzVaMVFQUF9ycjU2QdIBcEFVX3lxTFBTbVZ2QVVKRXNQcTdHaGhkRWpOV1o3Yk1yN3FvVHpEVTRhVHlpQmpjNmozY1FnU2ItZW9vbGxiYWRsRWJfVTZiM0tGS19oRVRxOHR4bThIUGRSYWtaWEV2LTNWTTd5d0RyUFNSSnpFQkk?oc=5",
@@ -337,13 +346,22 @@
       "summary": "«Росатом» начал физический пуск первого блока АЭС «Аккую» в Турции &nbsp;&nbsp; РБК"
     },
     {
-      "title": "В Анталье задержали «теневого» банкира Магина - РБК",
-      "source": "Google News RSS — RBC Scoped",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54YnBGTXd0YzhHeFBQTHR3TkJPWEpkY3ExT0RNMy1QR0lPSnl2b3FYM3NDVUszbl9tUlo2dHM1QU9HN2RmanNHQk50STlNdnA4TGY0Wkt5dWExLXQ5NDhFd1NvamRHZ9IBcEFVX3lxTE5fejZpMzRSMU9GN0hVc0ptZi13enE4SURNMVZNSnNtb08wdFNzX3Q1RlJEUUYtTWZHbDBrdTlCZHJJZ1dTeF81TmhPbWJpekdTblZHNVpKNlRuRE9rVzExX3djaGFrU2pRZjkycG1WYTE?oc=5",
-      "published": "Fri, 25 Dec 2026 22:05:00",
-      "lang": "RU",
+      "title": "- روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMi3wVBVV95cUxNWlJ1eDNMTVl4cFNrVEdZeVdHNUZmcE42M0ZvVnQ0VTlQd2drQXo4S0JuZ19CYTB5WmdiVlFGYVlQXzg5VTJxYndMZHJoT0xGdXQ1b0FLRk9pb1pXYkxNb1VWTjRZem00MXZ0czB3d1lQUGFKU0Nfei05YjZDZWFKdUlMbWUtOC1nSjlRTzBoTEdKYXJqUTJaaU5icUZseTVHY0YxVWtWR1lJSDZzN0xnOUpYRVk1aWNjQndQN25pRDk4RG1SallrZjNVcGdxek14a0lnUVZQT1dxbHhOd0NibjRpZmVMX204Y1NyTlpxZTduOFRvOEl5OVRCVnI0bV9UR2lDQzctbkdwRXRwcl93b21SMGNIbWxxeC04M0dmdzBRRExJSmpRdFphWlZJMi0xemNWU0h6NHlpVWduVmRrWGpqTEZGWnUzR2lQMUYxVU5NbzNVeDJjRzRaVlNVVHBReUd1bmJyXzlabU5BczA4VndsLW11UmphSWF4OVVjWUdkajhPQks3N2dGNElMMHpaM1JLb1JrRFRGZGF1MkFVWWdNcFBEMkJRWFE0clR5UlZEVlB6ZE5FSkxLYVZYTVJxRm40VXp6Y0wtMldYTWdWN3N2Vk9CSmRNRzhHLVJ3azIybUhkXzREQzBPc28tSDhWV09wb01zLWhKTWxkNDZYWWc2X0d5UzFtX2FxbnV0RE54c1N0Q085bGFZTC1ONk1scDV0OFJkQTczVmVaM0NCVkJocnRwWWZ5a2N6eFh2dTBrdGtUNzdKQjlxX09ITC1fMmRqWkZxamRqVnE2NnJFeUFPT1VxX1hfR24wTWJWa3NhTWJPZk95RllRcVJNOXFIRlRyM0NtZVBZMm4wLUNsZHZ3VlpsV1NFanY4LTA1WWktY0t6V0F5YmFWRjlHeW5CdW14Uy1BeDU2dTRjZ3RPVUFtekJBZjhyWTI3VFkwOXlJcDdUaEdwTFVhamRfYnc?oc=5",
+      "published": "Sun, 09 Nov 2025 06:01:18",
+      "lang": "FA",
       "lane": "international",
-      "summary": "В Анталье задержали «теневого» банкира Магина &nbsp;&nbsp; РБК"
+      "summary": "&nbsp;&nbsp; روزنامه دنیای اقتصاد"
+    },
+    {
+      "title": "Bamrah; Reliable and Excellent Partner in International Projects - روزنامه دنیای اقتصاد",
+      "source": "Google News RSS — Donya-e-Eqtesad Scoped",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVFl0WU9mUTBXRjE4eVlvYmsxcFB0YWtyOEJGRU9SS1hrVzFKWkVXU3drU2JnRUlTWUZSSy1ualVBLWJxUVhYOWpHaUhoOU1SOG1XS040VGJJQjE5X1hhcFU2YUhDVTl1WnI3X0lQMVdWeUVTYjlySzZKT3N4S29Pb0RNazNKOF9yZDlGMlZCWHQzYWFpbmYyWEh1RERaN1pRTWx5dTZFTWFMQi1mLU1Bb1dfOWt2UHNxU0J2VjEzSzdwSVdRUFczSzdrTE43VFJETGcwM29KVjVyeTZVVjkyTGNkRTJ4SVpYd1k3WGxuaEw4YVFXVDlEVmRjclA0MWlR?oc=5",
+      "published": "Mon, 03 Mar 2014 08:00:00",
+      "lang": "FA",
+      "lane": "international",
+      "summary": "Bamrah; Reliable and Excellent Partner in International Projects &nbsp;&nbsp; روزنامه دنیای اقتصاد"
     }
   ]
 }
